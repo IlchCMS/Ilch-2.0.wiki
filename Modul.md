@@ -14,14 +14,14 @@ Die Ordnerstruktur eines Modules lautet:
 
 Ordner die man nicht benötigt können natürlich weggelassen werden.
 
-# Url Schema
+**Url Schema**
 
 <pre>domain/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...</pre>
 
 
 Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw automatisch die indexAction aufgerufen.
 
-# Controller:
+**Controller:**
 
 Ein neuer Controller ist also unter "/application/modules/modulkey/controllers/" abzulegen.
 Dieser Controller enthält dann sogenannte Actions.
