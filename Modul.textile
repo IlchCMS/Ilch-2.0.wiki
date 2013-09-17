@@ -13,9 +13,15 @@ Die Ordnerstruktur eines Modules lautet:
 * modulekey/translations
 
 Ordner die man nicht benötigt können natürlich weggelassen werden.
-Alle Dateien die eine Klasse beinhalten müssen großgeschrieben werden.
 
-### Controller:
+# Url Schema
+
+<pre>domain/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...</pre>
+
+
+Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw automatisch die indexAction aufgerufen.
+
+# Controller:
 
 Ein neuer Controller ist also unter "/application/modules/modulkey/controllers/" abzulegen.
 Dieser Controller enthält dann sogenannte Actions.
@@ -45,8 +51,3 @@ Eine Action wird durch eine Methode dargestellt.
 }</code></pre>
 
 Man kann eine initAction() definieren, welche vor jeder spezifischen Action aufgerufen wird.
-
-URL Schema:
-
-domain/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...
-Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw automatisch die indexAction aufgerufen.
