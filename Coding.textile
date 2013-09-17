@@ -1,6 +1,5 @@
-Quellcode wird in Englisch geschrieben.
-
-- Variablen/Funktion in CamelCase, Ordner in Klassennamen mit.
+- Quellcode wird Englisch sprachig geschrieben.
+- Variablen/Funktion in CamelCase
 - 4er Tabs, nicht in Leerzeichen umwandeln
 
 Beispiel:
