@@ -1,0 +1,1 @@
+Welcome to the Ilch-2.0 wiki!
