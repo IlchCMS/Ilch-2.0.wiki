@@ -1,0 +1,10 @@
+Quellcode wird in Englisch geschrieben.
+Ansonsten sieht man die Formatierung ganz gut am vorhandenen Quellcode bzw hier:
+
+<pre><code>public function showAction()
+{
+	$pageMapper = new Page_PageMapper();
+	$pageKey = $this->getRequest()->getParam('page');
+	$page = $pageMapper->getPageByKey($pageKey);
+}
+</code></pre>
