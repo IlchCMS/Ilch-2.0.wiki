@@ -24,8 +24,9 @@ Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das M
 **Controller**
 
 Ein neuer Controller ist unter "/application/modules/modulkey/controllers/" abzulegen.
+Ein neuer Admin - Controller ist unter "/application/modules/modulkey/controllers/admin" abzulegen.
 Dieser Controller enthält dann sogenannte Actions.
-Eine Action wird durch eine Methode dargestellt. 
+Eine Action wird durch eine Methode dargestellt die die Endung "Action" trägt. 
 
 <pre><code>class Page_IndexController extends Ilch_Controller_Frontend
 {
@@ -51,7 +52,7 @@ Eine Action wird durch eine Methode dargestellt.
 }</code></pre>
 
 Man kann eine initAction() definieren, welche vor jeder spezifischen Action aufgerufen wird.
-In der Action hat man dann zugriff auf diverse Getter wie zb getView/Layout/Request/Translation.
+In den Actions hat man Zugriff auf diverse Getter wie zb getView/Layout/Request/Translation.
 
 **Views**
 
