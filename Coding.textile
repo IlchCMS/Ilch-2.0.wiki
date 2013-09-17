@@ -1,6 +1,6 @@
 Quellcode wird in Englisch geschrieben.
 Ansonsten sieht man die Formatierung ganz gut am vorhandenen Quellcode bzw hier:
-
+Variablen/Funktion in CamelCase, Ordner in Klassennamen mit _.
 <pre><code>public function showAction()
 {
     $pageMapper = new Page_PageMapper();
