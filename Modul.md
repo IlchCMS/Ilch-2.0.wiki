@@ -1,7 +1,8 @@
 Diese Seite soll alle nötigen Informationen bieten um mit Ilch 2.0 ein Modul zu schreiben.
 
 Um ein neues Modul anzulegen muss zuerst ein neuer Ordner unter "/application/modules" angelegt werden.
-Der Name des Ordners sollte den Modulkey wiederspiegeln. Als Beispiel wäre für das Gästebuch Module der Ordner "/application/modules/guestebook" anzulegen.
+Der Name des Ordners sollte den Modulkey wiederspiegeln.
+Als Beispiel wäre für das Gästebuch Modul der Ordner "/application/modules/guestbook" anzulegen.
 
 Die Ordnerstruktur eines Modules lautet:
 
@@ -57,3 +58,10 @@ In den Actions hat man Zugriff auf diverse Getter wie zb getView/Layout/Request/
 **Views**
 
 Ein neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
+
+modulkey/install/*
+
+Für die Installation kann man im "intall" Ordner eine "install.sql" und eine "install.php" anlegen.
+In der "install.php" wird ein Array definiert mit Modulkonfigurationen.
+In der "install.sql" können die Statements zur Installation hinterlegt werden.
+
