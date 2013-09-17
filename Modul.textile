@@ -19,12 +19,34 @@ Alle Dateien die eine Klasse beinhalten müssen großgeschrieben werden.
 
 Ein neuer Controller ist also unter "/application/modules/modulkey/controllers/" abzulegen.
 Dieser Controller enthält dann sogenannte Actions.
-Eine Action wird durch eine Methode dargestellt. "public function indexAction()".
-Man kann eine initAction() aufrufen, welcher vor jeder spezifischen Action aufgerufen wird.
-Man kann im controllers Ordner einen admin Ordner hinterlegen, inwelchen wiederum Admin controller liegen.
+Eine Action wird durch eine Methode dargestellt. 
 
+<pre><code>class Page_IndexController extends Ilch_Controller_Frontend
+{
+	public function indexAction()
+	{
+        }
 
-URL Aufbau:
+	public function showAction()
+	{
+		$pageMapper = new Page_PageMapper();
+		$pageKey = $this->getRequest()->getParam('page');
+		$page = $pageMapper->getPageByKey($pageKey);
+
+		if($page == null)
+		{
+			$this->getView()->set('content', 'page not found');
+		}
+		else
+		{
+			$this->getView()->set('content', $page->getContent());
+		}
+	}
+}</code></pre>
+
+Man kann eine initAction() definieren, welche vor jeder spezifischen Action aufgerufen wird.
+
+URL Schema:
 
 domain/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...
-Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das modul "news" , der controller "index" und die action "save" aufgerufen
+Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw automatisch die indexAction aufgerufen.
