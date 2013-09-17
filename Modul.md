@@ -21,9 +21,9 @@ Ordner die man nicht benötigt können natürlich weggelassen werden.
 
 Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw automatisch die indexAction aufgerufen.
 
-**Controller:**
+**Controller**
 
-Ein neuer Controller ist also unter "/application/modules/modulkey/controllers/" abzulegen.
+Ein neuer Controller ist unter "/application/modules/modulkey/controllers/" abzulegen.
 Dieser Controller enthält dann sogenannte Actions.
 Eine Action wird durch eine Methode dargestellt. 
 
@@ -51,3 +51,8 @@ Eine Action wird durch eine Methode dargestellt.
 }</code></pre>
 
 Man kann eine initAction() definieren, welche vor jeder spezifischen Action aufgerufen wird.
+In der Action hat man dann zugriff auf diverse Getter wie zb getView/Layout/Request/Translation.
+
+**Views**
+
+Ein neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
