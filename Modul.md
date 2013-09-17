@@ -17,10 +17,10 @@ Ordner die man nicht benötigt können natürlich weggelassen werden.
 
 **Url Schema**
 
-<pre>domain/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...</pre>
+<pre>domain.tld/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...</pre>
 
 
-Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw automatisch die indexAction aufgerufen.
+Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw bei nicht angabe einer Action die indexAction aufgerufen.
 
 **Controller**
 
@@ -57,11 +57,25 @@ In den Actions hat man Zugriff auf diverse Getter wie zb getView/Layout/Request/
 
 **Views**
 
-Ein neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
+Eine neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
 
-modulkey/install/*
+**Mappers**
+
+Ein neuer Mapper sollte unter "/application/modules/modulkey/mappers/xy.php" abegelegt werden.
+
+**Models**
+
+Ein neues Model sollte unter "/application/modules/modulkey/models/xy.php" abegelegt werden.
+
+Sind von der Art identisch.
+
+**Install**
 
 Für die Installation kann man im "intall" Ordner eine "install.sql" und eine "install.php" anlegen.
 In der "install.php" wird ein Array definiert mit Modulkonfigurationen.
 In der "install.sql" können die Statements zur Installation hinterlegt werden.
 
+
+**Translations**
+
+Translations sind unter "/application/modules/modulkey/translations/translations_langkey.php" abzulegen
