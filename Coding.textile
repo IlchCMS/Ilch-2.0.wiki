@@ -1,5 +1,9 @@
 Quellcode wird in Englisch geschrieben.
-Ansonsten siehe Beispiel hier:
+
+- Variablen/Funktion in CamelCase, Ordner in Klassennamen mit.
+- 4er Tabs, nicht in Leerzeichen umwandeln
+
+Beispiel:
 
 <pre><code>public function showAction()
 {
@@ -10,6 +14,3 @@ Ansonsten siehe Beispiel hier:
     return;  
 }
 </code></pre>
-
-- Variablen/Funktion in CamelCase, Ordner in Klassennamen mit.
-- 4er Tabs, nicht in Leerzeichen umwandeln
