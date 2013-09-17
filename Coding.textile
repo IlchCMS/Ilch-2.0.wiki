@@ -1,6 +1,6 @@
 Quellcode wird in Englisch geschrieben.
-Ansonsten sieht man die Formatierung ganz gut am vorhandenen Quellcode bzw hier:
-Variablen/Funktion in CamelCase, Ordner in Klassennamen mit _.
+Ansonsten siehe Beispiel hier:
+
 <pre><code>public function showAction()
 {
     $pageMapper = new Page_PageMapper();
@@ -11,4 +11,5 @@ Variablen/Funktion in CamelCase, Ordner in Klassennamen mit _.
 }
 </code></pre>
 
-Wir verwenden 4er Tabs die nicht in Leerzeichen umgewandelt werden
+- Variablen/Funktion in CamelCase, Ordner in Klassennamen mit.
+- 4er Tabs, nicht in Leerzeichen umwandeln
