@@ -1,4 +1,4 @@
-- Quellcode wird Englisch sprachig geschrieben.
+- Variablen/Funktionen/Beschreibungen wird englischsprachig geschrieben.
 - Variablen/Funktion in CamelCase
 - 4er Tabs, nicht in Leerzeichen umwandeln
 
