@@ -58,10 +58,15 @@ In den Actions hat man Zugriff auf diverse Getter wie zb getView/Layout/Request/
 **Views**
 
 Eine neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
+Um im Controller kann man Werte an die Views via <pre><code>$this->getView()->set('key', 'value');</code></pre> übergeben. Das gleiche Verfahren gilt auch für das Layout, allerdings müsste aus getView, getLayout gemacht werden.
 
 **Mappers**
 
 Ein neuer Mapper sollte unter "/application/modules/modulkey/mappers/xy.php" abegelegt werden.
+Mit <pre><code>$this->getDatabase()</code></pre> steht im Mapper der Standart Datenbankadapter zu Verfügung.
+
+So kann man also in einer Mappermethode zb folgenden Code verwenden:
+<pre><code>return $this->getDatabase()->selectCell('col', 'tbl', array('xy' => 'yx'));</code></pre>
 
 **Models**
 
