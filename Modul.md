@@ -20,7 +20,7 @@ Ordner die man nicht benötigt können natürlich weggelassen werden.
 <pre>domain.tld/index.php/modulname/controllername/actionname/paramkey1/paramvalue1/...</pre>
 
 
-Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der IndexController bzw bei nicht angabe einer Action die indexAction aufgerufen.
+Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das Modul "news" , der Controller "index" und die action "save" aufgerufen. Standardmäßig wird bei nicht Angabe eines Controllers automatisch der "IndexController" instanziert bzw bei nicht Angabe einer Action die "indexAction"-Methode aufgerufen.
 
 **Controller**
 
@@ -52,13 +52,13 @@ Eine Action wird durch eine Methode dargestellt die die Endung "Action" trägt.
 	}
 }</code></pre>
 
-Man kann eine initAction() definieren, welche vor jeder spezifischen Action aufgerufen wird.
-In den Actions hat man Zugriff auf diverse Getter wie zb getView/Layout/Request/Translation.
+Man kann eine "initAction()" definieren, welche vor jeder spezifischen Action aufgerufen wird.
+In den Actions hat man Zugriff auf diverse Objekte wie zb getView/Layout/Request/Translation.
 
 **Views**
 
 Eine neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
-Um im Controller kann man Werte an die Views via <pre><code>$this->getView()->set('key', 'value');</code></pre> übergeben. Das gleiche Verfahren gilt auch für das Layout, allerdings müsste aus getView, getLayout gemacht werden.
+Im Controller kann man Werte an die Views via <pre><code>$this->getView()->set('key', 'value');</code></pre> übergeben. Das gleiche Verfahren gilt auch für das Layout, allerdings müsste aus getView, getLayout gemacht werden.
 
 **Mappers**
 
@@ -71,14 +71,13 @@ So kann man also in einer Mappermethode zb folgenden Code verwenden:
 **Models**
 
 Ein neues Model sollte unter "/application/modules/modulkey/models/xy.php" abegelegt werden.
-In jedem Model sollte es für jede Eigenschaft einen Ensprechenden Getter bzw Setter geben.
+In jedem Model sollte es für jede Eigenschaft einen ensprechenden Getter bzw Setter geben.
 
 **Install**
 
 Für die Installation kann man im "intall" Ordner eine "install.sql" und eine "install.php" anlegen.
 In der "install.php" wird ein Array definiert mit Modulkonfigurationen.
 In der "install.sql" können die Statements zur Installation hinterlegt werden.
-
 
 **Translations**
 
