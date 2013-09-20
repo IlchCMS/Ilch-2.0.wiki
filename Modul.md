@@ -71,8 +71,7 @@ So kann man also in einer Mappermethode zb folgenden Code verwenden:
 **Models**
 
 Ein neues Model sollte unter "/application/modules/modulkey/models/xy.php" abegelegt werden.
-
-Sind von der Art identisch.
+In jedem Model sollte es für jede Eigenschaft einen Ensprechenden Getter bzw Setter geben.
 
 **Install**
 
@@ -83,4 +82,5 @@ In der "install.sql" können die Statements zur Installation hinterlegt werden.
 
 **Translations**
 
-Translations sind unter "/application/modules/modulkey/translations/translations_langkey.php" abzulegen
+Translations sind unter "/application/modules/modulkey/translations/translations_langkey.php" abzulegen.
+In dieser Datei wird ein PHP Array bestehend aus key/value Werten abgelegt.
