@@ -1,1 +1,1 @@
-Welcome to the Ilch-2.0 wiki!
+Welcome to the Ilch-2 wiki!
