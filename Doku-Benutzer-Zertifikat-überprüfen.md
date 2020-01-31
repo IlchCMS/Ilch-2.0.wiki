@@ -25,3 +25,5 @@ Auch im Admincenter von Ilch wird der Fingerabdruck des Zertifikats neben divers
 ![admincenter](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/zertifikat/zertifikat-admincenter.png)
 
 Lassen Sie sich von anderen Nutzern und/oder Ilch-Entwicklern bestätigen, dass der Fingerabdruck den Sie angezeigt bekommen, dem des aktuellen Zertifikats entspricht. Sollte dies nicht der Fall sein, haben Sie ein altes Zertifikat oder gar ein manipuliertes Zertifikat erhalten. Wenn Sie das Zertifikat von der offiziellen Ilch-Seite heruntergeladen haben und dennoch einen unerwarteten Fingerabdruck sehen, dann melden Sie dies bitte dem Ilch-Team. Danke.
+
+[<-- ZURÜCK](<!--#echo var="HTTP_REFERER" -->)
