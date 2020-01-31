@@ -3,7 +3,7 @@
 
 * [Systemanforderungen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Systemanforderung)
 
-* Installationsanleitung
+* [Installationsanleitung](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Installationsanleitung)
 
 * Signierte Updates, Module und Layouts
   * Wie halte ich Ilch auf den aktuellen Stand?
