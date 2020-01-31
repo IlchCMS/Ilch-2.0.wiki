@@ -6,7 +6,7 @@
 * [Installationsanleitung](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Installationsanleitung)
 
 * [Updates, Module und Layouts](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Signierte-Updates,-Module-und-Layouts)
-  * Wie halte ich Ilch auf den aktuellen Stand?
+  * [Wie halte ich Ilch auf den aktuellen Stand?](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Ilch-aktuell-halten)
   * Überprüfung des Zertifikats
   * Fehlermeldung "Layout/Modul war beschädigt oder manipuliert. Layout/Modul verworfen."
   * Fehlermeldung "Zertifikat fehlt oder ist abgelaufen."
