@@ -1,1 +1,1 @@
-Dokumentation ilch 2 | Copyright © 2004-2020 by [ilch.de](https://www.ilch.de/)
+Dokumentation für **ilch 2** | Content-Management-System | Copyright © 2004-2020 by [ilch.de](https://www.ilch.de/)
