@@ -7,4 +7,4 @@ Die Links zu den Inhaltsverzeichnissen der einzelnen Bibliotheken befinden sich 
 
 ***
 
-Weitere Informationen, Neuigkeiten und Hilfestellungen finden Sie auch auf unserer Webseite [www.ilch.de](https://www.ilch.de/).
+Weitere Informationen, Neuigkeiten und Hilfestellungen finden Sie auf unserer Webseite [www.ilch.de](https://www.ilch.de/).
