@@ -2,7 +2,7 @@
 * [Willkommen](https://github.com/IlchCMS/Ilch-2.0/wiki)
 
 **Doku-Benutzer**
-* [Inhaltsverzeichnis Benutzer](https://github.com/IlchCMS/Ilch-2.0/wiki)
+* [Inhaltsverzeichnis Benutzer](https://github.com/IlchCMS/Ilch-2.0/wiki/Wiki-Benutzer)
 
 **Doku-Entwickler**
 * [Inhaltsverzeichnis Entwickler](https://github.com/IlchCMS/Ilch-2.0/wiki)
