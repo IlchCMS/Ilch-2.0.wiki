@@ -56,5 +56,9 @@ Wählen Sie zunächst eines der Vorgegebenen Benutzungen der Seite aus oder ents
 ### Installieren
 Sollten keine Fehlermeldungen erscheinen, wurde die Installation erfolgreich durchgeführt und abgeschlossen. Nun können Sie auswählen ob Sie Ihre Seite im Frontend oder Backend aufrufen wollen.
 ![Bild8](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/ilch2_installat/ilch2install8.png)
+
+### Frontend
 ![Bild9](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/ilch2_installat/ilch2install9.png)
+
+### Backend
 ![Bild10](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/ilch2_installat/ilch2install10.png)
