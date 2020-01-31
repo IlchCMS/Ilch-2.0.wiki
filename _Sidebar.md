@@ -1,5 +1,5 @@
 **Wiki**
-* [Willkommen](https://github.com/IlchCMS/Ilch-2.0/Willkommen)
+* [Willkommen](https://github.com/IlchCMS/Ilch-2.0/wiki)
 
 **Doku-Benutzer**
 * [Inhaltsverzeichnis Benutzer](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer)
