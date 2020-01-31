@@ -58,7 +58,9 @@ Sollten keine Fehlermeldungen erscheinen, wurde die Installation erfolgreich dur
 ![Bild8](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/ilch2_installat/ilch2install8.png)
 
 ### Frontend
+Ansicht der Webseite
 ![Bild9](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/ilch2_installat/ilch2install9.png)
 
 ### Backend
+Ansicht des Administrationsbereiches
 ![Bild10](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/ilch2_installat/ilch2install10.png)
