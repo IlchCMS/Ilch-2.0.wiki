@@ -9,8 +9,7 @@ Damit Ilch reibungslos auf Ihrem Webserver oder Hostin-Paket läuft, müssen ein
 
 ## Ilch herunterladen und entpacken
 
-Laden Sie die aktuelle Version von Ilch herunter. [Download Link](http://www.ilch.de/ilch2/versions/master.zip).
-Entpacken Sie das Zip-File mit Rechtsklick auf das Zip-File und wählen Sie "hier entpacken" oder verwenden Sie für das Entpacken ein dafür geeignetes Zip-Programm (z.B. Winrar, Winzip, 7zip).
+Laden Sie die aktuelle Version von Ilch herunter. [Download Link](https://github.com/IlchCMS/Ilch-2.0/releases/latest). Entpacken Sie das Zip-File mit Rechtsklick auf das Zip-File und wählen Sie "hier entpacken" oder verwenden Sie für das Entpacken ein dafür geeignetes Zip-Programm (z.B. Winrar, Winzip, 7zip).
 
 ## Dateien übertragen
 
