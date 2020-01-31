@@ -1,4 +1,4 @@
-## Inhaltsverzeichnis - Wiki-Entwickler
+## Inhaltsverzeichnis - Dokumentation für Entwickler
 
 
 * Module
