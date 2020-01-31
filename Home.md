@@ -7,4 +7,4 @@ Die Links zu den verschiedenen Inhaltsverzeichnissen befinden sich in der Sideba
 
 ***
 
-Weitere Informationen und Hilfestellungen finden Sie auch auf unserer Webseite [https://www.ilch.de/](https://www.ilch.de/).
+Weitere Informationen und Hilfestellungen finden Sie auch auf unserer Webseite [www.ilch.de](https://www.ilch.de/).
