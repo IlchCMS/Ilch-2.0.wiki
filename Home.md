@@ -1,6 +1,6 @@
 ## Willkommen bei der ilch 2 - Dokumentation
 
-![Logo](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/logo/ilch_logo.png)
+![Logo](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/logo/ilch_logo_128.png)
 
 * Auf diesen Seiten werden Informationen für Benutzer, Designer und Entwickler bereitgestellt.
 
