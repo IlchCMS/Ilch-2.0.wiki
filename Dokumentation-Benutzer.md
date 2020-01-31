@@ -1,4 +1,4 @@
-## Inhaltsverzeichnis - Wiki-Benutzer
+## Inhaltsverzeichnis - Dokumentation für Benutzer
 
 
 * Systemanforderung
