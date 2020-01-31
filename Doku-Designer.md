@@ -1,4 +1,4 @@
-## Inhaltsverzeichnis Doku-Designer
+## Inhaltsverzeichnis - Dokumentation für Designer
 
 
 * Layout
