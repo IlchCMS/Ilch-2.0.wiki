@@ -1,7 +1,7 @@
 ## Inhaltsverzeichnis - Dokumentation für Benutzer
 
 
-* Systemanforderung
+* [Systemanforderungen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Systemanforderung)
 
 * Installationsanleitung
 
