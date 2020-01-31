@@ -11,7 +11,7 @@
   * [Fehlermeldung "Layout/Modul war beschädigt oder manipuliert. Layout/Modul verworfen."](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Layout-Modul-Fehler)
   * [Fehlermeldung "Zertifikat fehlt oder ist abgelaufen."](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Zertifikat-Fehler)
 
-* Update-Server
+* [Update-Server](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Update-Server)
 
 * E-Mail Sperrliste
 
