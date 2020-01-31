@@ -8,19 +8,13 @@
 
 * Entscheidend ist das der Server mit einem aktuellen Webserver ausgestattet ist. Ilch empfiehlt einen Apache Webserver, aber auch die Verwendung anderer Webserver wie z.B. dem Microsoft IIS ist möglich.
 
-* PHP Unterstützung
-  * Mindestens: ab Version 5.6
-  * Empfohlen: ab Version 7.2
-* MySQL Datenbank
-  * Mindestens: 5.5.3
-  * Empfohlen: aktuelle Version
-* Speicher/Webspace
-  * Mindestens: 50 MB Speicher um Ilch installieren zu können
-  * Empfohlen: 250 MB und mehr um u.a. Bilder für Galerie oder Avatare und Downloads speichern zu können
-* Apache-Webserver
-  * aktuelle Version
-* Windows-Webserver
-  * aktuelle Version
+Software | Mindestens | Empfohlen
+----- | ----- | -----
+PHP Unterstützung | Ab Version 5.6 | Ab Version 7.2
+MySQL Datenbank | 5.5.3 | aktuelle Version
+Speicher/Webspace | 50 MB Speicher um Ilch installieren zu können | 250 MB und mehr um u.a. Bilder für Galerie oder Avatare und Downloads speichern zu können
+Apache-Webserver | - | aktuelle Version
+Windows-Webserver | - | aktuelle Version
 
 ## Benötigte PHP Erweiterungen
 
