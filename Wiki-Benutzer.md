@@ -1,15 +1,24 @@
 ## Inhaltsverzeichnis - Wiki-Benutzer
 
+
 * Systemanforderung
+
 * Installationsanleitung
+
 * Signierte Updates, Module und Layouts
   * Wie halte ich Ilch auf den aktuellen Stand?
   * Überprüfung des Zertifikats
   * Fehlermeldung "Layout/Modul war beschädigt oder manipuliert. Layout/Modul verworfen."
   * Fehlermeldung "Zertifikat fehlt oder ist abgelaufen."
+
 * Update-Server
+
 * E-Mail Sperrliste
+
 * Probleme beim Login oder mit der "Angemeldet bleiben"-Funktion
+
 * Fehler nach dem Aktivieren von Mod-Rewrite
+
 * Inhalt in selber erstellten Boxen/Seiten oder eingegebener Code wird nicht übernommen
+
 * Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben
