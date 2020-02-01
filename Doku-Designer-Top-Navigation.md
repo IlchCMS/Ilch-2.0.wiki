@@ -78,7 +78,7 @@ In diesem ToDo wird die Navigation über das Menü3 ausgegeben, daher fügt man 
 ![editmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/editMenu.png)
 Jetzt haben wir eine Navigation mit Dropdown-Funktion.
 
-## Top-Navigation in der Mobile-Navigation hinzufügen
+## Top-Navigation für Mobile-Navigation hinzufügen
 
 ### Schritt 1 - Grundgerüst
 
