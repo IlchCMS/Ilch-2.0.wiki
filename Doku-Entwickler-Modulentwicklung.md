@@ -1,4 +1,20 @@
 ## Modul - Entwicklung
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#modul---entwicklung">Modul - Entwicklung</a>
+  <li><a href="#url-schema">Url Schema</a></li>
+  <li><a href="#controller">Controller</a></li>
+  <li><a href="#views">Views</a></li>
+  <li><a href="#mappers">Mappers</a></li>
+  <li><a href="#models">Models</a></li>
+  <li><a href="#models">Install</a></li>
+  <li><a href="#install">Translations</a></li>
+  <li><a href="#validations">Validations</a></li>
+</ul>
+<hr>
+</details>
 
 Um ein neues Modul anzulegen muss zuerst ein neuer Ordner unter "/application/modules" angelegt werden.
 Der Name des Ordners sollte den Modulkey widerspiegeln.
