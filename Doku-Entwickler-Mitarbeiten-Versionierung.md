@@ -10,6 +10,7 @@
     </ul>
   </li>
 </ul>
+<hr>
 </details>
 
 ### Forken vom Orginal Repository
