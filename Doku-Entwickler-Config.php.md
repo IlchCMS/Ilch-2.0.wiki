@@ -1,4 +1,42 @@
 ## Config.php
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#configphp">Config.php</a>
+    <ul>
+      <li><a href="#ereignisse">Ereignisse</a></li>
+      <li><a href="#config">$config</a>
+        <ul>
+          <li><a href="#key">key</a></li>
+          <li><a href="#version">version</a></li>
+          <li><a href="#icon_small">icon_small</a>
+            <ul>
+              <li><a href="#fontawesome-icon">FontAwesome Icon</a></li>
+              <li><a href="#eigenes-icon">Eigenes Icon</a></li>
+            </ul>
+          </li>
+          <li><a href="#system_module">system_module</a></li>
+          <li><a href="#author">author</a></li>
+          <li><a href="#link">link</a></li>
+          <li><a href="#official">official</a></li>
+          <li><a href="#islayout">isLayout</a></li>
+          <li><a href="#languages">languages</a></li>
+          <li><a href="#depends">depends</a></li>
+          <li><a href="#hide_menu">hide_menu</a></li>
+          <li><a href="#ilchcore">ilchCore</a></li>
+          <li><a href="#phpversion">phpVersion</a></li>
+        </ul>
+      </li>
+      <li><a href="#install-funktion">install Funktion</a></li>
+      <li><a href="#uninstall-funktion">uninstall Funktion</a></li>
+      <li><a href="#getinstallsql-funktion">getInstallSql Funktion</a></li>
+      <li><a href="#getupdate-funktion">getUpdate Funktion</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Die **config.php** ist wichtig zur Installation eines Moduls. Diese enthält sämtliche Informationen über das Module, welche während der Installation in die Datenbank geschrieben werden.
 
