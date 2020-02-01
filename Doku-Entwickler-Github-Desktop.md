@@ -8,6 +8,7 @@
     </ul>
   </li>
 </ul>
+<hr>
 </details>
 
 Mit GitHub Desktop ist die Nutzung von Git und die Mitarbeit an Ilch recht einfach.<br>
