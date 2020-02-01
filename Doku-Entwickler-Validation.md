@@ -530,7 +530,7 @@ Manchmal möchte man der Übersetzung noch weitere Parameter übergeben, dies is
 
 Es muss **immer** ein Array an die Methode `setErrorparameters` übergeben werden.
 
-### Übersetzung von Feldnamen überschreiben
+### Feldnamen-Übersetzung überschreiben
 Stimmen Feldnamen und Übersetzungsschlüssel nicht überein, können die Übersetzungsschlüssel auch überschrieben werden.
 ```php
 <?php
