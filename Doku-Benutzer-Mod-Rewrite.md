@@ -1,4 +1,12 @@
 ## Fehler nach dem Aktivieren von Mod-Rewrite
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#fehler-nach-dem-aktivieren-von-mod-rewrite">Fehler nach dem Aktivieren von Mod-Rewrite</a></li>
+</ul>
+<hr>
+</details>
 
 ![modrewriteadmin](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/mod-rewrite/modrewriteAdmincenter.png)
 
