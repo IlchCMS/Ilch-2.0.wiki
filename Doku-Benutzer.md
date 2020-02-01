@@ -13,7 +13,7 @@
 
 * [Update-Server](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Update-Server)
 
-* E-Mail Sperrliste
+* [E-Mail Sperrliste](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Email-Sperrliste)
 
 * Probleme beim Login oder mit der "Angemeldet bleiben"-Funktion
 
