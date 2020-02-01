@@ -5,7 +5,7 @@
 <ul>
   <li><a href="#pr%C3%BCfung-des-zertifikats">Prüfung des Zertifikats</a>
     <ul>
-      <li><a href="#%C3%9Cberpr%C3%BCfen-ob-das-richtige-zertifikat-vorliegt">Überprüfen ob das richtige Zertifikat vorliegt</a></li>
+      <li><a href="#%C3%9Cberpr%C3%BCfen-ob-das-richtige-zertifikat-vorliegt">Prüfen ob das richtige Zertifikat vorliegt</a></li>
       <li><a href="#fingerabdruck-unter-windows">Fingerabdruck unter Windows</a></li>
       <li><a href="#fingerabdruck-im-admincenter-von-ilch">Fingerabdruck im Admincenter von Ilch</a></li>
     </ul>
@@ -18,7 +18,7 @@ Das Zertifikat, welches benötigt wird um zu prüfen ob ein Update, Modul oder L
 
 Siehe auch [Signierte Updates, Module und Layouts](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Signierte-Updates,-Module-und-Layouts) "Handhabung von bereits abgelaufenen Zertifikaten".
 
-### Überprüfen ob das richtige Zertifikat vorliegt
+### Prüfen ob das richtige Zertifikat vorliegt
 
 Das Zertifikat kann durch einen Fingerabdruck eindeutig identifiziert werden. Anhand dieses Fingerabdrucks kann überprüft werden ob man das richtige Zertifikat hat. Der Fingerabdruck ist an mehreren Orten einsehbar.
 
