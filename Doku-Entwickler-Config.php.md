@@ -111,7 +111,7 @@ public $config = [
 Um ein Modul ein kleines Icon im Backend zu geben, benötigt es das hinzufügen von **icon_small**.
 Man kann jedes Icon von [FontAwesome](http://fontawesome.io/) angeben oder natürlich auch ein eigenes Icon verwenden.
 
-**FontAwesome Icon**
+#### FontAwesome Icon
 
 Wenn man ein Icon von [FontAwesome](http://fontawesome.io/) verwenden möchte, kann man einfach den Icon Namen von FontAwesome dafür verwenden.
 fa-ticket = ![fa-ticket](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/config/fa-ticket.png)
@@ -124,7 +124,7 @@ public $config = [
 ```
 Hier wurde mit **fa-ticket** die FontAwesome Methode verwendet.
 
-**Eigenes Icon**
+#### Eigenes Icon
 
 Ein eigenes Icon legt man am besten im Ordner "application/modules/moduleName/config/" ab und gibt es mit **iconName.png** an.
 ```php
