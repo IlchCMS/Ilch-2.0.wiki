@@ -2,7 +2,7 @@
 
 
 * [Module](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Modulentwicklung)
-  * config.php
+  * [config.php](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Config.php)
   * Arbeiten mit Ereignissen/Events
   * Unsignierte Module installieren
   * Captcha
