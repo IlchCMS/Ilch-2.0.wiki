@@ -1,4 +1,12 @@
 ## Inhalt in selber erstellten Boxen/Seiten oder eingegebener Code wird nicht übernommen
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#inhalt-in-selber-erstellten-boxenseiten-oder-eingegebener-code-wird-nicht-%C3%BCbernommen">Inhalt in selber erstellten Boxen/Seiten oder eingegebener Code wird nicht übernommen</a></li>
+</ul>
+<hr>
+</details>
 
 Aus Sicherheitsgründen wird seit **Ilch 2.1.26** eingegebener Code z.B. in Artikeln oder selbst erstellen Boxen/Seiten nur noch "gefiltert" ausgegeben. Dies wird in einigen Fällen dazu führen, dass die Ausgabe nicht mehr funktioniert oder anders aussieht als erwartet. Die Änderungen wurden nötig, da ein Benutzer mit den Rechten eines Administrators (komplett oder auch nur für einige Module) leicht Schaden anrichten konnte.
 
