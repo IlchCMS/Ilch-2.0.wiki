@@ -6,7 +6,7 @@
   * [Arbeiten mit Ereignissen/Events](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Ereignisse-Events)
   * [Unsignierte Module installieren](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Unsignierte-Module)
   * [Captcha](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Captcha)
-  * E-Mail Sperrliste
+  * [E-Mail Sperrliste](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Email-Sperrliste)
   * getConfig()->get() und getConfig()->set()
 
 * Schnittstellen
