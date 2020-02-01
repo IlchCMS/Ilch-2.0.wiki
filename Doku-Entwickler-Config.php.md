@@ -439,7 +439,8 @@ public function getUpdate($installedVersion)
 }
 ```
 
-**Diverse andere Aktionen**
+### Diverse andere Aktionen
+
 ```php
 public function getUpdate($installedVersion)
 {
