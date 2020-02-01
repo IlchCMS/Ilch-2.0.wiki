@@ -1,4 +1,18 @@
 ## Überprüfung des Zertifikats
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#%C3%9Cberpr%C3%BCfung-des-zertifikats">Überprüfung des Zertifikats</a>
+    <ul>
+      <li><a href="#%C3%9Cberpr%C3%BCfen-ob-das-richtige-zertifikat-vorliegt">Überprüfen ob das richtige Zertifikat vorliegt</a></li>
+      <li><a href="#fingerabdruck-unter-windows">Fingerabdruck unter Windows</a></li>
+      <li><a href="#fingerabdruck-im-admincenter-von-ilch">Fingerabdruck im Admincenter von Ilch</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Das Zertifikat, welches benötigt wird um zu prüfen ob ein Update, Modul oder Layout von den Ilch-Entwicklern kommt und nicht zwischenzeitlich manipuliert wurde, wird durch Updates aktuell gehalten. Sollte dennoch der Fall eintreten, dass das Zertifikat abgelaufen ist, weil z.B. lange keine Updates installiert wurden, ist es erforderlich das Zertifikat manuell zu aktualisieren. Das aktuelle Zertifikat kann hierfür von der offiziellen Ilch-Seite heruntergeladen werden. Nachdem geprüft wurde ob das richtige Zertifikat vorliegt, muss das alte Zertifikat durch das aktuelle ersetzt werden. Das Zertifikat liegt im Ordner "certificate" und hat den Dateinamen "Certificate.crt".
 
