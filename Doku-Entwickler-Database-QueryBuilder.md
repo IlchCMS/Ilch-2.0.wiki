@@ -1,5 +1,6 @@
 ## Database QueryBuilder
 <details closed>
+<hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#database-querybuilder">Database QueryBuilder</a>
