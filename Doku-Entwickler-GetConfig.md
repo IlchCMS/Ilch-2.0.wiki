@@ -3,7 +3,7 @@
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
-  <li><a href="#getconfig">GetConfig</a>
+  <li><a href="#getconfig">GetConfig</a></li>
 </ul>
 <hr>
 </details>
