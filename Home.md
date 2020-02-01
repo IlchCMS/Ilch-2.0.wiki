@@ -6,7 +6,8 @@ Auf diesen Seiten werden Informationen für [Benutzer](https://github.com/IlchCM
 
 ilch 2 bietet ein einfach erweiterbares Grundsystem, welches keinerlei Kenntnisse in Programmiersprachen voraussetzt. Viele Module und Designs lassen sich ohne viel Aufwand installieren.
 
-Die Links zu den Inhaltsverzeichnissen der einzelnen Bibliotheken befinden sich in der Sidebar auf der rechten Seite. 
-
 Mit Eigeninitiative und Hilfe des Community Forums kann jeder die nötigen Grundkenntnisse erwerben, um sich sein ilch 2 individuell zu erweitern. Weitere Informationen, Neuigkeiten und Hilfestellungen finden Sie auch auf unserer Webseite unter [www.ilch.de](https://www.ilch.de/).
+
+Die Links zu den Inhaltsverzeichnissen der einzelnen Bibliotheken befinden sich in der Sidebar auf der rechten Seite.
+<br><br>
 
