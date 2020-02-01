@@ -1,4 +1,12 @@
 ## Captcha
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#captcha">Captcha</a>
+</ul>
+<hr>
+</details>
 
 _captchaNeeded() verfügbar ab Ilch 2.1.8._
 
