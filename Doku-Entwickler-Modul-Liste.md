@@ -1,4 +1,20 @@
 ## Modul-Liste
+<details closed>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#modul-liste">Modul-Liste</a>
+    <ul>
+      <li><a href="#system">System</a></li>
+      <li><a href="#variable">Variable</a></li>
+      <li><a href="#in-bearbeitung">In Bearbeitung</a></li>
+    </ul>
+  <li><a href="#module-stop">Module STOP</a>
+    <ul>
+      <li><a href="#in-planung">In Planung</a></li>
+    </ul>
+  </li>
+</ul>
+</details>
 
 ### System
 1. Artikel
