@@ -1,4 +1,12 @@
 ## Unsignierte Module installieren
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#unsignierte-module-installieren">Unsignierte Module installieren</a>
+</ul>
+<hr>
+</details>
 
 > **Diese Anleitung ist nicht für Benutzer von Ilch 2 gedacht. Nicht signierte Module bzw. Module aus anderer Quelle als den Updateservern können schädlich sein, indem sie z.B. Hintertüren enthalten oder Informationen ausspähen. Module, die von den Updateservern installiert werden, sind signiert und wurden vorher überprüft. Benutzern wird daher empfohlen Module nur von den Updateservern zu installieren.**
 
