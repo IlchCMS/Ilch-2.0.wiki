@@ -1,5 +1,6 @@
 ## Mitarbeiten und Versionierung
 <details closed>
+<hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#mitarbeiten-und-versionierung">Mitarbeiten und Versionierung</a>
