@@ -6,7 +6,7 @@
   <li><a href="#mitarbeiten-und-versionierung">Mitarbeiten und Versionierung</a>
     <ul>
       <li><a href="#forken-vom-orginal-repository">Forken vom Orginal Repository</a></li>
-      <li><a href="#%C3%84nderungen--aktualisieren">Änderungen / Aktualisieren</a></li>
+      <li><a href="#anpassungen--aktualisieren">Anpassungen / Aktualisieren</a></li>
       <li><a href="#n%C3%BCtzliche-tools">Nützliche Tools</a></li>
     </ul>
   </li>
