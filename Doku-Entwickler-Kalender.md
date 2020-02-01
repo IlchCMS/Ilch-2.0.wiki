@@ -1,4 +1,33 @@
 ## Termine/Events im Kalender anzeigen (in Bearbeitung)
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#termineevents-im-kalender-anzeigen-in-bearbeitung">Termine/Events im Kalender anzeigen (in Bearbeitung)</a>
+    <ul>
+      <li><a href="#controllers">Controllers</a></li>
+      <li><a href="#views">Views</a>
+        <ul>
+          <li><a href="#pflicht">Pflicht</a>
+            <ul>
+              <li><a href="#etitle">$e['title']</a></li>
+              <li><a href="#estart">$e['start']</a></li>
+              <li><a href="#eend">$e['end']</a></li>
+            </ul>
+          </li>
+          <li><a href="#optional">Optional</a>
+            <ul>
+              <li><a href="#ecolor">$e['color']</a></li>
+              <li><a href="#eurl">$e['url']</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 _Voraussetzung: Kalender (calendar) Module_
 
