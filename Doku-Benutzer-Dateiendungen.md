@@ -1,4 +1,12 @@
 ## Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#meldung-sie-haben-versucht-eine-unerlaubte-dateiendung-einzutragen-wird-ausgegeben">Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben</a></li>
+</ul>
+<hr>
+</details>
 
 ![mediaExtensionBlacklist](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/extensions/mediaExtensionBlacklist.png)
 
