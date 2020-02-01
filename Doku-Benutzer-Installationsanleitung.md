@@ -1,4 +1,32 @@
 ## Installationsanleitung
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#installationsanleitung">Installationsanleitung</a>
+    <ul>
+      <li><a href="#systemvoraussetzungen-pr%C3%BCfen">Systemvoraussetzungen prüfen</a></li>
+      <li><a href="#ilch-herunterladen-und-entpacken">Ilch herunterladen und entpacken</a></li>
+      <li><a href="#dateien-%C3%BCbertragen">Dateien übertragen</a></li>
+      <li><a href="#datenbank-anlegen">Datenbank anlegen</a></li>
+      <li><a href="#installation-starten">Installation starten</a>
+        <ul>
+          <li><a href="#willkommen">Willkommen</a></li>
+          <li><a href="#lizenz">Lizenz</a></li>
+          <li><a href="#system%C3%BCberpr%C3%BCfung">Systemüberprüfung</a></li>
+          <li><a href="#db-verbindung">DB Verbindung</a></li>
+          <li><a href="#datenbankauswahl">Datenbankauswahl</a></li>
+          <li><a href="#konfiguration">Konfiguration</a></li>
+          <li><a href="#installieren">Installieren</a></li>
+        </ul>
+      </li>
+      <li><a href="#frontend">Frontend</a></li>
+      <li><a href="#backend">Backend</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Die folgende Installationsanleitung für Ilch 2 beschreibt, wie Sie Ilch innerhalb weniger Minuten auf Ihrem Webspace korrekt und ohne Fehler installieren. Wir begleiten Sie hierbei Schritt für Schritt bei der Installation bis hin zur Inbetriebnahme Ihrer Webseite und erklären dabei alle notwendigen Tricks und Kniffe.
 
