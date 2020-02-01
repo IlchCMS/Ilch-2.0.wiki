@@ -1,8 +1,19 @@
 ## Programmierstil
+<details closed>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#programmierstil">Programmierstil</a>
+    <ul>
+      <li><a href="#beispiel">Beispiel</a></li>
+    </ul>
+  </li>
+</ul>
+</details>
+
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md
 
-#### Beispiel:
+### Beispiel:
 ```php
 public function showAction()
 {
