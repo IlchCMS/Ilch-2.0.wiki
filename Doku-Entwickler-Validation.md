@@ -8,15 +8,15 @@
       <li><a href="#mit-den-fehlern-arbeiten">Mit den Fehlern arbeiten</a>
         <ul>
           <li><a href="#auf-vorhandene-fehler-pr%C3%BCfen">Auf vorhandene Fehler prüfen</a></li>
-          <li><a href="#">Fehlermeldungen auslesen</a></li>
-          <li><a href="#">Prüfen, ob ein bestimmtes Feld einen Fehler hat</a></li>
+          <li><a href="#fehlermeldungen-auslesen">Fehlermeldungen auslesen</a></li>
+          <li><a href="#pr%C3%BCfen-ob-ein-bestimmtes-feld-einen-fehler-hat">Prüfen, ob ein bestimmtes Feld einen Fehler hat</a></li>
         </ul>
       </li>
-      <li><a href="#">Verfügbare Validatoren</a>
+      <li><a href="#verf%C3%BCgbare-validatoren">Verfügbare Validatoren</a>
         <ul>
-          <li><a href="#">Captcha</a>
+          <li><a href="#captcha">Captcha</a>
             <ul>
-              <li><a href="#">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#">Email</a>
