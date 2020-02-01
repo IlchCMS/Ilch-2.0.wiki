@@ -18,7 +18,7 @@
   * [Programmierstil](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Programmierstil)
   * [Mitarbeiten und Versionierung](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Mitarbeiten-Versionierung)
     * [Mitarbeiten mit GitHub Desktop und der Internetseite](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Github-Desktop)
-  * Modul-Liste
+  * [Modul-Liste](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Modul-Liste)
   * Konzept
   * Database QueryBuilder
   * Validation
