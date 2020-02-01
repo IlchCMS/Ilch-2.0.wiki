@@ -1,4 +1,25 @@
 ## Schnittstelle für Meldungen/Benachrichtigungen im Admincenter
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#schnittstelle-f%C3%BCr-meldungenbenachrichtigungen-im-admincenter">Schnittstelle für Meldungen/Benachrichtigungen im Admincenter</a>
+    <ul>
+      <li><a href="#mapper">Mapper</a></li>
+      <li><a href="#models">Models</a></li>
+      <li><a href="#hinzuf%C3%BCgen-einer-meldung">Hinzufügen einer Meldung</a></li>
+      <li><a href="#aktualisieren-einer-meldung">Aktualisieren einer Meldung</a></li>
+      <li><a href="#abfragen-der-meldungen-eines-moduls">Abfragen der Meldungen eines Moduls</a></li>
+      <li><a href="#l%C3%B6schen-von-meldungen">Löschen von Meldungen</a></li>
+      <li><a href="#pr%C3%BCfen-ob-ein-modul-noch-die-erlaubnis-hat-meldungen-einzutragen-oder-welches-limit-eingetragen-ist">Prüfen ob ein Modul noch die Erlaubnis hat Meldungen einzutragen oder welches Limit eingetragen ist</a></li>
+      <li><a href="#pr%C3%BCfen-ob-ein-notificationmodel-g%C3%BCltig-ist">Prüfen ob ein NotificationModel gültig ist</a></li>
+      <li><a href="#%C3%9Cbersicht-aller-funktionen-der-mapper">Übersicht aller Funktionen der Mapper</a></li>
+      <li><a href="#%C3%9Cbersicht-der-eigenschaften-der-models">Übersicht der Eigenschaften der Models</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Auf der Startseite des Admincenter werden Meldungen angezeigt, die über diese Schnittstelle eingetragen wurden. Die Administratoren können hier die Meldungen löschen oder dem Modul die Erlaubnis zum Eintragen von Meldungen entziehen.
 
