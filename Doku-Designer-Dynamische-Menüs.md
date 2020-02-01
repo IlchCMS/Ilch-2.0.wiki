@@ -3,10 +3,9 @@
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
-  <li><a href="#systemanforderungen">Systemanforderungen</a>
+  <li><a href="#dynamische-men%C3%BCs">Dynamische Menüs</a>
     <ul>
-      <li><a href="#webserver---voraussetzungen">Webserver - Voraussetzungen</a></li>
-      <li><a href="#ben%C3%B6tigte-php-erweiterungen">Benötigte PHP Erweiterungen</a></li>
+      <li><a href="#allow-nesting">allow-nesting</a></li>
     </ul>
   </li>
 </ul>
