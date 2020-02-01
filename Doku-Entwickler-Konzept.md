@@ -1,4 +1,15 @@
 ## Konzept
+<details closed>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#konzept">Konzept</a>
+    <ul>
+      <li><a href="#wichtig">Wichtig</a></li>
+      <li><a href="#weniger-wichtig">Weniger Wichtig</a></li>
+    </ul>
+  </li>
+</ul>
+</details>
 
 ### Wichtig
 * App - Suche
