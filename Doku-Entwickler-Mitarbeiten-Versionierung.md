@@ -20,7 +20,7 @@
 `git clone {your ssh clone path}`
 3. Erstelle einen pull request, sobald du deine Änderungen in deinen Klon hochgeladen(gepusht) hast.
 
-### Änderungen / Aktualisieren
+### Anpassungen / Aktualisieren
 1. Commite deine Änderungen mittels:<br>
 `git commit . -m "commitmsg"`
 2. Erstelle einen Remote:<br>
