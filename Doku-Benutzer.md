@@ -21,4 +21,4 @@
 
 * [Inhalt in selber erstellten Boxen/Seiten oder eingegebener Code wird nicht übernommen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Inhalt-eigene-Boxen-Seiten)
 
-* Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben
+* [Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Dateiendungen)
