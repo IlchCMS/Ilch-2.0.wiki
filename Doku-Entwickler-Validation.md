@@ -90,7 +90,7 @@
           <li><a href="#weitere-parameter-f%C3%BCr-die-%C3%9Cbersetzung-%C3%BCbergeben">Weitere Parameter für die Übersetzung übergeben</a></li>
         </ul>
       </li>
-      <li><a href="#feldnamen-%C3%9Cbersetzung-%C3%BCberschreiben">Feldnamen-Übersetzung überschreiben</a></li>
+      <li><a href="#feldnamen-%C3%9Cbersetzung-%C3%BCberschreiben">Feldnamenübersetzung überschreiben</a></li>
       <li><a href="#fehlermeldungen-%C3%BCberschreiben">Fehlermeldungen überschreiben</a></li>
       <li><a href="#breakchain">BreakChain</a></li>
     </ul>
@@ -530,7 +530,7 @@ Manchmal möchte man der Übersetzung noch weitere Parameter übergeben, dies is
 
 Es muss **immer** ein Array an die Methode `setErrorparameters` übergeben werden.
 
-### Feldnamen-Übersetzung überschreiben
+### Feldnamenübersetzung überschreiben
 Stimmen Feldnamen und Übersetzungsschlüssel nicht überein, können die Übersetzungsschlüssel auch überschrieben werden.
 ```php
 <?php
