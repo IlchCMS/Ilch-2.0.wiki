@@ -5,7 +5,7 @@
 <ul>
   <li><a href="#pr%C3%BCfung-des-zertifikats">Prüfung des Zertifikats</a>
     <ul>
-      <li><a href="#%C3%9Cberpr%C3%BCfen-ob-das-richtige-zertifikat-vorliegt">Prüfen ob das richtige Zertifikat vorliegt</a></li>
+      <li><a href="#pr%C3%BCfen-ob-das-richtige-zertifikat-vorliegt">Prüfen ob das richtige Zertifikat vorliegt</a></li>
       <li><a href="#fingerabdruck-unter-windows">Fingerabdruck unter Windows</a></li>
       <li><a href="#fingerabdruck-im-admincenter-von-ilch">Fingerabdruck im Admincenter von Ilch</a></li>
     </ul>
