@@ -19,6 +19,6 @@
 
 * [Fehler nach dem Aktivieren von Mod-Rewrite](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Mod-Rewrite)
 
-* Inhalt in selber erstellten Boxen/Seiten oder eingegebener Code wird nicht übernommen
+* [Inhalt in selber erstellten Boxen/Seiten oder eingegebener Code wird nicht übernommen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Inhalt-eigene-Boxen-Seiten)
 
 * Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben
