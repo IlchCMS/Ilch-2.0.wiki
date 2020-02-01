@@ -1,5 +1,6 @@
 ## Validation
 <details closed>
+<hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#validation">Validation</a>
@@ -95,6 +96,7 @@
     </ul>
   </li>
 </ul>
+<hr>
 </details>
 
 ### Einfache Nutzung
