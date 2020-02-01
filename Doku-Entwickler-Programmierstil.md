@@ -1,5 +1,6 @@
 ## Programmierstil
 <details closed>
+<hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#programmierstil">Programmierstil</a>
