@@ -10,7 +10,7 @@
   * [getConfig()->get() und getConfig()->set()](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-GetConfig)
 
 * Schnittstellen
-  * Meldungen/Benachrichtigungen im Admincenter
+  * [Meldungen/Benachrichtigungen im Admincenter](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Meldungen-Admincenter)
   * Termine/Events im Kalender anzeigen
   * Link- und Meta-Tags dynamisch einfügen
 
