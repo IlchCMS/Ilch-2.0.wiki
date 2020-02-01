@@ -1,5 +1,6 @@
 ## Inhaltsverzeichnis - Dokumentation für Entwickler
 
+![Logo](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/logo/developer.png)
 
 * [Module](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Modulentwicklung)
   * [config.php](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Config.php)
