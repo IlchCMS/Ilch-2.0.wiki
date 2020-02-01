@@ -1,9 +1,9 @@
-## Überprüfung des Zertifikats
+## Prüfung des Zertifikats
 <details closed>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
-  <li><a href="#%C3%9Cberpr%C3%BCfung-des-zertifikats">Überprüfung des Zertifikats</a>
+  <li><a href="pr%C3%BCfung-des-zertifikats">Überprüfung des Zertifikats</a>
     <ul>
       <li><a href="#%C3%9Cberpr%C3%BCfen-ob-das-richtige-zertifikat-vorliegt">Überprüfen ob das richtige Zertifikat vorliegt</a></li>
       <li><a href="#fingerabdruck-unter-windows">Fingerabdruck unter Windows</a></li>
