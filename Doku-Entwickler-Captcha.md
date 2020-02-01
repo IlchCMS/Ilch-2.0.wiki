@@ -3,7 +3,7 @@
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
-  <li><a href="#captcha">Captcha</a>
+  <li><a href="#captcha">Captcha</a></li>
 </ul>
 <hr>
 </details>
