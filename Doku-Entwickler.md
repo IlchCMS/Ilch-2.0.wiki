@@ -16,7 +16,7 @@
 
 * Sonstiges
   * [Programmierstil](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Programmierstil)
-  * Mitarbeiten und Versionierung
+  * [Mitarbeiten und Versionierung](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Mitarbeiten-Versionierung)
     * Mitarbeiten mit GitHub Desktop und der Internetseite
   * Modul-Liste
   * Konzept
