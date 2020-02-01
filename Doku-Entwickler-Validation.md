@@ -7,7 +7,7 @@
       <li><a href="#einfache-nutzung">Einfache Nutzung</a></li>
       <li><a href="#mit-den-fehlern-arbeiten">Mit den Fehlern arbeiten</a>
         <ul>
-          <li><a href="#">Auf vorhandene Fehler prüfen</a></li>
+          <li><a href="#auf-vorhandene-fehler-pr%C3%BCfen">Auf vorhandene Fehler prüfen</a></li>
           <li><a href="#">Fehlermeldungen auslesen</a></li>
           <li><a href="#">Prüfen, ob ein bestimmtes Feld einen Fehler hat</a></li>
         </ul>
@@ -149,6 +149,17 @@ Wenn die Validation fehlerhaft war, ist es wichtig zu wissen, wie man mit diesen
 Die ErrorBag-Instanz bietet einige Methoden, die das Ausgeben und Prüfen der Fehler vereinfacht.
 
 #### Auf vorhandene Fehler prüfen
+```php
+<?php
+    //...
+
+    $errorBag->getErrorMessages();
+
+    //...
+```
+Gibt, wie der Name vermuten lässt, einen booleschen Wert zurück. True, wenn Fehler vorhanden sind, oder False, wenn keine vorhanden sind.
+
+#### Fehlermeldungen auslesen
 ```php
 <?php
     //...
