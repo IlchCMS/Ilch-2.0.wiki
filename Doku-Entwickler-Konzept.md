@@ -1,5 +1,6 @@
 ## Konzept
 <details closed>
+<hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#konzept">Konzept</a>
