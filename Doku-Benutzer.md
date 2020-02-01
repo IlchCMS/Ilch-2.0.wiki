@@ -1,5 +1,6 @@
 ## Inhaltsverzeichnis - Dokumentation für Benutzer
 
+![Logo](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/logo/user.png)
 
 * [Systemanforderungen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Systemanforderung)
 
