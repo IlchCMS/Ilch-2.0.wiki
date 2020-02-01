@@ -83,7 +83,7 @@ In jedem Model sollte es für jede Eigenschaft einen entsprechenden Getter bzw. 
 
 ## Install
 
-Für die Installation kann man im "config" Ordner eine "[config.php](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler)" anlegen.
+Für die Installation kann man im "config" Ordner eine "[config.php](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Config.php)" anlegen.
 In dieser Datei wird ein Array definiert mit Modulkonfigurationen.
 
 ## Translations
