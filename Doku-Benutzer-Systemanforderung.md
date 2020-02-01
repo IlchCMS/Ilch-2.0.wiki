@@ -2,7 +2,7 @@
 
 * Im Vergleich zu anderer Software wird das Content Management System Ilch nicht auf Ihrem lokalen Computer installiert. Die Installation von Ilch erfolgt auf einem Webserver. Damit Ilch auf diesem Webserver läuft, muss dieser einige Standards unterstützen.
 
-## Webserver - Voraussetzungen
+### Webserver - Voraussetzungen
 
 * Das Betriebssystem Ihres Servers ist für Ilch nicht entscheidend. Sie können Ilch auf Servern mit Windows, Linux oder Mac Betriebssystemen installieren.
 
@@ -16,7 +16,7 @@ Speicher/Webspace | 50 MB Speicher um Ilch installieren zu können | 250 MB und 
 Apache-Webserver | - | aktuelle Version
 Windows-Webserver | - | aktuelle Version
 
-## Benötigte PHP Erweiterungen
+### Benötigte PHP Erweiterungen
 
 * cURL
 * gd
