@@ -15,7 +15,7 @@
   * [Link- und Meta-Tags dynamisch einfügen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Tags)
 
 * Sonstiges
-  * Programmierstil
+  * [Programmierstil](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Programmierstil)
   * Mitarbeiten und Versionierung
     * Mitarbeiten mit GitHub Desktop und der Internetseite
   * Modul-Liste
