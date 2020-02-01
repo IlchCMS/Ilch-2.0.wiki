@@ -60,7 +60,7 @@ Jetzt haben wir eine Navigation mit Dropdown-Funktion.
 
 ## Top-Navigation in der Mobile-Navigation hinzufügen
 
-### Schritt 1 Grundgerüst
+### Schritt 1 - Grundgerüst
 
 Folgenden Code in die **application/layouts/clan3columns/index.php** nach der Zeile 25 hinzufügen:
 ```html
@@ -79,7 +79,7 @@ Folgenden Code in die **application/layouts/clan3columns/index.php** nach der Ze
 </div>
 ```
 
-### Schritt 2 Stylen
+### Schritt 2 - Stylen
 
 Folgenden Code in die application/layouts/clan3columns/style.css hinzufügen. Dies ist notwendig um einen Bug zu vermeiden.
 ```css
