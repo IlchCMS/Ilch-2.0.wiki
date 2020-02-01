@@ -1,4 +1,4 @@
-### Top-Navigation
+## Top-Navigation
 <details closed>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
