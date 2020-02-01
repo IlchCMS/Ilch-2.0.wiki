@@ -1,4 +1,14 @@
 ## Github Desktop und GitHub Internetseite
+<details closed>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#github-desktop-und-github-internetseite">Github Desktop und GitHub Internetseite</a>
+    <ul>
+      <li><a href="#weitere-informationen">Weitere Informationen</a></li>
+    </ul>
+  </li>
+</ul>
+</details>
 
 Mit GitHub Desktop ist die Nutzung von Git und die Mitarbeit an Ilch recht einfach.<br>
 https://desktop.github.com/
