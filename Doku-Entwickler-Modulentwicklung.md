@@ -74,7 +74,7 @@ $this->db()
 ```
 steht im Mapper der Standard-Datenbankadapter zu Verfügung.
 
-In Mappermethoden kann und sollte man den [QueryBuilder](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler) verwenden, um SQL Queries zusammenzubauen und auszuführen.
+In Mappermethoden kann und sollte man den [QueryBuilder](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Database-QueryBuilder) verwenden, um SQL Queries zusammenzubauen und auszuführen.
 
 ## Models
 
