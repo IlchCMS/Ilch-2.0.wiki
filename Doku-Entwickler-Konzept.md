@@ -9,6 +9,7 @@
     </ul>
   </li>
 </ul>
+<hr>
 </details>
 
 ### Wichtig
