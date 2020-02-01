@@ -24,6 +24,7 @@
     </ul>
   </li>
 </ul>
+<hr>
 </details>
 
 Der QueryBuilder sollte direkt vom Mysql erstellt werden (also $this->db() in einem Mapper z.B.). Es gibt 4 verschiedene QueryBuilder für die verschiedenen Arten von Queries:
