@@ -7,7 +7,7 @@
     <ul>
       <li><a href="#signieren-des-updates">Signieren des Updates</a></li>
       <li><a href="#verifizieren-des-updates">Verifizieren des Updates</a></li>
-      <li><a href="#ablauf">Übersicht</a></li>
+      <li><a href="#ablauf">Ablauf</a></li>
       <li><a href="#aktualisieren-des-zertifikats">Aktualisieren des Zertifikats</a></li>
       <li><a href="#handhabung-von-bereits-abgelaufenen-zertifikaten">Handhabung von bereits abgelaufenen Zertifikaten</a></li>
     </ul>
