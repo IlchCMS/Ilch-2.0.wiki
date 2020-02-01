@@ -13,8 +13,8 @@
       <li><a href="#l%C3%B6schen-von-meldungen">Löschen von Meldungen</a></li>
       <li><a href="#pr%C3%BCfen-ob-ein-modul-noch-die-erlaubnis-hat-meldungen-einzutragen-oder-welches-limit-eingetragen-ist">Prüfen ob ein Modul noch die Erlaubnis hat Meldungen einzutragen oder welches Limit eingetragen ist</a></li>
       <li><a href="#pr%C3%BCfen-ob-ein-notificationmodel-g%C3%BCltig-ist">Prüfen ob ein NotificationModel gültig ist</a></li>
-      <li><a href="#%C3%9Cbersicht-aller-funktionen-der-mapper">Übersicht aller Funktionen der Mapper</a></li>
-      <li><a href="#%C3%9Cbersicht-der-eigenschaften-der-models">Übersicht der Eigenschaften der Models</a></li>
+      <li><a href="#auflistung-aller-funktionen-der-mapper">Auflistung aller Funktionen der Mapper</a></li>
+      <li><a href="#auflistung-der-eigenschaften-der-models">Auflistung der Eigenschaften der Models</a></li>
     </ul>
   </li>
 </ul>
