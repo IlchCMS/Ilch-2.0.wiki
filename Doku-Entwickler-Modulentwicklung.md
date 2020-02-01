@@ -4,14 +4,17 @@
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#modul---entwicklung">Modul - Entwicklung</a>
-  <li><a href="#url-schema">Url Schema</a></li>
-  <li><a href="#controller">Controller</a></li>
-  <li><a href="#views">Views</a></li>
-  <li><a href="#mappers">Mappers</a></li>
-  <li><a href="#models">Models</a></li>
-  <li><a href="#models">Install</a></li>
-  <li><a href="#install">Translations</a></li>
-  <li><a href="#validations">Validations</a></li>
+    <ul>
+      <li><a href="#url-schema">Url Schema</a></li>
+      <li><a href="#controller">Controller</a></li>
+      <li><a href="#views">Views</a></li>
+      <li><a href="#mappers">Mappers</a></li>
+      <li><a href="#models">Models</a></li>
+      <li><a href="#models">Install</a></li>
+      <li><a href="#install">Translations</a></li>
+      <li><a href="#validations">Validations</a></li>
+    </ul>
+  </li>
 </ul>
 <hr>
 </details>
@@ -38,7 +41,7 @@ Beim Aufruf der Adresse "localhost/index.php/news/index/save" wird demnach das M
 
 ![modulentwicklung](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/modulentwicklun/img_2787.png)
 
-## Controller
+### Controller
 
 Ein neuer Controller ist unter "/application/modules/modulkey/controllers/" abzulegen.
 Ein neuer Admin - Controller ist unter "/application/modules/modulkey/controllers/admin" abzulegen.
@@ -72,7 +75,7 @@ class Page_IndexController extends Ilch_Controller_Frontend
 Man kann eine "initAction()" definieren, welche vor jeder spezifischen Action aufgerufen wird.
 In den Actions hat man Zugriff auf diverse Objekte wie z.B. getView/Layout/Request/Translation.
 
-## Views
+### Views
 
 Eine neue View ist unter "/application/modules/modulkey/views/controllerkey/actionkey.php" abzulegen.
 Im Controller kann man Werte an die Views via
@@ -81,7 +84,7 @@ $this->getView()->set('key', 'value');
 ```
 übergeben. Das gleiche Verfahren gilt auch für das Layout, allerdings müsste aus getView, getLayout gemacht werden.
 
-## Mappers
+### Mappers
 
 Ein neuer Mapper sollte unter "/application/modules/modulkey/mappers/xy.php" abegelegt werden.
 Mit
@@ -92,21 +95,21 @@ steht im Mapper der Standard-Datenbankadapter zu Verfügung.
 
 In Mappermethoden kann und sollte man den [QueryBuilder](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Database-QueryBuilder) verwenden, um SQL Queries zusammenzubauen und auszuführen.
 
-## Models
+### Models
 
 Ein neues Model sollte unter "/application/modules/modulkey/models/xy.php" abgelegt werden.
 In jedem Model sollte es für jede Eigenschaft einen entsprechenden Getter bzw. Setter geben.
 
-## Install
+### Install
 
 Für die Installation kann man im "config" Ordner eine "[config.php](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Config.php)" anlegen.
 In dieser Datei wird ein Array definiert mit Modulkonfigurationen.
 
-## Translations
+### Translations
 
 Translations sind unter "/application/modules/modulkey/translations/translations_langkey.php" abzulegen.
 In dieser Datei wird ein PHP Array bestehend aus key/value Werten abgelegt.
 
-## Validations
+### Validations
 
 Um Benutzereingaben einfach und an einem Ort zu überprüfen, kann die [Validator-Klasse](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler) benutzt werden.
