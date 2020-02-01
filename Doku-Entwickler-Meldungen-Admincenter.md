@@ -102,7 +102,7 @@ if ($notificationsMapper->isValidNotification($notificationModel)) {
 ```
 Es gibt noch weitere Funktionen, welche allerdings nicht von einem Modul aufgerufen werden sollten.
 
-### Übersicht aller Funktionen der Mapper
+### Auflistung aller Funktionen der Mapper
 Modules\Admin\Mappers\Notifications<br>
 https://github.com/IlchCMS/Ilch-2.0/blob/master/application/modules/admin/mappers/Notifications.php
 ```php
@@ -148,7 +148,7 @@ public function addPermissionForModule(NotificationPermissionModel $permission)
 public function deletePermissionOfModule($module)
 ```
 
-### Übersicht der Eigenschaften der Models
+### Auflistung der Eigenschaften der Models
 Modules\Admin\Models\Notification<br>
 https://github.com/IlchCMS/Ilch-2.0/blob/master/application/modules/admin/models/Notification.php
 * Id
