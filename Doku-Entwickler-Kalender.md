@@ -54,21 +54,21 @@ echo json_encode($events);
 ```
 Hier werden alle Veranstaltungen in ein Array geschrieben welches mit Informationen von der Veranstaltung gefüllt wird.
 
-### Pflicht
+#### Pflicht
 
-#### $e['title']
+##### $e['title']
 Durch `$e['title'] = 'Titel';` bekommt der Termin im Kalender einen Title welches beim Veranstaltungen (events) Module der Veranstaltungsname ist.
 
-#### $e['start']
+##### $e['start']
 Um einen Startzeitpunkt (Datum/Uhrzeit|2007-02-08 15:18:21) des Termines anzugeben benötigen wir `$e['start'] = '2017-03-27 15:00:00'`.
 
-#### $e['end']
+##### $e['end']
 Das Ende des Termines geben wir mit `$e['end'] = '2017-03-27 17:00:00'` an.
 
-### Optional
+#### Optional
 
-#### $e['color']
+##### $e['color']
 Um den Kalendereintrag eine Farbe (Hexcode) zu geben kann man dies mit der Angabe durch `$e['color'] = '#C52C66'` machen.
 
-#### $e['url']
+##### $e['url']
 Mit der Angabe von `$e['url'] = 'http://meineSeite.de'` können wir den Kalendereintrag verlinken.
