@@ -1,4 +1,29 @@
 ## Link- und Meta-Tags dynamisch einfügen
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#link--und-meta-tags-dynamisch-einf%C3%BCgen">Link- und Meta-Tags dynamisch einfügen</a>
+    <ul>
+      <li><a href="#link-tags-seit-2122">Link-Tags (seit 2.1.22)</a>
+        <ul>
+          <li><a href="#hinzuf%C3%BCgen-von-link-tags">Hinzufügen von Link-Tags</a></li>
+          <li><a href="#beispiele-g%C3%BCltiger-link-tags">Beispiele gültiger Link-Tags</a></li>
+          <li><a href="#%C3%9Cbersicht-der-eigenschaften-der-models">Übersicht der Eigenschaften der Models</a></li>
+        </ul>
+      </li>
+      <li><a href="#meta-tags-seit-210">Meta-Tags (seit 2.1.0)</a>
+        <ul>
+          <li><a href="#hinzuf%C3%BCgen-von-meta-tags">Hinzufügen von Meta-Tags</a></li>
+          <li><a href="#beispiele-g%C3%BCltiger-meta-tags">Beispiele gültiger Meta-Tags</a></li>
+          <li><a href="#%C3%9Cbersicht-der-eigenschaften-der-models-1">Übersicht der Eigenschaften der Models</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Als das Open Graph Protokoll in das Artikel-Modul eingebunden wurde, wurde gleichzeitig eine Möglichkeit geschaffen dynamisch Meta-Tags in den Header einzubinden. Auch für Link- und Script-Tags ist es wünschenswert, dass diese dynamisch eingebunden werden können. Das dynamische Einbinden von Script-Tags ist aktuell noch nicht möglich. Das dynamische Einfügen von Link- und Meta-Tags ist aktuell nur im Frontend möglich.
 
