@@ -1,4 +1,17 @@
 ## Systemanforderungen
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#systemanforderungen">Systemanforderungen</a>
+    <ul>
+      <li><a href="#webserver---voraussetzungen">Webserver - Voraussetzungen</a></li>
+      <li><a href="#ben%C3%B6tigte-php-erweiterungen">Benötigte PHP Erweiterungen</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 * Im Vergleich zu anderer Software wird das Content Management System Ilch nicht auf Ihrem lokalen Computer installiert. Die Installation von Ilch erfolgt auf einem Webserver. Damit Ilch auf diesem Webserver läuft, muss dieser einige Standards unterstützen.
 
