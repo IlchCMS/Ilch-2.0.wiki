@@ -1,8 +1,20 @@
 ## Updateserver
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#updateserver">Updateserver</a>
+    <ul>
+      <li><a href="#ausw%C3%A4hlen-eines-update-servers">Auswählen eines Update-Servers</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Ilch verbindet sich z.B. bei Aufruf des Admincenters mit einem der Update-Server um z.B. zu überprüfen ob Updates verfügbar sind.
 
-## Auswählen eines Update-Servers
+### Auswählen eines Update-Servers
 
 In den Einstellungen im Admincenter kann der gewünschte Update-Server ausgewählt werden. Je nach Bedarf stehen einige Update-Server zur Auswahl zur Verfügung.
 ![updateserver](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/updateserver/updateserver.png)
