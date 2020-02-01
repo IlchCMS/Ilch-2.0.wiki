@@ -1,4 +1,21 @@
 ## Ereignisse/Events
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#ereignisseevents">Ereignisse/Events</a>
+    <ul>
+      <li><a href="#zuh%C3%B6rer-f%C3%BCr-ein-ereignis-eintragen">Zuhörer für ein Ereignis eintragen</a></li>
+      <li><a href="#beispiel-forum">Beispiel Forum</a></li>
+      <li><a href="#zuh%C3%B6rer-f%C3%BCr-ein-ereignis-entfernen">Zuhörer für ein Ereignis entfernen</a></li>
+      <li><a href="#ereignisevent-ausl%C3%B6sen">Ereignis/Event auslösen</a></li>
+      <li><a href="#namensschema-eines-ereignisses">Namensschema eines Ereignisses</a></li>
+      <li><a href="#weiterf%C3%BChrende-informationen">Weiterführende Informationen</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Bei einigen Ereignissen, wie z.B. ein neuer Beitrag oder ein neues Thema im Forum, werden Ereignisse/Events ausgelöst.
 Als Modul kann man sich als Zuhörer eintragen und dann auf diese Ereignisse reagieren.
