@@ -16,7 +16,7 @@ der Gültigkeitsdauer herausgegeben. Dieses Zertifikat liegt Ilch bei und ist z.
 Der private Schlüssel dagegen wird streng vertraulich behandelt. Ihn haben nur die Entwickler von Ilch, die später
 auch selber Updates herausgeben dürfen. Der private Schlüssel wird zusätzlich mit einer Passphrase geschützt.
 
-## Signieren des Updates
+### Signieren des Updates
 
 Nachdem die Entwickler ein Update fertiggestellt haben, signieren sie es.
 
@@ -28,7 +28,7 @@ beiden Dateien werden auf den Update-Server abgelegt und die Update-Funktion von
 
 ![signieren](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/signieren.gif)
 
-## Verifizieren des Updates
+### Verifizieren des Updates
 
 Die Update-Funktion von Ilch hat erkannt, dass es ein neues Update gibt und hat dieses zusammen mit der Signatur
 heruntergeladen. Bevor das Update nun installiert wird, wird überprüft ob das Update in Ordnung ist.
@@ -39,11 +39,11 @@ heruntergeladen. Bevor das Update nun installiert wird, wird überprüft ob das 
 
 ![verifizieren](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/verifizieren.gif)
 
-## Übersicht
+### Übersicht
 
 ![übersicht](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/uebersicht.gif)
 
-## Aktualisieren des Zertifikats
+### Aktualisieren des Zertifikats
 
 Das Aktualisieren des Zertifikats ist dann nötig, wenn das Zertifikat bald abläuft, ein Entwickler mit privaten
 Schlüssel das Team verlässt, die Gefahr besteht, dass der private Schlüssel in falsche Hände gelangt ist oder
@@ -54,7 +54,7 @@ und noch mit dem alten privaten Schlüssel signiert ist. Dieses Update wird noch
 Das alte Zertifikat wird vom neuen Zertifikat ersetzt. Nachfolgende Updates werden dann mit dem privaten Schlüssel
 des neuen Schlüsselpaares signiert und mit dem neuen Zertifikat verifiziert.
 
-## Handhabung von bereits abgelaufenen Zertifikaten
+### Handhabung von bereits abgelaufenen Zertifikaten
 
 Dieser Fall sollte vermieden werden. Der Webmaster sollte dann von der offiziellen Ilch-Seite das aktuelle Zertifikat
 herunterladen und sicherstellen, dass das heruntergeladene Zertifikat dem richtigen Zertifikat entspricht. Dies kann
