@@ -1,4 +1,12 @@
 ## GetConfig
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#getconfig">GetConfig</a>
+</ul>
+<hr>
+</details>
 
 getConfig()->set() speichert eine Einstellung in der Tabelle [prefix]_config, während getConfig()->get() diese ausliest.
 Diese Funktionen sind z.B. im Controller eines Moduls wie folgt nutzbar:
