@@ -10,7 +10,7 @@
       <li><a href="#schritt-3---admincenter">Schritt 3 - Admincenter</a></li>
     </ul>
   </li>
-  <li><a href="#top-navigation-in-der-mobile-navigation-hinzuf%C3%BCgen">Top-Navigation in der Mobile-Navigation hinzufügen</a>
+  <li><a href="#top-navigation-in-der-mobile-navigation-hinzuf%C3%BCgen">Top-Navigation für Mobile-Navigation hinzufügen</a>
     <ul>
       <li><a href="#schritt-1---grundger%C3%BCst-1">Schritt 1 - Grundgerüst</a></li>
       <li><a href="#schritt-2---stylen-1">Schritt 2 - Stylen</a></li>
