@@ -1,7 +1,7 @@
 ## Inhaltsverzeichnis - Dokumentation für Entwickler
 
 
-* Module
+* [Module](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Modulentwicklung)
   * config.php
   * Arbeiten mit Ereignissen/Events
   * Unsignierte Module installieren
