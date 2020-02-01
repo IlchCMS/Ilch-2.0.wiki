@@ -1,4 +1,24 @@
 ### Top-Navigation
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#top-navigation">Top-Navigation</a>
+    <ul>
+      <li><a href="#schritt-1---grundger%C3%BCst">Schritt 1 - Grundgerüst</a></li>
+      <li><a href="#schritt-2---stylen">Schritt 2 - Stylen</a></li>
+      <li><a href="#schritt-3---admincenter">Schritt 3 - Admincenter</a></li>
+    </ul>
+  </li>
+  <li><a href="#top-navigation-in-der-mobile-navigation-hinzuf%C3%BCgen">Top-Navigation in der Mobile-Navigation hinzufügen</a>
+    <ul>
+      <li><a href="#schritt-1---grundger%C3%BCst-1">Schritt 1 - Grundgerüst</a></li>
+      <li><a href="#schritt-2---stylen-1">Schritt 2 - Stylen</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Um eine Navigation mit Dropdown-Funktion zu erstellen, ist Folgendes zu tun:
 
