@@ -1,4 +1,20 @@
 ## Signierte Updates, Module und Layouts
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#signierte-updates-module-und-layouts">Signierte Updates, Module und Layouts</a>
+    <ul>
+      <li><a href="#signieren-des-updates">Signieren des Updates</a></li>
+      <li><a href="#verifizieren-des-updates">Verifizieren des Updates</a></li>
+      <li><a href="#%C3%9Cbersicht">Übersicht</a></li>
+      <li><a href="#aktualisieren-des-zertifikats">Aktualisieren des Zertifikats</a></li>
+      <li><a href="#handhabung-von-bereits-abgelaufenen-zertifikaten">Handhabung von bereits abgelaufenen Zertifikaten</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
 
 Die folgenden Erläuterungen sind analog auch auf Module und Layouts anwendbar.
 
