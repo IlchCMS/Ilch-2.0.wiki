@@ -1,4 +1,12 @@
 ## Wie halte ich Ilch auf den aktuellen Stand?
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#wie-halte-ich-ilch-auf-den-aktuellen-stand">Wie halte ich Ilch auf den aktuellen Stand?</a></li>
+</ul>
+<hr>
+</details>
 
 Ilch enthält seit Version 2.0 eine Update-Funktion für die Module, Layouts und Ilch selber. Hiermit ist es sehr viel einfacher Ilch aktuell zu halten, da man keine Updates installieren muss, indem man Dateien hochlädt und alte Dateien überschreibt, wie es bei Ilch 1.x der Fall war.
 
