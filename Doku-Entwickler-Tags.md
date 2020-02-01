@@ -9,14 +9,14 @@
         <ul>
           <li><a href="#hinzuf%C3%BCgen-von-link-tags">Hinzufügen von Link-Tags</a></li>
           <li><a href="#beispiele-g%C3%BCltiger-link-tags">Beispiele gültiger Link-Tags</a></li>
-          <li><a href="#%C3%9Cbersicht-der-eigenschaften-der-models">Übersicht der Eigenschaften der Models</a></li>
+          <li><a href="eigenschaften-der-models">Eigenschaften der Models</a></li>
         </ul>
       </li>
       <li><a href="#meta-tags-seit-210">Meta-Tags (seit 2.1.0)</a>
         <ul>
           <li><a href="#hinzuf%C3%BCgen-von-meta-tags">Hinzufügen von Meta-Tags</a></li>
           <li><a href="#beispiele-g%C3%BCltiger-meta-tags">Beispiele gültiger Meta-Tags</a></li>
-          <li><a href="#%C3%9Cbersicht-der-eigenschaften-der-models-1">Übersicht der Eigenschaften der Models</a></li>
+          <li><a href="#eigenschaften-der-models-1">Eigenschaften der Models</a></li>
         </ul>
       </li>
     </ul>
@@ -79,7 +79,7 @@ public function add($key, $objectKey, $value)
 <link rel=alternate href="/fr/pdf" hreflang=fr type=application/pdf title="French PDF">
 ```
 
-#### Übersicht der Eigenschaften der Models
+#### Eigenschaften der Models
 application/libraries/Ilch/Layout/Helper/LinkTag/Model.php
 * href
 * crossorigin
@@ -167,7 +167,7 @@ public function add($key, $objectKey, $value)
 <meta name="og:type" content="article">
 ```
 
-#### Übersicht der Eigenschaften der Models
+#### Eigenschaften der Models
 application/libraries/Ilch/Layout/Helper/MetaTag/Model.php
 * httpEquiv
 * name
