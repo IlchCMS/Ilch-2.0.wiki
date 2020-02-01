@@ -1,5 +1,6 @@
 ## Github Desktop und GitHub Internetseite
 <details closed>
+<hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#github-desktop-und-github-internetseite">Github Desktop und GitHub Internetseite</a>
