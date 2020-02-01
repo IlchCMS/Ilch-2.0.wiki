@@ -1,4 +1,4 @@
-### EmailBlacklist
+## EmailBlacklist
 
 _isEmailOnBlacklist() verfügbar ab Ilch 2.1.10._
 
