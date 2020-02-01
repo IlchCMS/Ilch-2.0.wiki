@@ -1,4 +1,12 @@
 ## Fehlermeldung "Layout/Modul war beschädigt oder manipuliert. Layout/Modul verworfen."
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#fehlermeldung-layoutmodul-war-besch%C3%A4digt-oder-manipuliert-layoutmodul-verworfen">Fehlermeldung "Layout/Modul war beschädigt oder manipuliert. Layout/Modul verworfen."</a></li>
+</ul>
+<hr>
+</details>
 
 Dieser Fehler kann z.B. auftreten, wenn nicht die neueste Version von Ilch installiert ist. Die Layouts/Module auf dem Update-Servern sind möglicherweise bereits mit dem privaten Schlüssel eines neueren Schlüsselpaares signiert worden.
 
