@@ -90,7 +90,7 @@
           <li><a href="#weitere-parameter-f%C3%BCr-die-%C3%9Cbersetzung-%C3%BCbergeben">Weitere Parameter für die Übersetzung übergeben</a></li>
         </ul>
       </li>
-      <li><a href="#feldnamen-%C3%9Cbersetzung-%C3%BCberschreiben">Feldnamenübersetzung überschreiben</a></li>
+      <li><a href="#feldnamen%C3%BCbersetzung-%C3%BCberschreiben">Feldnamenübersetzung überschreiben</a></li>
       <li><a href="#fehlermeldungen-%C3%BCberschreiben">Fehlermeldungen überschreiben</a></li>
       <li><a href="#breakchain">BreakChain</a></li>
     </ul>
