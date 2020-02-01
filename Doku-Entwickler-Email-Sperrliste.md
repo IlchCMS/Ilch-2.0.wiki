@@ -1,4 +1,12 @@
 ## EmailBlacklist
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#emailblacklist">EmailBlacklist</a>
+</ul>
+<hr>
+</details>
 
 _isEmailOnBlacklist() verfügbar ab Ilch 2.1.10._
 
