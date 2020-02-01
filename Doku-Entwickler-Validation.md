@@ -2,10 +2,10 @@
 <details closed>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
-  <li><a href="#">Validation</a>
+  <li><a href="#validation">Validation</a>
     <ul>
-      <li><a href="#">Einfache Nutzung</a></li>
-      <li><a href="#">Mit den Fehlern arbeiten</a>
+      <li><a href="#einfache-nutzung">Einfache Nutzung</a></li>
+      <li><a href="#mit-den-fehlern-arbeiten">Mit den Fehlern arbeiten</a>
         <ul>
           <li><a href="#">Auf vorhandene Fehler prüfen</a></li>
           <li><a href="#">Fehlermeldungen auslesen</a></li>
