@@ -112,4 +112,4 @@ In dieser Datei wird ein PHP Array bestehend aus key/value Werten abgelegt.
 
 ### Validations
 
-Um Benutzereingaben einfach und an einem Ort zu überprüfen, kann die [Validator-Klasse](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler) benutzt werden.
+Um Benutzereingaben einfach und an einem Ort zu überprüfen, kann die [Validator-Klasse](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Validation) benutzt werden.
