@@ -1,5 +1,30 @@
 ## Database QueryBuilder
-
+<details closed>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li><a href="#database-querybuilder">Database QueryBuilder</a>
+    <ul>
+      <li><a href="#insert">Insert</a></li>
+      <li><a href="#delete">Delete</a></li>
+      <li><a href="#update">Update</a></li>
+      <li><a href="#select-und-result">Select und Result</a></li>
+        <ul>
+          <li><a href="#result">Result</a></li>
+          <li><a href="#funktionen">Funktionen</a></li>
+          <li><a href="#verwendung-von-aliasen">Verwendung von Aliasen</a></li>
+          <li><a href="#kompliziertere-bedingungen---1-andere-operatoren-als-">Kompliziertere Bedingungen - 1. andere Operatoren als =</a></li>
+          <li><a href="#kompliziertere-bedingungen---oder-bedingung">Kompliziertere Bedingungen - Oder Bedingung</a></li>
+          <li><a href="#kompliziertere-bedingungen---verschachtelte-bedingung-mit-and-und-or">Kompliziertere Bedingungen - Verschachtelte Bedingung mit AND und OR</a></li>
+          <li><a href="#sortierung">Sortierung</a></li>
+          <li><a href="#verwendung-von-limit-ggf-mit-offset-und-page">Verwendung von Limit (ggf. mit offset und page)</a></li>
+          <li><a href="#gruppierung-group-by">Gruppierung (GROUP BY)</a></li>
+          <li><a href="#joins">Joins</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</details>
 Der QueryBuilder sollte direkt vom Mysql erstellt werden (also $this->db() in einem Mapper z.B.). Es gibt 4 verschiedene QueryBuilder für die verschiedenen Arten von Queries:
 * Select
 * Insert
