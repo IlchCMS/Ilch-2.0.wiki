@@ -1,4 +1,4 @@
-### Captcha
+## Captcha
 
 _captchaNeeded() verfügbar ab Ilch 2.1.8._
 
