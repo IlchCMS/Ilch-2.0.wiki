@@ -23,3 +23,4 @@
   * [Konzept](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Konzept)
   * [Database QueryBuilder](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Database-QueryBuilder)
   * [Validation](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Validation)
+  * [Nutzung von Labels auf GitHub](https://github.com/IlchCMS/Ilch-2.0/wiki/Nutzung-von-Labels-auf-GitHub)
