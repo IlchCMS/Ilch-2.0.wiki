@@ -29,5 +29,5 @@
 `git pull ilchorig master`
 
 ### Nützliche Tools
-1. Windows GitHub (http://windows.github.com)
-2. mergetool (http://git-scm.com/docs/git-mergetool)
+1. GitHub Desktop (https://desktop.github.com)
+2. mergetool (https://git-scm.com/docs/git-mergetool)
