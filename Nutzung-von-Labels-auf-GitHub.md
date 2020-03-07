@@ -1,5 +1,7 @@
 Für Ilch 2 nutzen wir den Bugtracker auf GitHub. Zur Klassifizierung und sonstigen Kategorisierung wurden einige Label angelegt. Hier kurz eine Erklärung wann welches Label genutzt werden sollte.
 
+[Übersicht aller vorhandenen Labels](https://github.com/IlchCMS/Ilch-2.0/labels)
+
 # Labels, die die Priorität des Tickets beschreiben
 Priority: Critical
 
