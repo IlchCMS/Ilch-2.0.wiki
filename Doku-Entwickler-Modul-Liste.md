@@ -55,9 +55,10 @@
 20. Training
 21. Umfragen / Vote
 
-### In Bearbeitung
+***
 
-## Module STOP
+### In Bearbeitung
+***
 
 ### In Planung
 1. Bilderbox (Slider)
