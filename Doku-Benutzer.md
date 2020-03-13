@@ -16,6 +16,8 @@
 
 * [E-Mail Sperrliste](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Email-Sperrliste)
 
+* [Erweiterte Layout-Einstellungen](https://github.com/IlchCMS/Ilch-2.0/wiki/Erweiterte-Layout-Einstellungen)
+
 * [Probleme beim Login oder mit der "Angemeldet bleiben"-Funktion](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Probleme-Login)
 
 * [Fehler nach dem Aktivieren von Mod-Rewrite](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Mod-Rewrite)
