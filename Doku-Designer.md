@@ -5,7 +5,7 @@
 * Layout
   * [Dynamische Menüs](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Designer-Dynamische-Men%C3%BCs)
   * [Top-Navigation](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Designer-Top-Navigation)
-  * [Erweiterte Layout-Einstellungen-(settings-Array)](https://github.com/IlchCMS/Ilch-2.0/wiki/Erweiterte-Layout-Einstellungen-(settings-Array))
+  * [Erweiterte Layout-Einstellungen (settings-Array)](https://github.com/IlchCMS/Ilch-2.0/wiki/Erweiterte-Layout-Einstellungen-(settings-Array))
 
 * Module
   * Views überschreiben
