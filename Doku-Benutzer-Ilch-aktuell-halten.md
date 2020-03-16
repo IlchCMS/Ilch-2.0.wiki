@@ -16,6 +16,9 @@ Die erste Anlaufstelle ist die Startseite des Admincenters. Hier wird direkt ang
 
 ![updater](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/aktuell/ilchUpdater.png)
 
+Wenn Sie länger keine Ilch-Updates installiert haben, können nach dem Update noch weitere Updates verfügbar sein.
+Sie werden dann wie oben abgebildet auf der Admincenter Startseite oder beim erneuten Aufruf der Update-Funktion auf eventuelle weitere Updates hingewiesen.
+
 Neue Versionen der Module und Layouts findet man ebenfalls im Admincenter. Für aktuelle Versionen der Module klickt man hierzu im Admincenter in der Navigation auf Module und dort z.B. auf Übersicht oder Updates.
 
 Falls man nach einem Update für sein Layout sucht, klickt man in der Navigation auf Layouts.
