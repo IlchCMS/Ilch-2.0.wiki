@@ -120,7 +120,7 @@ class Config extends \Ilch\Config\Install
     const EVENT_DELETETOPIC_AFTER = 'forum_deleteTopic_after';
     [...]
 ```
-Siehe auch: [Arbeiten mit Ereignissen/Events](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler)
+Siehe auch: [Arbeiten mit Ereignissen/Events](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Ereignisse-Events)
 
 ## $config
 
