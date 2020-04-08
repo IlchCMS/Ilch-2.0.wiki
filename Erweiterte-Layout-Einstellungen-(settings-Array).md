@@ -61,3 +61,10 @@ Im Layout können die vom Administrator vorgenommenen Einstellungen wie folgt ge
 
     $this->getLayoutSetting('title')
 
+Es ist noch möglich eine Abtrennung anzeigen zu lassen. Die Abtrennung wird je nach Position im Array angezeigt:
+```
+'test' => [
+    'type' => 'separator',
+    ],
+```
+'test' wäre im diesem Beispiel ein "Translation-Key". Der Typ "separator" hat keine Attribute wie "default" und "description".
