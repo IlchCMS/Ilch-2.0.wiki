@@ -4,8 +4,9 @@
 Diese werden zentral im Admincenter unter Layouts und dort "Erweiterte Einstellungen" angezeigt. Der Administrator
 kann dort die Einstellungen vornehmen.
 
-    Screenshot "Übersicht Layouts mit Einstellungen"
-    Screenshot "Einstellmöglichkeiten des Layouts"
+![Übersicht Layouts mit Einstellungen](https://www.ilch.de/include/images/usergallery/img_2872.png)
+
+![Einstellmöglichkeiten des Layouts](https://www.ilch.de/include/images/usergallery/img_2873.png)
 
 Dies bietet sich an, wenn man z.B. Banner oder Texte über eine Einstellungen änderbar gestalten möchte. Ebenfalls
 bietet sich an, dass hier z.B. Schriftfarben und Ähnliches konfigurierbar sind.
@@ -36,8 +37,6 @@ Eine Einstellmöglichkeit kann hier anhand der Attribute "type", "default" und "
 Im Beispiel sieht man drei Einstellungen mit den Bezeichnungen "logourl", "title" und "button1switch".
 Diese Bezeichnungen werden in den Sprachdateien des Layouts gesucht und falls vorhanden wird dann die entsprechende Übersetzung angezeigt.
 
-    Screenshot "Übersetzung der Einstellung"
-
 Mit "type" wird der Typ der Einstellmöglichkeit angegeben. Hier gibt es eine Vorauswahl an Typen.
 
 Aktuell verfügbare Typen:
@@ -50,8 +49,6 @@ Aktuell verfügbare Typen:
 | flipswitch    | Ilch 2 typischer Bootstrap Schalter  |
 | mediaselection| Medien-Auswahl                       |
 | text          | Text                                 |
-
-    Screenshots "Typen"
 
 Mit "default" gibt man einen Standardwert an.
 
