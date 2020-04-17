@@ -1,5 +1,3 @@
-**Dies ist eine noch nicht fertiggestellte Dokumentation zu einer Funktion, welche sich aktuell in Entwicklung befindet und noch nicht Bestandteil der aktuellen Ilch-Version ist.**
-
 Wenn ein Layout Einstellungsmöglichkeiten unterstützt, werden diese im Admincenter unter Layouts und dort bei den "Erweiterten Einstellungen" angezeigt.
 
 Hier sieht man eine Liste von Layouts, welche erweiterte Einstellungen haben.
