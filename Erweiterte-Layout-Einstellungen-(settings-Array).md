@@ -1,5 +1,3 @@
-**Dies ist eine noch nicht fertiggestellte Dokumentation zu einer Funktion, welche sich aktuell in Entwicklung befindet und noch nicht Bestandteil der aktuellen Ilch-Version ist.**
-
 Über ein Array "settings" können in der config.php eines Layouts Einstellungsmöglichkeiten angegeben werden.
 Diese werden zentral im Admincenter unter Layouts und dort "Erweiterte Einstellungen" angezeigt. Der Administrator
 kann dort die Einstellungen vornehmen.
