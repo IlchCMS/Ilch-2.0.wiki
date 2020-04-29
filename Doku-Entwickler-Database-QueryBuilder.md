@@ -278,6 +278,17 @@ Diese Beispiele entsprechen der Query
 ```php
 SELECT * FROM `[prefix]_User` AS `u` WHERE (`u`.`id` > "5" AND `u`.`id` <= "10");
 ```
+Gültige Vergleichsoperatoren
+| Operator      | Bedeutung              |
+| ------------- |:----------------------:|
+| =             | gleich                 |
+| <=            | kleiner oder gleich    |
+| >=            | größer oder gleich     |
+| <             | kleiner                |
+| >             | größer                 |
+| !=            | ungleich               |
+| <>            | ungleich               |
+| LIKE          | Zeichenkettenvergleich |
 
 #### Kompliziertere Bedingungen - Oder Bedingung
 
