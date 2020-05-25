@@ -26,6 +26,8 @@ Der Code liegt dann hier:<br>
 C:\Users\<username>\Documents\GitHub\Ilch-2.0
 
 GitHub Desktop erkennt Änderungen an den Dateien und diese können im Programm per Mausklick "comittet" werden. Anschließend auf der Seite einen Pull Request für die Änderungen erstellen.
+<br><br>
+![githubdesktop3](https://www.ilch.de/include/images/usergallery/img_2904.png)
 
 ### Weitere Informationen
 Es gibt nützliche Anleitungen und einige Interessante Informationen in der Dokumentation von GitHub.<br>
