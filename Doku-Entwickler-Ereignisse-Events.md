@@ -17,6 +17,9 @@
 <hr>
 </details>
 
+**Es ist geplant diese Funktionalität mit Ilch 2.1.37 komplett zu entfernen. Sollten Sie diese Funktion aktuell nutzen, lassen Sie es uns bitte im Forum wissen:**
+* https://www.ilch.de/forum.html
+
 Bei einigen Ereignissen, wie z.B. ein neuer Beitrag oder ein neues Thema im Forum, werden Ereignisse/Events ausgelöst.
 Als Modul kann man sich als Zuhörer eintragen und dann auf diese Ereignisse reagieren.
 
