@@ -74,6 +74,8 @@ class Config extends \Ilch\Config\Install
 Diese können wir mit sämtlichen Informationen über das Module füllen, welches zuerst mit dem **$config** Array anfängt.
 
 ## Ereignisse
+**Es ist geplant diese Funktionalität mit Ilch 2.1.37 komplett zu entfernen. Sollten Sie diese Funktion aktuell nutzen, lassen Sie es uns bitte im Forum wissen:**
+* https://www.ilch.de/forum.html
 
 Ereignisse/Events müssen als Konstanten in der config-Klasse hinterlegt werden. Dies ermöglicht es anderen Modulen alle verfügbaren Ereignisse/Events zu sehen.
 
