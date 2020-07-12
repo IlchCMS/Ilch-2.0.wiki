@@ -28,7 +28,7 @@
 Als das Open Graph Protokoll in das Artikel-Modul eingebunden wurde, wurde gleichzeitig eine Möglichkeit geschaffen dynamisch Meta-Tags in den Header einzubinden. Auch für Link- und Script-Tags ist es wünschenswert, dass diese dynamisch eingebunden werden können. Das dynamische Einbinden von Script-Tags ist aktuell noch nicht möglich. Das dynamische Einfügen von Link- und Meta-Tags ist aktuell nur im Frontend möglich.
 
 ### Link-Tags (seit 2.1.22)
-Die Definition von '<link>' in der HTML5 Spezifikation:<br>
+Die Definition von 'link' in der HTML5 Spezifikation:<br>
 https://www.w3.org/TR/html50/document-metadata.html#the-link-element
 
 #### Hinzufügen von Link-Tags
@@ -91,7 +91,7 @@ application/libraries/Ilch/Layout/Helper/LinkTag/Model.php
 * title
 
 ### Meta-Tags (seit 2.1.0)
-Die Definition von '<meta>' in der HTML5 Spezifikation:<br>
+Die Definition von 'meta' in der HTML5 Spezifikation:<br>
 https://www.w3.org/TR/html5/document-metadata.html#the-meta-element
 
 #### Hinzufügen von Meta-Tags
