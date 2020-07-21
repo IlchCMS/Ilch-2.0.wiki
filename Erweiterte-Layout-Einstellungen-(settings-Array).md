@@ -38,15 +38,16 @@ Diese Bezeichnungen werden in den Sprachdateien des Layouts gesucht und falls vo
 Mit "type" wird der Typ der Einstellmöglichkeit angegeben. Hier gibt es eine Vorauswahl an Typen.
 
 Aktuell verfügbare Typen:
-| Typ           | Beschreibung                         |
-| ------------- |:------------------------------------:|
-| bscolorpicker | Bootstrap Farbauswahl                |
-| ckeditorbbcode| CKEditor mit BBCode                  |
-| ckeditorhtml  | CKEditor mit HTML                    |
-| colorpicker   | Standard HTML5 Farbauswahl           |
-| flipswitch    | Ilch 2 typischer Bootstrap Schalter  |
-| mediaselection| Medien-Auswahl                       |
-| text          | Text                                 |
+| Typ           | Beschreibung                         | Unterstützt ab |
+| ------------- |:------------------------------------:| :------------: |
+| bscolorpicker | Bootstrap Farbauswahl                | 2.1.33         |
+| ckeditorbbcode| CKEditor mit BBCode                  | 2.1.33         |
+| ckeditorhtml  | CKEditor mit HTML                    | 2.1.33         |
+| colorpicker   | Standard HTML5 Farbauswahl           | 2.1.33         |
+| flipswitch    | Ilch 2 typischer Bootstrap Schalter  | 2.1.33         |
+| mediaselection| Medien-Auswahl                       | 2.1.33         |
+| text          | Text                                 | 2.1.33         |
+| url           | URL                                  | 2.1.37         |
 
 Mit "default" gibt man einen Standardwert an.
 
