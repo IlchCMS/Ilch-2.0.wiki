@@ -5,7 +5,6 @@
 <ul>
   <li><a href="#configphp">Config.php</a>
     <ul>
-      <li><a href="#ereignisse">Ereignisse</a></li>
       <li><a href="#config">$config</a>
         <ul>
           <li><a href="#key">key</a></li>
@@ -72,57 +71,6 @@ class Config extends \Ilch\Config\Install
 }
 ```
 Diese können wir mit sämtlichen Informationen über das Module füllen, welches zuerst mit dem **$config** Array anfängt.
-
-## Ereignisse
-**Es ist geplant diese Funktionalität mit Ilch 2.1.37 komplett zu entfernen. Sollten Sie diese Funktion aktuell nutzen, lassen Sie es uns bitte im Forum wissen:**
-* https://www.ilch.de/forum.html
-
-Ereignisse/Events müssen als Konstanten in der config-Klasse hinterlegt werden. Dies ermöglicht es anderen Modulen alle verfügbaren Ereignisse/Events zu sehen.
-
-Die Konstanten werden in der Form "EVENT_AKTION_ZEITPUNKT" benannt. Für Zeitpunkt ist aktuell "BEFORE" oder "AFTER" vorgesehen.
-
-**Beispiele**
-```
-EVENT_SAVETOPIC_BEFORE
-EVENT_SAVETOPIC_AFTER
-EVENT_ADDTOPIC_AFTER
-EVENT_SAVEPOST_BEFORE
-```
-Das eigentliche Ereignis wird nach dem Schema "modul_aktion_zeitpunkt" benannt.
-
-**Beispiele**
-```
-forum_saveTopic_before
-forum_saveTopic_after
-forum_addTopic_after
-forum_savePost_before
-```
-
-**Auszug aus der config.php eines Moduls:**
-```php
-<?php
-/**
- * @copyright Ilch 2.0
- * @package ilch
- */
-
-namespace Modules\Forum\Config;
-
-class Config extends \Ilch\Config\Install
-{
-    const EVENT_SAVETOPIC_BEFORE = 'forum_saveTopic_before';
-    const EVENT_SAVETOPIC_AFTER = 'forum_saveTopic_after';
-    const EVENT_ADDTOPIC_AFTER = 'forum_addTopic_after';
-    const EVENT_SAVEPOST_BEFORE = 'forum_savePost_before';
-    const EVENT_SAVEPOST_AFTER = 'forum_savePost_after';
-    const EVENT_ADDPOST_AFTER = 'forum_addPost_after';
-    const EVENT_DELETEPOST_BEFORE = 'forum_deletePost_before';
-    const EVENT_DELETEPOST_AFTER = 'forum_deletePost_after';
-    const EVENT_DELETETOPIC_BEFORE = 'forum_deleteTopic_before';
-    const EVENT_DELETETOPIC_AFTER = 'forum_deleteTopic_after';
-    [...]
-```
-Siehe auch: [Arbeiten mit Ereignissen/Events](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Ereignisse-Events)
 
 ## $config
 
