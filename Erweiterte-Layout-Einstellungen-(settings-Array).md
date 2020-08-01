@@ -64,3 +64,24 @@ Es ist noch möglich eine Abtrennung anzeigen zu lassen. Die Abtrennung wird je 
     ],
 ```
 'test' wäre im diesem Beispiel ein "Translation-Key". Der Typ "separator" hat keine Attribute wie "default" und "description".
+
+## Änderungen von Einstellungen
+
+Sollten bei einem Update des Layouts z.B. Einstellungen umbenannt werden, ist es empfehlenswert wenn bereits vorhandene Einstellungen des Nutzers unter der alten Bezeichnung ("key") migriert werden um einen "Datenverlust" der getroffenen Einstellungen zu vermeiden.
+
+Hierfür muss innerhalb der getUpdate-Funktion in der config.php-Datei des Layouts entsprechender Code eingefügt werden.
+Dies ist vergleichbar mit der Vorgehensweise bei Modulen, daher siehe auch:
+
+[getUpdate Funktion](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Config.php#getupdate-funktion)
+
+Es können Funktionen aus dem "LayoutAdvSettings"-Mapper und das entsprechende Model "LayoutAdvSettings" genutzt werden.
+
+### LayoutAdvSettings Mapper
+Modules\Admin\Mappers\LayoutAdvSettings
+
+https://github.com/IlchCMS/Ilch-2.0/blob/master/application/modules/admin/mappers/LayoutAdvSettings.php
+
+### LayoutAdvSettings Model
+Modules\Admin\Models\LayoutAdvSettings
+
+https://github.com/IlchCMS/Ilch-2.0/blob/master/application/modules/admin/models/LayoutAdvSettings.php
