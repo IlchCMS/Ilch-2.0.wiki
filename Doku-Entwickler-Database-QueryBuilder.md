@@ -374,7 +374,7 @@ Natürlich kann wir zur Auswahl eines Bereiches, dafür gibt es mehrere Möglich
 //Kurzform (direkt bei Aufruf von select())
 $select = $this->db()->select(null, 'User', null, null, [20, 10]);
 
-//Lange Variante - nur limit
+//Lange Variante - nur limit (Offset von 20 und Limit von 10)
 $select = $this->db()->select()
     ->from('User')
     ->limit([20, 10]);
