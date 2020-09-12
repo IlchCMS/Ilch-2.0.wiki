@@ -29,8 +29,7 @@
 8. Kontakt
 9. Medien
 10. Seiten
-11. Smileys
-12. Statistik
+11. Statistik
 
 ### Variable
 1. Awards
