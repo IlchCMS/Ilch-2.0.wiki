@@ -20,14 +20,25 @@
               <li><a href="#fehlermeldungen">Fehlermeldungen</a></li>
             </ul>
           </li>
-          <li><a href="#email">Email</a>
+          <li><a href="#date">Date</a>
             <ul>
               <li><a href="#fehlermeldungen-1">Fehlermeldungen</a></li>
             </ul>
           </li>
+          <li><a href="#email">Email</a>
+            <ul>
+              <li><a href="#aufbau">Aufbau</a></li>
+              <li><a href="#fehlermeldungen-2">Fehlermeldungen</a></li>
+            </ul>
+          </li>
+          <li><a href="#exists">Exists</a>
+            <ul>
+              <li><a href="#fehlermeldungen-3">Fehlermeldungen</a></li>
+            </ul>
+          </li>
           <li><a href="#integer">Integer</a>
             <ul>
-              <li><a href="#fehlermeldungen-2">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-4">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#max">Max</a>
@@ -35,7 +46,7 @@
               <li><a href="#numerische-werte">Numerische Werte</a></li>
               <li><a href="#arrays">Arrays</a></li>
               <li><a href="#zeichenketten">Zeichenketten</a></li>
-              <li><a href="#fehlermeldungen-3">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-5">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#min">Min</a>
@@ -43,22 +54,22 @@
               <li><a href="#numerische-werte-1">Numerische Werte</a></li>
               <li><a href="#arrays-1">Arrays</a></li>
               <li><a href="#zeichenketten-1">Zeichenketten</a></li>
-              <li><a href="#fehlermeldungen-4">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-6">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#numeric">Numeric</a>
             <ul>
-              <li><a href="#fehlermeldungen-5">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-7">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#required">Required</a>
             <ul>
-              <li><a href="#fehlermeldungen-6">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-8">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#same">Same</a>
             <ul>
-              <li><a href="#fehlermeldungen-7">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-9">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#size">Size</a>
@@ -66,19 +77,19 @@
               <li><a href="#numerische-werte-2">Numerische Werte</a></li>
               <li><a href="#arrays-2">Arrays</a></li>
               <li><a href="#zeichenketten-2">Zeichenketten</a></li>
-              <li><a href="#fehlermeldungen-8">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-10">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#unique">Unique</a>
             <ul>
               <li><a href="#andere-spalte-in-der-datenbank">Andere Spalte in der Datenbank</a></li>
               <li><a href="#einen-datensatz-von-der-%C3%9Cberpr%C3%BCfung-ausnehmen">Einen Datensatz von der Überprüfung ausnehmen</a></li>
-              <li><a href="#fehlermeldungen-9">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-11">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#url">Url</a>
             <ul>
-              <li><a href="#fehlermeldungen-10">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-12">Fehlermeldungen</a></li>
             </ul>
           </li>
         </ul>
@@ -189,7 +200,9 @@ Diese Method gibt einen booleschen Wert zurück. Als Parameter wird der Name ein
 ### Verfügbare Validatoren
 Aktuell sind die folgenden Validatoren vorhanden:
 * captcha
+* date
 * email
+* exists
 * integer
 * max
 * min
@@ -199,6 +212,7 @@ Aktuell sind die folgenden Validatoren vorhanden:
 * size
 * unique
 * url
+
 Mehr zum jeweiligen Validator gibt es im entsprechenden Absatz.
 
 #### Captcha
@@ -217,6 +231,22 @@ Dieser Validator prüft, ob die Zeichenkette im Feld `captchaField` dem generier
 ##### Fehlermeldungen
 * `validation.errors.captcha.wrongCaptcha`
 
+#### Date
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'dateField' => 'date',
+]);
+
+// ...
+```
+Dieser Validator prüft, ob das angegebene Datum gültig ist.
+
+##### Fehlermeldungen
+* `validation.errors.date.mustBeDate`
+
 #### Email
 ```php
 <?php
@@ -234,6 +264,30 @@ Der Email-Validator prüft, ob die in `emailField` befindliche E-Mail eine gült
 
 ##### Fehlermeldungen
 * `validation.errors.email.noValidEmail`
+
+#### Exists
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'existsField' => 'exists:groups,name,id,1',
+]);
+
+// ...
+```
+Mit diesem Validator kann ein/mehrere Feld/Felder in der Datenbank auf existens überprüft werden
+
+##### Aufbau
+1. Datenbank Feld
+2. Feld-Spalte
+3. Feld-Spalte,Wert
+
+Der dritte Punkt kann beliebig wiederholt angegeben werden
+
+
+##### Fehlermeldungen
+* `validation.errors.exists.resourceNotFound`
 
 #### Integer
 ```php
