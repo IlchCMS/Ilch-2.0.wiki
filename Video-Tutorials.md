@@ -23,8 +23,8 @@
   * [<img src="https://img.youtube.com/vi/8yt3TBDhlG4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=8yt3TBDhlG4 "Teil #8 Zusammenspiel von Mapper, Model, Controller & Views") 03.05.2020 - [Teil #8 Zusammenspiel von Mapper, Model, Controller & Views](https://www.youtube.com/watch?v=8yt3TBDhlG4)
   * [<img src="https://img.youtube.com/vi/p9i1KP2BW_M/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=p9i1KP2BW_M "Teil #9 Model Klasse für unser Modul") 03.05.2020 - [Teil #9 Model Klasse für unser Modul](https://www.youtube.com/watch?v=p9i1KP2BW_M)
   * [<img src="https://img.youtube.com/vi/Ta4OwnuAJ_4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=Ta4OwnuAJ_4 "Teil#10 Mapper Klasse für unser Modul") 05.05.2020 - [Teil#10 Mapper Klasse für unser Modul](https://www.youtube.com/watch?v=Ta4OwnuAJ_4)
-
-
+  * [<img src="https://img.youtube.com/vi/9mZ4lD6hRac/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=9mZ4lD6hRac "Teil#11 Rückblick") 06.05.2020 - [Teil#11 Rückblick](https://www.youtube.com/watch?v=9mZ4lD6hRac)
+  * [<img src="https://img.youtube.com/vi/BzD9yddXq60/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=BzD9yddXq60 "Teil #12 Frontend Index View anpassen") 06.05.2020 - [Teil #12 Frontend Index View anpassen](https://www.youtube.com/watch?v=BzD9yddXq60)
 
 
 
