@@ -13,9 +13,9 @@
 <br>
 
 * Video-Tutorials von RTX2070
-  * [<img src="https://img.youtube.com/vi/M_B0mCcDQiE/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=M_B0mCcDQiE "Teil #1 Einführung (neu)") 02.05.2020 - [Teil #1 Einführung (neu)](https://www.youtube.com/watch?v=M_B0mCcDQiE)
-  * [<img src="https://img.youtube.com/vi/g_WfTbQ-_h4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=g_WfTbQ-_h4 "Teil #2 Verzeichnisse und Dateien vorbereiten (neu)") 02.05.2020 - [Teil #2 Verzeichnisse und Dateien vorbereiten (neu)](https://www.youtube.com/watch?v=g_WfTbQ-_h4)
-  * [<img src="https://img.youtube.com/vi/LUBAMGB2l-4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=LUBAMGB2l-4 "Teil #3 Modul Informationen anlegen (neu)") 02.05.2020 - [Teil #3 Modul Informationen anlegen (neu)](https://www.youtube.com/watch?v=LUBAMGB2l-4)
-  * [<img src="https://img.youtube.com/vi/32IpyhtG-co/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=32IpyhtG-co "Teil #4 Modul Datenbanktabellen anlegen / löschen (neu)") 02.05.2020 - [Teil #4 Modul Datenbanktabellen anlegen / löschen (neu)](https://www.youtube.com/watch?v=32IpyhtG-co)
-  * [<img src="https://img.youtube.com/vi/b6UzrsIJBvU/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=b6UzrsIJBvU "Teil #5 Rückblick (neu)") 02.05.2020 - [Teil #5 Rückblick (neu)](https://www.youtube.com/watch?v=b6UzrsIJBvU)
+  * [<img src="https://img.youtube.com/vi/M_B0mCcDQiE/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=M_B0mCcDQiE "Teil #1 Einführung") 02.05.2020 - [Teil #1 Einführung](https://www.youtube.com/watch?v=M_B0mCcDQiE)
+  * [<img src="https://img.youtube.com/vi/g_WfTbQ-_h4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=g_WfTbQ-_h4 "Teil #2 Verzeichnisse und Dateien vorbereiten") 02.05.2020 - [Teil #2 Verzeichnisse und Dateien vorbereiten](https://www.youtube.com/watch?v=g_WfTbQ-_h4)
+  * [<img src="https://img.youtube.com/vi/LUBAMGB2l-4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=LUBAMGB2l-4 "Teil #3 Modul Informationen anlegen") 02.05.2020 - [Teil #3 Modul Informationen anlegen](https://www.youtube.com/watch?v=LUBAMGB2l-4)
+  * [<img src="https://img.youtube.com/vi/32IpyhtG-co/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=32IpyhtG-co "Teil #4 Modul Datenbanktabellen anlegen / löschen") 02.05.2020 - [Teil #4 Modul Datenbanktabellen anlegen / löschen](https://www.youtube.com/watch?v=32IpyhtG-co)
+  * [<img src="https://img.youtube.com/vi/b6UzrsIJBvU/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=b6UzrsIJBvU "Teil #5 Rückblick") 02.05.2020 - [Teil #5 Rückblick](https://www.youtube.com/watch?v=b6UzrsIJBvU)
   * [<img src="https://img.youtube.com/vi/z1nwjU3pHo0/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=z1nwjU3pHo0 "Teil #6 Controller, Action & Views") 02.05.2020 - [Teil #6 Controller, Action & Views](https://www.youtube.com/watch?v=z1nwjU3pHo0)
