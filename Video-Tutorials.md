@@ -21,8 +21,8 @@
   * [<img src="https://img.youtube.com/vi/z1nwjU3pHo0/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=z1nwjU3pHo0 "Teil #6 Controller, Action & Views") 02.05.2020 - [Teil #6 Controller, Action & Views](https://www.youtube.com/watch?v=z1nwjU3pHo0)
   * [<img src="https://img.youtube.com/vi/7Ae-vAiqXnc/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=7Ae-vAiqXnc "Teil #7 Mapper") 02.05.2020 - [Teil #7 Mapper](https://www.youtube.com/watch?v=7Ae-vAiqXnc)
   * [<img src="https://img.youtube.com/vi/8yt3TBDhlG4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=8yt3TBDhlG4 "Teil #8 Zusammenspiel von Mapper, Model, Controller & Views") 03.05.2020 - [Teil #8 Zusammenspiel von Mapper, Model, Controller & Views](https://www.youtube.com/watch?v=8yt3TBDhlG4)
-
-
+  * [<img src="https://img.youtube.com/vi/p9i1KP2BW_M/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=p9i1KP2BW_M "Teil #9 Model Klasse für unser Modul") 03.05.2020 - [Teil #9 Model Klasse für unser Modul](https://www.youtube.com/watch?v=p9i1KP2BW_M)
+  * [<img src="https://img.youtube.com/vi/Ta4OwnuAJ_4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=Ta4OwnuAJ_4 "Teil#10 Mapper Klasse für unser Modul") 05.05.2020 - [Teil#10 Mapper Klasse für unser Modul](https://www.youtube.com/watch?v=Ta4OwnuAJ_4)
 
 
 
