@@ -3,7 +3,7 @@
 ![Logo](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/logo/video_tutorials.png)
 
 * Video-Tutorials von Slipi
-  * [![Einrichtung und Beschreibung von ilch](https://img.youtube.com/vi/W1D1WGp3ilU/0.jpg){:height="100px" width="100px"}](https://www.youtube.com/watch?v=W1D1WGp3ilU)
+  * [![Einrichtung und Beschreibung von ilch](https://img.youtube.com/vi/W1D1WGp3ilU/0.jpg){:height="50%" width="50%"}](https://www.youtube.com/watch?v=W1D1WGp3ilU)
   * [Link 1](https://github.com/IlchCMS/Ilch-2.0/wiki/)
   * [Link 2](https://github.com/IlchCMS/Ilch-2.0/wiki/)
   * [Link 3](https://github.com/IlchCMS/Ilch-2.0/wiki/)
