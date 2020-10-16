@@ -25,7 +25,7 @@
   * [<img src="https://img.youtube.com/vi/Ta4OwnuAJ_4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=Ta4OwnuAJ_4 "Teil#10 Mapper Klasse für unser Modul") 05.05.2020 - [Teil#10 Mapper Klasse für unser Modul](https://www.youtube.com/watch?v=Ta4OwnuAJ_4)
   * [<img src="https://img.youtube.com/vi/9mZ4lD6hRac/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=9mZ4lD6hRac "Teil#11 Rückblick") 06.05.2020 - [Teil#11 Rückblick](https://www.youtube.com/watch?v=9mZ4lD6hRac)
   * [<img src="https://img.youtube.com/vi/BzD9yddXq60/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=BzD9yddXq60 "Teil #12 Frontend Index View anpassen") 06.05.2020 - [Teil #12 Frontend Index View anpassen](https://www.youtube.com/watch?v=BzD9yddXq60)
-
+  * [<img src="https://img.youtube.com/vi/qUPYwBg04vg/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=qUPYwBg04vg "Teil #13 View anpassen ! Modul-CSS & Translation") 11.05.2020 - [Teil #13 View anpassen ! Modul-CSS & Translation](https://www.youtube.com/watch?v=qUPYwBg04vg)
 
 
 
