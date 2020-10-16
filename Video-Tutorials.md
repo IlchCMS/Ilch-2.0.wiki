@@ -10,6 +10,6 @@
   * [<img src="https://img.youtube.com/vi/17XFgWn1TY4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=17XFgWn1TY4 "Ilch 2.0 neue Funktionen #1") 16.04.2020 - Ilch 2.0 neue Funktionen #1
   * [<img src="https://img.youtube.com/vi/tyClZsh2TNE/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=tyClZsh2TNE "Ilch 2.0 neue Funktionen #2") 18.04.2020 - Ilch 2.0 neue Funktionen #2
 
+<br>
 
-<br><br>
 * Video-Tutorials von RTX2070
