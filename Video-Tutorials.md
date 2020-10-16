@@ -13,3 +13,4 @@
 <br>
 
 * Video-Tutorials von RTX2070
+  * [<img src="https://img.youtube.com/vi/M_B0mCcDQiE/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=M_B0mCcDQiE "Teil #1 Einführung (neu)") 02.05.2020 - [Teil #1 Einführung (neu)](https://www.youtube.com/watch?v=M_B0mCcDQiE)
