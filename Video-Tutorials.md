@@ -29,5 +29,8 @@
   * [<img src="https://img.youtube.com/vi/OTc-pDviLzU/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=OTc-pDviLzU "Teil #14 Admincenter Modul Menu anlegen") 17.05.2020 - [Teil #14 Admincenter Modul Menu anlegen](https://www.youtube.com/watch?v=OTc-pDviLzU)
   * [<img src="https://img.youtube.com/vi/wF8DV9HBs7Q/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=wF8DV9HBs7Q "Teil #15 Admin IndexController") 20.05.2020 - [Teil #15 Admin IndexController](https://www.youtube.com/watch?v=OTc-wF8DV9HBs7Q)
   * [<img src="https://img.youtube.com/vi/mbA1hlwF_ak/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=mbA1hlwF_ak "Teil #16 Admin IndexView") 20.05.2020 - [Teil #16 Admin IndexView](https://www.youtube.com/watch?v=OTc-mbA1hlwF_ak)
+  * [<img src="https://img.youtube.com/vi/stX4CIbjosA/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=stX4CIbjosA "Teil #17 Admincenter Selectierte Datensätze löschen") 20.05.2020 - [Teil #17 Admincenter Selectierte Datensätze löschen](https://www.youtube.com/watch?v=OTc-stX4CIbjosA)
+  * [<img src="https://img.youtube.com/vi/dkWjc2BOZwo/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=dkWjc2BOZwo "Teil #18 Admin Controller - DeleteAction") 21.05.2020 - [Teil #18 Admin Controller - DeleteAction](https://www.youtube.com/watch?v=OTc-dkWjc2BOZwo)
+
 
 
