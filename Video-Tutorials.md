@@ -27,7 +27,7 @@
   * [<img src="https://img.youtube.com/vi/BzD9yddXq60/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=BzD9yddXq60 "Teil #12 Frontend Index View anpassen") 06.05.2020 - [Teil #12 Frontend Index View anpassen](https://www.youtube.com/watch?v=BzD9yddXq60)
   * [<img src="https://img.youtube.com/vi/qUPYwBg04vg/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=qUPYwBg04vg "Teil #13 View anpassen ! Modul-CSS & Translation") 11.05.2020 - [Teil #13 View anpassen ! Modul-CSS & Translation](https://www.youtube.com/watch?v=qUPYwBg04vg)
   * [<img src="https://img.youtube.com/vi/OTc-pDviLzU/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=OTc-pDviLzU "Teil #14 Admincenter Modul Menu anlegen") 17.05.2020 - [Teil #14 Admincenter Modul Menu anlegen](https://www.youtube.com/watch?v=OTc-pDviLzU)
-
-
+  * [<img src="https://img.youtube.com/vi/wF8DV9HBs7Q/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=wF8DV9HBs7Q "Teil #15 Admin IndexController") 20.05.2020 - [Teil #15 Admin IndexController](https://www.youtube.com/watch?v=OTc-wF8DV9HBs7Q)
+  * [<img src="https://img.youtube.com/vi/mbA1hlwF_ak/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=mbA1hlwF_ak "Teil #16 Admin IndexView") 20.05.2020 - [Teil #16 Admin IndexView](https://www.youtube.com/watch?v=OTc-mbA1hlwF_ak)
 
 
