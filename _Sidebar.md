@@ -13,4 +13,8 @@ _Hier findet man Informationen zum Script, Konzept und dem Programmierstil_
 * **[Inhaltsverzeichnis](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Designer)**<br>
 _Hier findet man Informationen über den Aufbau und Anpassung von Layouts und Modulen_
 
+## Video-Tutorials
+* **[Inhaltsverzeichnis](https://github.com/IlchCMS/Ilch-2.0/wiki/Video-Tutorials)**<br>
+_Hier findet man einige Video-Tutorials um und mit unserem CMS_
+
 <br>
