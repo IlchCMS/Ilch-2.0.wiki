@@ -4,9 +4,6 @@
 
 * Video-Tutorials von Slipi
   * [Layout Ilch2.0 | #1 Installation]<br><img src="https://img.youtube.com/vi/W1D1WGp3ilU/0.jpg" width="120" height="90">
-  * [Link 1](https://github.com/IlchCMS/Ilch-2.0/wiki/)
-  * [Link 2](https://github.com/IlchCMS/Ilch-2.0/wiki/)
-  * [Link 3](https://github.com/IlchCMS/Ilch-2.0/wiki/)
+
 
 * Video-Tutorials von RTX2070
-  * 
