@@ -19,3 +19,15 @@
   * [<img src="https://img.youtube.com/vi/32IpyhtG-co/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=32IpyhtG-co "Teil #4 Modul Datenbanktabellen anlegen / löschen") 02.05.2020 - [Teil #4 Modul Datenbanktabellen anlegen / löschen](https://www.youtube.com/watch?v=32IpyhtG-co)
   * [<img src="https://img.youtube.com/vi/b6UzrsIJBvU/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=b6UzrsIJBvU "Teil #5 Rückblick") 02.05.2020 - [Teil #5 Rückblick](https://www.youtube.com/watch?v=b6UzrsIJBvU)
   * [<img src="https://img.youtube.com/vi/z1nwjU3pHo0/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=z1nwjU3pHo0 "Teil #6 Controller, Action & Views") 02.05.2020 - [Teil #6 Controller, Action & Views](https://www.youtube.com/watch?v=z1nwjU3pHo0)
+  * [<img src="https://img.youtube.com/vi/7Ae-vAiqXnc/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=7Ae-vAiqXnc "Teil #7 Mapper") 02.05.2020 - [Teil #7 Mapper](https://www.youtube.com/watch?v=7Ae-vAiqXnc)
+  * [<img src="https://img.youtube.com/vi/8yt3TBDhlG4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=8yt3TBDhlG4 "Teil #8 Zusammenspiel von Mapper, Model, Controller & Views") 03.05.2020 - [Teil #8 Zusammenspiel von Mapper, Model, Controller & Views](https://www.youtube.com/watch?v=8yt3TBDhlG4)
+
+
+
+
+
+
+
+
+
+
