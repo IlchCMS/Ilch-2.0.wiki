@@ -15,3 +15,4 @@
 * Video-Tutorials von RTX2070
   * [<img src="https://img.youtube.com/vi/M_B0mCcDQiE/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=M_B0mCcDQiE "Teil #1 Einführung (neu)") 02.05.2020 - [Teil #1 Einführung (neu)](https://www.youtube.com/watch?v=M_B0mCcDQiE)
   * [<img src="https://img.youtube.com/vi/g_WfTbQ-_h4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=g_WfTbQ-_h4 "Teil #2 Verzeichnisse und Dateien vorbereiten (neu)") 02.05.2020 - [Teil #2 Verzeichnisse und Dateien vorbereiten (neu)](https://www.youtube.com/watch?v=g_WfTbQ-_h4)
+  * [<img src="https://img.youtube.com/vi/LUBAMGB2l-4/0.jpg" width="60" height="45">](https://www.youtube.com/watch?v=LUBAMGB2l-4 "Teil #3 Modul Informationen anlegen (neu)") 02.05.2020 - [Teil #3 Modul Informationen anlegen (neu)](https://www.youtube.com/watch?v=LUBAMGB2l-4)
