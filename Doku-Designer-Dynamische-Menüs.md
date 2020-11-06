@@ -19,10 +19,11 @@ Um aktuell ein dynamisches Menü in einem Layout zu erzeugen, ist folgender Code
 ```php
 $this->getMenu(2,'<div class="panel-heading"><i class="fa fa-navicon"></i> %s</div> %c', [
     'menus' => [
-        'ul-class-root' => 'list-group ilch_menu_ul',
+        'ul-class-root'  => 'list-group ilch_menu_ul',
         'ul-class-child' => '',
-        'li-class-root' => 'list-group-item',
+        'li-class-root'  => 'list-group-item',
         'li-class-child' => '',
+        'a-class'        => 'ilch_menu_a',  
     ],
     'boxes' => [
         'render' => true,
@@ -56,6 +57,9 @@ Mit dem letzten Parameter, kann man nun noch bestimmte Klassen vom generierten M
 
         // Überschreibt die Klasse aller <li>'s ab Ebene 2
         'li-class-child' => '',
+        
+        // Überschreibt die Klasse aller <a>'s ab Ebene 1
+        'a-class'          => 'ilch_menu_a',
     ],
     'boxes' => [
         // Auf false setzen, um in diesem Menü keine(!) Boxen anzuzeigen. Es werden dann nur Menüs ausgegeben!
