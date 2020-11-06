@@ -71,6 +71,7 @@ Mit dem letzten Parameter, kann man nun noch bestimmte Klassen vom generierten M
 ![vertmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/XCxE1mK.png)
 
 Das `<ul>`, in dem Artikel und Kalender liegen, hat dadurch jetzt die Klassen `list-group` und `ilch_menu_ul`. Die `<li>`s der beiden Verlinkungen die Klasse list-group-item. Alle anderen `<ul>`s und `<li>`s haben keine weitere Klasse, da diese oben als leer überschrieben wurden.
+Das `<a>` innerhalb der Liste, überschreibt die Klasse `ilch_menu_a`.
 
 Die vorerst letzte Einstellungsmöglichkeit ist boxes.render. Diese hat hauptsächlich den Sinn, die Ausgabe von Boxen zu unterdrücken, wenn eine Box in dem Menü an dieser Stelle des Layouts nicht sinnvoll eingebunden werden kann. Ist render nun auf false gesetzt, passiert das folgende:
 
