@@ -17,20 +17,27 @@
 
 ### Beispiel:
 ```php
-public function showAction()
+/**
+ * Test Function.
+ *
+ * @param string $pageKey
+ * @return bool
+ * @since 2.1.99
+ */
+public function testAction($pageKey)
 {
     if ($a === $b) {
         echo 'test';
     }
 
-    $test = array (
+    $test = [
         'test' => 123,
-    );
+    ];
 
     $pageMapper = new Page_PageMapper();
     $pageKey = $this->getRequest()->getParam('page');
     $page = $pageMapper->getPageByKey($pageKey);
 
-    return;  
+    return true;  
 }
 ```
