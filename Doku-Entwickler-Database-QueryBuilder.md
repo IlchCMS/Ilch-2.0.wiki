@@ -72,6 +72,14 @@ Diese Beispiele entsprechen der Query
 INSERT INTO `[prefix]_User` (`name`, `email`) VALUES ("Hans","hans@mail.de");
 ```
 
+Es ist ebenfalls möglich mehrere Zeilen mit einem Insert hinzuzufügen. Es können maximal 1000 Zeilen gleichzeitig hinzugefügt werden.
+
+```php
+$this->db()->insert('User')
+->columns(['name', 'email'])
+->values([['Hans', 'hans@mail.de'], ['Peter', 'peter@mail.de'], ['Bob', 'bob@mail.de']]);
+->execute();
+```
 ### Delete
 
 Kommen wir zum nächsten, dem Löschen. Beim Löschen kann optional und meist will man nicht alle Daten einer Tabelle löschen! eine Bedingnung angeben werden, dafür gibt es dann die where Methode.
