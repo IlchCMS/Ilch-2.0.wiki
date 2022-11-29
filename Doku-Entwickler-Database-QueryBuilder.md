@@ -80,6 +80,10 @@ $this->db()->insert('User')
 ->values([['Hans', 'hans@mail.de'], ['Peter', 'peter@mail.de'], ['Bob', 'bob@mail.de']]);
 ->execute();
 ```
+
+* **columns**(array $columns): Insert
+* **values**(array $arrayOfValues): Insert
+
 ### Delete
 
 Kommen wir zum nächsten, dem Löschen. Beim Löschen kann optional und meist will man nicht alle Daten einer Tabelle löschen! eine Bedingnung angeben werden, dafür gibt es dann die where Methode.
