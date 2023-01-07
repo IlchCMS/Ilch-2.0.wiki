@@ -45,46 +45,46 @@ Es folgen jetzt zwei Beispiele um diese Grundlagen zu veranschaulichen.
 ***
 ### Beispiele
 
-Es werden nun am **Gästebuch-Modul** | „**application/modules/guestbook/**“ und am **Artikel Modul** | „**application/modules/article/**“ individuelle Anpassungen getätigt und die notwendigen Abläufe demonstriert. Diese Beispiele zeigen den Weg bzw. die Art und Weise wie man Module dem eigenen Layout entsprechend anpassen oder in anderer Form darstellen kann.
+Es werden nun am **`Gästebuch-Modul „application/modules/guestbook/“`** und am **`Artikel Modul „application/modules/article/“`** individuelle Anpassungen getätigt und die notwendigen Abläufe demonstriert. Diese Beispiele zeigen den Weg bzw. die Art und Weise wie man Module dem eigenen Layout entsprechend anpassen oder in anderer Form darstellen kann.
 
 ***
 ### Beispiel - Gästebuch-Modul
 
-Als Beispiel wäre hier der Plan den Link für einen neuen Eintrag in das Gästebuch durch einen CSS Button optisch etwas zu verschönern.
+> **Als Beispiel ändern wir den Link "Neuer Eintrag" des Gästebuchs und verschönern diesen etwas durch einen CSS Button.**
 
 screenshot_guestbook.jpg
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/guestbook/**index/index** | | 
-| App-View: | application/modules/guestbook/views/index/index.php | _Quelle / kopieren_ | 
+| App-View: | application/modules/guestbook/views/**index/index**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen_ | 
 
 Nun kann im Code der index.php des Views im Layout der Link mit einer CSS Klasse versehen werden:
-```php
-<div class="pull-right">
-    <a href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
-</div>
-```
+> ```php
+> <div class="pull-right">
+>     <a href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
+> </div>
+> ```
 z.B. mit der Klasse **class="guestbook_newentry"**
-```php
-<div class="pull-right">
-    <a class="guestbook_newentry" href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
-</div>
-```
+> ```php
+> <div class="pull-right">
+>     <a class="guestbook_newentry" href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
+> </div>
+> ```
 und in der **style.css** des verwendeten Layouts die CSS Klasse definieren z.B.:
-```css
-a.guestbook_newentry{
-    background-color: #f00;
-    border: none;
-    border-radius: 5px;
-    color: #fff;
-    font-size: 14px;
-    padding: 5px 10px;
-    text-align: center;
-    text-decoration: none;
-}
-```
+> ```css
+> a.guestbook_newentry{
+>     background-color: #f00;
+>     border: none;
+>     border-radius: 5px;
+>     color: #fff;
+>     font-size: 14px;
+>     padding: 5px 10px;
+>     text-align: center;
+>     text-decoration: none;
+> }
+> ```
 so würde dann das Ergebnis aussehen:
 
 screenshot_guestbook_ergebnis.jpg
@@ -92,7 +92,7 @@ screenshot_guestbook_ergebnis.jpg
 ***
 ### Beispiel - Artikel-Modul
 
-Als Beispiel wäre nun der Plan, dass in allen Anzeigen meiner Artikel nicht mehr der Autor bzw. der Artikelersteller angezeigt wird. Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
+> **Als Beispiel entfernen wir die Anzeige des Autors bzw. des Artikelerstellers in allen Artikelanzeigen.** Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
 **Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt**
 
