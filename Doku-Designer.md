@@ -8,4 +8,4 @@
   * [Erweiterte Layout-Einstellungen (settings-Array)](https://github.com/IlchCMS/Ilch-2.0/wiki/Erweiterte-Layout-Einstellungen-(settings-Array))
 
 * Module
-  * Views überschreiben
+  * [Views überschreiben (noch in Arbeit)](https://github.com/IlchCMS/Ilch-2.0/wiki/Views-%C3%BCberschreiben)
