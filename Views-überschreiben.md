@@ -8,8 +8,8 @@
   <li><a href="#vorgehensweise">Vorgehensweise</a></li>
   <li><a href="#beispiele">Beispiele</a>
     <ul>
-      <li><a href="#beispiel---artikel-modul">Beispiel am Artikel-Modul</a></li>
-      <li><a href="#beispiel---xxx">Beispiel xxx</a></li>
+      <li><a href="#beispiel---g%C3%A4stebuch-modul">Beispiel am Gästebuch-Modul (einfach)</a></li>
+      <li><a href="#beispiel---artikel-modul">Beispiel am Artikel-Modul (umfangreicher)</a></li>
     </ul>
   </li>
 </ul>
@@ -48,61 +48,116 @@ Es folgen jetzt zwei Beispiele um diese Grundlagen zu veranschaulichen.
 Es werden nun am **Artikel Modul** | „**application/modules/article/**“ individuelle Anpassungen und die notwendigen Abläufe demonstriert. Diese Beispiele zeigen nur eine Änderung, der Weg bzw. die Art und Weise der Umsetzung lässt sich natürlich auf alle Ideen und Änderungswünsche anwenden.
 
 
+### Beispiel - Gästebuch-Modul
+
+Als Beispiel wäre hier der Plan den Link für einen neuen Eintrag in das Gästebuch durch einen CSS Button optisch etwas zu verschönern.
+
+screenshot_guestbook.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/guestbook/**index/index** | | 
+| Application-View: | application/modules/guestbook/views/index/index.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen und anpassen_ | 
+
+Nun kann im Code des Views im Layout der Link mit einer CSS Klasse versehen werden z.B. **class="guestbook_newentry"**:
+```php
+<div class="pull-right">
+    <a class="guestbook_newentry" href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
+</div>
+```
+und in der **style.css** des verwendeten Layouts die CSS Klasse definieren z.B.:
+```css
+a.guestbook_newentry{
+    background-color: #f00;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 14px;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+}
+```
+So würde dann das Ergebnis aussehen:
+
+screenshot_guestbook_ergebnis.jpg
+
 ### Beispiel - Artikel-Modul
 
-Als Beispiel wäre nun der Plan, dass in allen Anzeigen meiner Artikel nicht mehr der Autor bzw. der Artikelersteller angezeigt wird.
+Als Beispiel wäre nun der Plan, dass in allen Anzeigen meiner Artikel nicht mehr der Autor bzw. der Artikelersteller angezeigt wird. Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
-Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
+**Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt**
 
+screenshot_archive_list.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/article/**archive/index** | | 
+| Application-View: | application/modules/article/views/**archive/index**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php | _Ziel / einfügen und anpassen_ | 
 ***
-* **Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt**
-* URL: domain.de/index.php/article/**archive/index**
-* Screen: [screenshot_archive_list.jpg]
-* Application-View: application/modules/article/views/**archive/index**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php  <-- _(Ziel / einfügen und anpassen)_
 
+**Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl**
+
+screenshot_archive.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/article/**archive/show**/year/2022/month/12 | | 
+| Application-View: | application/modules/article/views/**archive/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php | _Ziel / einfügen und anpassen_ | 
 ***
-* **Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl**
-* URL: domain.de/index.php/article/**archive/show**/year/2022/month/12
-* Screen: [screenshot_archive.jpg]
-* Application-View: application/modules/article/views/**archive/show**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php  <-- _(Ziel / einfügen und anpassen)_
 
+**Vorschau - alle Artikel nach Kategorien**
+
+screenshot_cat.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/article/**cats/show**/id/1 | | 
+| Application-View: | application/modules/article/views/**cats/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php | _Ziel / einfügen und anpassen_ | 
 ***
-* **Vorschau - alle Artikel nach Kategorien**
-* URL: domain.de/index.php/article/**cats/show**/id/1
-* Screen: [screenshot_cat.jpg]
-* Application-View: application/modules/article/views/**cats/show**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php  <-- _(Ziel / einfügen und anpassen)_
 
+**Anzeige - alle Artikel nach Keyword**
+
+screenshot_key.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/article/**keywords/show**/keyword/ilch | | 
+| Application-View: | application/modules/article/views/**keywords/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php | _Ziel / einfügen und anpassen_ | 
 ***
-* **Anzeige - alle Artikel nach Keyword**
-* URL: domain.de/index.php/article/**keywords/show**/keyword/ilch
-* Screen: [screenshot_key.jpg]
-* Application-View: application/modules/article/views/**keywords/show**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php  <-- _(Ziel / einfügen und anpassen)_
 
+**Vorschau - alle Artikel**
+
+screenshot_index.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/article/**index/index** | | 
+| Application-View: | application/modules/article/views/**index/index**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php | _Ziel / einfügen und anpassen_ | 
 ***
-* **Vorschau - alle Artikel**
-* URL: domain.de/index.php/article/**index/index**
-* Screen: [screenshot_index.jpg]
-* Application-View: application/modules/article/views/**index/index**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php  <-- _(Ziel / einfügen und anpassen)_
 
+**Anzeige - Vollständiger Artikel**
+
+screenshot_show.jpg
+
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| URL: | domain.de/index.php/article/**index/show**/id/1 | | 
+| Application-View: | application/modules/article/views/**index/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php | _Ziel / einfügen und anpassen_ | 
 ***
-* **Anzeige - Vollständiger Artikel**
-* URL: domain.de/index.php/article/**index/show**/id/1
-* Screen: [screenshot_show.jpg]
-* Application-View: application/modules/article/views/**index/show**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php  <-- _(Ziel / einfügen und anpassen)_
 
-***
-* **Box - Letzte Artikel**
-* Screen: [screenshot_box.jpg]
-* Application-View: application/modules/article/**boxes/views/article**.php  <-- _(Quelle / kopieren)_
-* Layout-View: application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php  <-- _(Ziel / einfügen und anpassen)_
+**Box - Letzte Artikel**
 
+screenshot_box.jpg
 
-### Beispiel - xxx
-
-Beschreibung und bildhafte Darstellung
+| Info | Pfad | Bemerkung | 
+| :--- | :--- | :--- | 
+| Application-View: | application/modules/article/**boxes/views/article**.php | _Quelle / kopieren_ |
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php | _Ziel / einfügen und anpassen_ |
