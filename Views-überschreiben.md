@@ -16,7 +16,7 @@
 <hr>
 </details>
 
-
+***
 ### Hinweis
 
 **Vom Grundsatz werden persönliche Änderungen an den Modulen unter "application/modules/" nicht empfohlen**, da bei Updates der jeweiligen Module diese Dateien überschrieben werden und somit eigene Anpassungen verloren gehen. 
@@ -27,7 +27,7 @@ Verbesserungen oder empfohlene Anpassungen die in ilch 2 einfließen sollten mü
 
 Unter den folgenden Punkten werden die Maßnahmen und Abläufe im Allgemeinen und anhand von zwei Beispielen beschrieben.
 
-
+***
 ### Vorgehensweise
 
 Um die Views (Template-Ausgaben) den eigenen Wünschen gemäß der oben genannten Empfehlung anzupassen, müssen die betroffenen Ausgaben des jeweiligen Moduls in das eigene Layout eingebunden und auch nur hier angepasst werden.
@@ -42,12 +42,12 @@ Nun können in der „**application/layouts/LAYOUTNAME/views/modules/MODULNAME/i
 
 Es folgen jetzt zwei Beispiele um diese Grundlagen zu veranschaulichen.
 
-
+***
 ### Beispiele
 
-Es werden nun am **Artikel Modul** | „**application/modules/article/**“ individuelle Anpassungen und die notwendigen Abläufe demonstriert. Diese Beispiele zeigen nur eine Änderung, der Weg bzw. die Art und Weise der Umsetzung lässt sich natürlich auf alle Ideen und Änderungswünsche anwenden.
+Es werden nun am **Gästebuch-Modul** | „**application/modules/guestbook/**“ und am **Artikel Modul** | „**application/modules/article/**“ individuelle Anpassungen getätigt und die notwendigen Abläufe demonstriert. Diese Beispiele zeigen den Weg bzw. die Art und Weise wie man Module dem eigenen Layout entsprechend anpassen oder in anderer Form darstellen kann.
 
-
+***
 ### Beispiel - Gästebuch-Modul
 
 Als Beispiel wäre hier der Plan den Link für einen neuen Eintrag in das Gästebuch durch einen CSS Button optisch etwas zu verschönern.
@@ -57,8 +57,8 @@ screenshot_guestbook.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/guestbook/**index/index** | | 
-| Application-View: | application/modules/guestbook/views/index/index.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen und anpassen_ | 
+| App-View: | application/modules/guestbook/views/index/index.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen_ | 
 
 Nun kann im Code des Views im Layout der Link mit einer CSS Klasse versehen werden z.B. **class="guestbook_newentry"**:
 ```php
@@ -83,6 +83,7 @@ So würde dann das Ergebnis aussehen:
 
 screenshot_guestbook_ergebnis.jpg
 
+***
 ### Beispiel - Artikel-Modul
 
 Als Beispiel wäre nun der Plan, dass in allen Anzeigen meiner Artikel nicht mehr der Autor bzw. der Artikelersteller angezeigt wird. Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
@@ -94,9 +95,9 @@ screenshot_archive_list.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/article/**archive/index** | | 
-| Application-View: | application/modules/article/views/**archive/index**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php | _Ziel / einfügen und anpassen_ | 
-***
+| App-View: | application/modules/article/views/**archive/index**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php | _Ziel / einfügen_ | 
+
 
 **Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl**
 
@@ -105,9 +106,9 @@ screenshot_archive.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/article/**archive/show**/year/2022/month/12 | | 
-| Application-View: | application/modules/article/views/**archive/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php | _Ziel / einfügen und anpassen_ | 
-***
+| App-View: | application/modules/article/views/**archive/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php | _Ziel / einfügen_ | 
+
 
 **Vorschau - alle Artikel nach Kategorien**
 
@@ -116,9 +117,9 @@ screenshot_cat.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/article/**cats/show**/id/1 | | 
-| Application-View: | application/modules/article/views/**cats/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php | _Ziel / einfügen und anpassen_ | 
-***
+| Appl-View: | application/modules/article/views/**cats/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php | _Ziel / einfügen_ | 
+
 
 **Anzeige - alle Artikel nach Keyword**
 
@@ -127,9 +128,9 @@ screenshot_key.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/article/**keywords/show**/keyword/ilch | | 
-| Application-View: | application/modules/article/views/**keywords/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php | _Ziel / einfügen und anpassen_ | 
-***
+| App-View: | application/modules/article/views/**keywords/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php | _Ziel / einfügen_ | 
+
 
 **Vorschau - alle Artikel**
 
@@ -138,9 +139,9 @@ screenshot_index.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/article/**index/index** | | 
-| Application-View: | application/modules/article/views/**index/index**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php | _Ziel / einfügen und anpassen_ | 
-***
+| App-View: | application/modules/article/views/**index/index**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php | _Ziel / einfügen_ | 
+
 
 **Anzeige - Vollständiger Artikel**
 
@@ -149,9 +150,9 @@ screenshot_show.jpg
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
 | URL: | domain.de/index.php/article/**index/show**/id/1 | | 
-| Application-View: | application/modules/article/views/**index/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php | _Ziel / einfügen und anpassen_ | 
-***
+| App-View: | application/modules/article/views/**index/show**.php | _Quelle / kopieren_ | 
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php | _Ziel / einfügen_ | 
+
 
 **Box - Letzte Artikel**
 
@@ -159,5 +160,5 @@ screenshot_box.jpg
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
-| Application-View: | application/modules/article/**boxes/views/article**.php | _Quelle / kopieren_ |
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php | _Ziel / einfügen und anpassen_ |
+| App-View: | application/modules/article/**boxes/views/article**.php | _Quelle / kopieren_ |
+| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php | _Ziel / einfügen_ |
