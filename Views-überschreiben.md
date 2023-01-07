@@ -95,7 +95,7 @@ so würde dann das Ergebnis aussehen:
 > **Als Beispiel entfernen wir die Anzeige des Autors bzw. des Artikelerstellers in allen Artikelanzeigen.** Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
 
-**Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt**
+* #### Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt
 
 > ![screenshot_archive_list.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archive_list.jpg)
 
@@ -105,8 +105,18 @@ so würde dann das Ergebnis aussehen:
 | App-View: | application/modules/article/views/**archive/index**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php | _Ziel / einfügen_ | 
 
+Mit der Entfernung folgenden Codes aus der **archive/index.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> <?php if ($article->getAuthorId() != ''): ?>
+>     <?php $user = $userMapper->getUserById($article->getAuthorId()); ?>
+>     <?php if ($user != ''): ?>
+>         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $user->getId()]) ?>"><?=$this->escape($user->getName()) ?></a>&nbsp;&nbsp;
+>     <?php endif; ?>
+> <?php endif; ?>
+> ```
 
-**Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl**
+
+* #### Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl
 
 > ![screenshot_archiv.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archiv.jpg)
 
@@ -116,8 +126,17 @@ so würde dann das Ergebnis aussehen:
 | App-View: | application/modules/article/views/**archive/show**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php | _Ziel / einfügen_ | 
 
+Mit der Entfernung folgenden Codes aus der **archive/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> <?php if ($article->getAuthorId() != ''): ?>
+>     <?php if ($article->getAuthorName() != ''): ?>
+>         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $article->getAuthorId()]) ?>"><?=$this->escape($article->getAuthorName()) ?></a>&nbsp;&nbsp;
+>     <?php endif; ?>
+> <?php endif; ?>
+> ```
 
-**Vorschau - alle Artikel nach Kategorien**
+
+* #### Vorschau - alle Artikel nach Kategorien
 
 > ![screenshot_cat.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_cat.jpg)
 
@@ -127,8 +146,17 @@ so würde dann das Ergebnis aussehen:
 | Appl-View: | application/modules/article/views/**cats/show**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php | _Ziel / einfügen_ | 
 
+Mit der Entfernung folgenden Codes aus der **cats/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> <?php if ($article->getAuthorId() != ''): ?>
+>     <?php if ($article->getAuthorName() != ''): ?>
+>         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $article->getAuthorId()]) ?>"><?=$this->escape($article->getAuthorName()) ?></a>&nbsp;&nbsp;
+>     <?php endif; ?>
+> <?php endif; ?>
+> ```
 
-**Anzeige - alle Artikel nach Keyword**
+
+* #### Anzeige - alle Artikel nach Keyword
 
 > ![screenshot_key.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_key.jpg)
 
@@ -138,8 +166,17 @@ so würde dann das Ergebnis aussehen:
 | App-View: | application/modules/article/views/**keywords/show**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php | _Ziel / einfügen_ | 
 
+Mit der Entfernung folgenden Codes aus der **keywords/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> <?php if ($article->getAuthorId() != ''): ?>
+>     <?php if ($article->getAuthorName() != ''): ?>
+>         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $article->getAuthorId()]) ?>"><?=$this->escape($article->getAuthorName()) ?></a>&nbsp;&nbsp;
+>     <?php endif; ?>
+> <?php endif; ?>
+> ```
 
-**Vorschau - alle Artikel**
+
+* #### Vorschau - alle Artikel
 
 > ![screenshot_index.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_index.jpg)
 
@@ -149,8 +186,17 @@ so würde dann das Ergebnis aussehen:
 | App-View: | application/modules/article/views/**index/index**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php | _Ziel / einfügen_ | 
 
+Mit der Entfernung folgenden Codes aus der **index/index.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> <?php if ($article->getAuthorId() != ''): ?>
+>     <?php if ($article->getAuthorName() != ''): ?>
+>         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $article->getAuthorId()]) ?>"><?=$this->escape($article->getAuthorName()) ?></a>&nbsp;&nbsp;
+>     <?php endif; ?>
+> <?php endif; ?>
+> ```
 
-**Anzeige - Vollständiger Artikel**
+
+* #### Anzeige - Vollständiger Artikel
 
 > ![screenshot_show.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_show.jpg)
 
@@ -160,8 +206,18 @@ so würde dann das Ergebnis aussehen:
 | App-View: | application/modules/article/views/**index/show**.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php | _Ziel / einfügen_ | 
 
+Mit der Entfernung folgenden Codes aus der **index/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> if ($article->getAuthorId() != ''):
+>     $user = $userMapper->getUserById($article->getAuthorId());
+>     if ($user != ''): ?>
+>         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $user->getId()]) ?>"><?=$this->escape($user->getName()) ?></a>&nbsp;&nbsp;
+>     <?php endif; ?>
+> <?php endif; ?>
+> ```
 
-**Box - Letzte Artikel**
+
+* #### Box - Letzte Artikel
 
 > ![screenshot_box.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_box.jpg)
 
@@ -169,3 +225,11 @@ so würde dann das Ergebnis aussehen:
 | :--- | :--- | :--- | 
 | App-View: | application/modules/article/**boxes/views/article**.php | _Quelle / kopieren_ |
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php | _Ziel / einfügen_ |
+
+Mit der Entfernung folgenden Codes aus der **boxes/views/article.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
+> ```php
+> <?php if (!empty($article->getAuthorName())) : ?>
+>     <br>
+>     <?=$this->getTrans('by') ?> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $article->getAuthorId()]) ?>"><?=$this->escape($article->getAuthorName()) ?></a>
+> <?php endif; ?>
+> ```
