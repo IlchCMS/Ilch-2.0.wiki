@@ -60,7 +60,13 @@ screenshot_guestbook.jpg
 | App-View: | application/modules/guestbook/views/index/index.php | _Quelle / kopieren_ | 
 | Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen_ | 
 
-Nun kann im Code des Views im Layout der Link mit einer CSS Klasse versehen werden z.B. **class="guestbook_newentry"**:
+Nun kann im Code der index.php des Views im Layout der Link mit einer CSS Klasse versehen werden:
+```php
+<div class="pull-right">
+    <a href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
+</div>
+```
+z.B. mit der Klasse **class="guestbook_newentry"**
 ```php
 <div class="pull-right">
     <a class="guestbook_newentry" href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
@@ -79,7 +85,7 @@ a.guestbook_newentry{
     text-decoration: none;
 }
 ```
-So würde dann das Ergebnis aussehen:
+so würde dann das Ergebnis aussehen:
 
 screenshot_guestbook_ergebnis.jpg
 
