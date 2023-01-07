@@ -94,9 +94,10 @@ so würde dann das Ergebnis aussehen:
 
 > **Als Beispiel entfernen wir die Anzeige des Autors bzw. des Artikelerstellers in allen Artikelanzeigen.** Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
+
 **Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt**
 
-screenshot_archive_list.jpg
+> ![screenshot_archive_list.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archive_list.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -107,7 +108,7 @@ screenshot_archive_list.jpg
 
 **Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl**
 
-screenshot_archive.jpg
+> ![screenshot_archiv.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archiv.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -118,7 +119,7 @@ screenshot_archive.jpg
 
 **Vorschau - alle Artikel nach Kategorien**
 
-screenshot_cat.jpg
+> ![screenshot_cat.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_cat.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -129,7 +130,7 @@ screenshot_cat.jpg
 
 **Anzeige - alle Artikel nach Keyword**
 
-screenshot_key.jpg
+> ![screenshot_key.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_key.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -140,7 +141,7 @@ screenshot_key.jpg
 
 **Vorschau - alle Artikel**
 
-screenshot_index.jpg
+> ![screenshot_index.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_index.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -151,7 +152,7 @@ screenshot_index.jpg
 
 **Anzeige - Vollständiger Artikel**
 
-screenshot_show.jpg
+> ![screenshot_show.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_show.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -162,7 +163,7 @@ screenshot_show.jpg
 
 **Box - Letzte Artikel**
 
-screenshot_box.jpg
+> ![screenshot_box.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_box.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
