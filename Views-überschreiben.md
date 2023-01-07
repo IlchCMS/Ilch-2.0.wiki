@@ -95,7 +95,7 @@ so würde dann das Ergebnis aussehen:
 > **Als Beispiel entfernen wir die Anzeige des Autors bzw. des Artikelerstellers in allen Artikelanzeigen.** Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
 
-#### Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt
+#### Artikel - Archiv Liste
 
 > ![screenshot_archive_list.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archive_list.jpg)
 
@@ -116,7 +116,7 @@ Mit der Entfernung folgenden Codes aus der **archive/index.php** des Layout-View
 > ```
 
 
-#### Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl
+#### Artikel - Archiv Auswahl
 
 > ![screenshot_archiv.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archiv.jpg)
 
@@ -136,7 +136,7 @@ Mit der Entfernung folgenden Codes aus der **archive/show.php** des Layout-View,
 > ```
 
 
-#### Vorschau - alle Artikel nach Kategorien
+#### Artikel - Kategorie Auswahl
 
 > ![screenshot_cat.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_cat.jpg)
 
@@ -156,7 +156,7 @@ Mit der Entfernung folgenden Codes aus der **cats/show.php** des Layout-View, wo
 > ```
 
 
-#### Anzeige - alle Artikel nach Keyword
+#### Artikel - Keyword Auswahl
 
 > ![screenshot_key.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_key.jpg)
 
@@ -176,7 +176,7 @@ Mit der Entfernung folgenden Codes aus der **keywords/show.php** des Layout-View
 > ```
 
 
-#### Vorschau - alle Artikel
+#### Artikel - Liste
 
 > ![screenshot_index.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_index.jpg)
 
@@ -196,7 +196,7 @@ Mit der Entfernung folgenden Codes aus der **index/index.php** des Layout-View, 
 > ```
 
 
-#### Anzeige - Vollständiger Artikel
+#### Artikel - Vollanzeige
 
 > ![screenshot_show.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_show.jpg)
 
@@ -217,7 +217,7 @@ Mit der Entfernung folgenden Codes aus der **index/show.php** des Layout-View, w
 > ```
 
 
-#### Box - Letzte Artikel
+#### Artikel - Box
 
 > ![screenshot_box.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_box.jpg)
 
