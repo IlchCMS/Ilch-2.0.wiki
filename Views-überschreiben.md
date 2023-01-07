@@ -52,7 +52,7 @@ Es werden nun am **`Gästebuch-Modul „application/modules/guestbook/“`** und
 
 > **Als Beispiel ändern wir den Link "Neuer Eintrag" des Gästebuchs und verschönern diesen etwas durch einen CSS Button.**
 
-screenshot_guestbook.jpg
+> ![screenshot_guestbook.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_guestbook.jpg)
 
 | Info | Pfad | Bemerkung | 
 | :--- | :--- | :--- | 
@@ -87,7 +87,7 @@ und in der **style.css** des verwendeten Layouts die CSS Klasse definieren z.B.:
 > ```
 so würde dann das Ergebnis aussehen:
 
-screenshot_guestbook_ergebnis.jpg
+> ![screenshot_guestbook_ergebnis.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_guestbook_ergebnis.jpg)
 
 ***
 ### Beispiel - Artikel-Modul
