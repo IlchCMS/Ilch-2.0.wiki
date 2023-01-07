@@ -54,11 +54,11 @@ Es werden nun am **`Gästebuch-Modul „application/modules/guestbook/“`** und
 
 > ![screenshot_guestbook.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_guestbook.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/guestbook/**index/index** | | 
-| App-View: | application/modules/guestbook/views/**index/index**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/guestbook/**index/index** | | 
+> | App-View: | application/modules/guestbook/views/**index/index**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/guestbook/**index/index**.php | _Ziel / einfügen_ | 
 
 Nun kann im Code der index.php des Views im Layout der Link mit einer CSS Klasse versehen werden:
 > ```php
@@ -95,15 +95,15 @@ so würde dann das Ergebnis aussehen:
 > **Als Beispiel entfernen wir die Anzeige des Autors bzw. des Artikelerstellers in allen Artikelanzeigen.** Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
 
-* ### Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt
+#### Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt
 
 > ![screenshot_archive_list.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archive_list.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/article/**archive/index** | | 
-| App-View: | application/modules/article/views/**archive/index**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/article/**archive/index** | | 
+> | App-View: | application/modules/article/views/**archive/index**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/index**.php | _Ziel / einfügen_ | 
 
 Mit der Entfernung folgenden Codes aus der **archive/index.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
@@ -116,15 +116,15 @@ Mit der Entfernung folgenden Codes aus der **archive/index.php** des Layout-View
 > ```
 
 
-* ### Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl
+#### Vorschau - alle Artikel nach Zeit / Archiv / Zeitauswahl
 
 > ![screenshot_archiv.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_archiv.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/article/**archive/show**/year/2022/month/12 | | 
-| App-View: | application/modules/article/views/**archive/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/article/**archive/show**/year/2022/month/12 | | 
+> | App-View: | application/modules/article/views/**archive/show**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**archive/show**.php | _Ziel / einfügen_ | 
 
 Mit der Entfernung folgenden Codes aus der **archive/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
@@ -136,15 +136,15 @@ Mit der Entfernung folgenden Codes aus der **archive/show.php** des Layout-View,
 > ```
 
 
-* ### Vorschau - alle Artikel nach Kategorien
+#### Vorschau - alle Artikel nach Kategorien
 
 > ![screenshot_cat.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_cat.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/article/**cats/show**/id/1 | | 
-| Appl-View: | application/modules/article/views/**cats/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/article/**cats/show**/id/1 | | 
+> | Appl-View: | application/modules/article/views/**cats/show**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**cats/show**.php | _Ziel / einfügen_ | 
 
 Mit der Entfernung folgenden Codes aus der **cats/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
@@ -156,15 +156,15 @@ Mit der Entfernung folgenden Codes aus der **cats/show.php** des Layout-View, wo
 > ```
 
 
-* ### Anzeige - alle Artikel nach Keyword
+#### Anzeige - alle Artikel nach Keyword
 
 > ![screenshot_key.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_key.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/article/**keywords/show**/keyword/ilch | | 
-| App-View: | application/modules/article/views/**keywords/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/article/**keywords/show**/keyword/ilch | | 
+> | App-View: | application/modules/article/views/**keywords/show**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**keywords/show**.php | _Ziel / einfügen_ | 
 
 Mit der Entfernung folgenden Codes aus der **keywords/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
@@ -176,15 +176,15 @@ Mit der Entfernung folgenden Codes aus der **keywords/show.php** des Layout-View
 > ```
 
 
-* ### Vorschau - alle Artikel
+#### Vorschau - alle Artikel
 
 > ![screenshot_index.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_index.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/article/**index/index** | | 
-| App-View: | application/modules/article/views/**index/index**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/article/**index/index** | | 
+> | App-View: | application/modules/article/views/**index/index**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/index**.php | _Ziel / einfügen_ | 
 
 Mit der Entfernung folgenden Codes aus der **index/index.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
@@ -196,15 +196,15 @@ Mit der Entfernung folgenden Codes aus der **index/index.php** des Layout-View, 
 > ```
 
 
-* ### Anzeige - Vollständiger Artikel
+#### Anzeige - Vollständiger Artikel
 
 > ![screenshot_show.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_show.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| URL: | domain.de/index.php/article/**index/show**/id/1 | | 
-| App-View: | application/modules/article/views/**index/show**.php | _Quelle / kopieren_ | 
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php | _Ziel / einfügen_ | 
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | URL: | domain.de/index.php/article/**index/show**/id/1 | | 
+> | App-View: | application/modules/article/views/**index/show**.php | _Quelle / kopieren_ | 
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**index/show**.php | _Ziel / einfügen_ | 
 
 Mit der Entfernung folgenden Codes aus der **index/show.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
@@ -217,14 +217,14 @@ Mit der Entfernung folgenden Codes aus der **index/show.php** des Layout-View, w
 > ```
 
 
-* ### Box - Letzte Artikel
+#### Box - Letzte Artikel
 
 > ![screenshot_box.jpg](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/views-overwrite/screenshot_box.jpg)
 
-| Info | Pfad | Bemerkung | 
-| :--- | :--- | :--- | 
-| App-View: | application/modules/article/**boxes/views/article**.php | _Quelle / kopieren_ |
-| Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php | _Ziel / einfügen_ |
+> | Info | Pfad | Bemerkung | 
+> | :--- | :--- | :--- | 
+> | App-View: | application/modules/article/**boxes/views/article**.php | _Quelle / kopieren_ |
+> | Layout-View: | application/layouts/LAYOUTNAME/views/modules/article/**boxes/views/article**.php | _Ziel / einfügen_ |
 
 Mit der Entfernung folgenden Codes aus der **boxes/views/article.php** des Layout-View, wo der Autor ermittelt und ausgegeben wird, wird im Ergebnis dieser nicht mehr angezeigt.
 > ```php
