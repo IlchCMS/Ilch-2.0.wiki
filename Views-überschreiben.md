@@ -52,7 +52,7 @@ Es werden nun am **Artikel Modul** | „**application/modules/article/**“ indi
 
 Als Beispiel wäre nun der Plan, dass in allen Anzeigen meiner Artikel nicht mehr der Autor bzw. der Artikelersteller angezeigt wird.
 
-Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. 
+Hierzu muss man prüfen, in welchen Views der Autor angezeigt wird. In diesem Fall ist es aufgrund der vielen Anzeigemöglichkeiten etwas umfangreicher.
 
 ***
 * **Vorschau - alle Artikel nach Zeit / Archiv / Liste gesamt**
