@@ -1,6 +1,5 @@
-### --- DIESE SEITE IST NOCH IN ARBEIT ---
 ## Views überschreiben 
-<details closed>
+<details open>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
@@ -16,7 +15,7 @@
 <hr>
 </details>
 
-***
+
 ### Hinweis
 
 **Vom Grundsatz werden persönliche Änderungen an den Modulen unter "application/modules/" nicht empfohlen**, da bei Updates der jeweiligen Module diese Dateien überschrieben werden und somit eigene Anpassungen verloren gehen. 
