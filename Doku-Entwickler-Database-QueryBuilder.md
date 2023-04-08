@@ -77,7 +77,7 @@ Es ist ebenfalls möglich mehrere Zeilen mit einem Insert hinzuzufügen. Es kön
 ```php
 $this->db()->insert('User')
 ->columns(['name', 'email'])
-->values([['Hans', 'hans@mail.de'], ['Peter', 'peter@mail.de'], ['Bob', 'bob@mail.de']]);
+->values([['Hans', 'hans@mail.de'], ['Peter', 'peter@mail.de'], ['Bob', 'bob@mail.de']])
 ->execute();
 ```
 
