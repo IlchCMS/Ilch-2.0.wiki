@@ -244,6 +244,17 @@ $validation = Validation::create($this->getRequest()->getPost(), [
 ```
 Dieser Validator prüft, ob das angegebene Datum gültig ist.
 
+Standardmäßig wird geprüft, ob das Datum das Format "Y-m-d" hat. Dem Validator kann das gewünschte Format übergeben werden.
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'dateField' => 'date:d.m.Y',
+]);
+
+// ...
+```
 ##### Fehlermeldungen
 * `validation.errors.date.mustBeDate`
 
