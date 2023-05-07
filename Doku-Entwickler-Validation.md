@@ -296,9 +296,22 @@ Mit diesem Validator kann ein/mehrere Feld/Felder in der Datenbank auf existens 
 
 Der dritte Punkt kann beliebig wiederholt angegeben werden
 
+Unterstützt Invertierung/Negierung durch Voranstellung von "NOT".
+
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'existsField' => 'NOTexists:groups,name,id,1',
+]);
+
+// ...
+```
 
 ##### Fehlermeldungen
 * `validation.errors.exists.resourceNotFound`
+* Bei Invertierung/Negierung: `validation.errors.exists.resourceFound`
 
 #### Integer
 ```php
@@ -315,8 +328,22 @@ Hier wird einfach nur geprüft, ob es sich bei dem Wert von `integerField` um ei
 
 **Wichtig**: In diesem Fall zählt ein leeres `integerField` als valider Wert. Soll ein gültiger Zahlenwert jedoch ein Pflichtfeld sein, muss zusätzlich der required-Validator verwendet werden.
 
+Unterstützt Invertierung/Negierung durch Voranstellung von "NOT".
+
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'integerField' => 'NOTinteger',
+]);
+
+// ...
+```
+
 ##### Fehlermeldungen
 * `validation.errors.integer.mustBeInteger`
+* Bei Invertierung/Negierung: `validation.errors.integer.dontBeInteger`
 
 #### Max
 ```php
@@ -388,8 +415,22 @@ Hier wird einfach nur geprüft, ob es sich bei dem Wert von `numericField` um ei
 
 **Wichtig**: In diesem Fall zählt ein leeres `numericField` als valider Wert. Soll ein gültiger Zahlenwert jedoch ein Pflichtfeld sein, muss zusätzlich der required-Validator verwendet werden.
 
+Unterstützt Invertierung/Negierung durch Voranstellung von "NOT".
+
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'numericField' => 'required|NOTnumeric',
+]);
+
+// ...
+```
+
 ##### Fehlermeldungen
 * `validation.errors.numeric.mustBeNumeric`
+* Bei Invertierung/Negierung: `validation.errors.numeric.dontBeNumeric`
 
 #### Required
 ```php
@@ -404,8 +445,22 @@ $validation = Validation::create($this->getRequest()->getPost(), [
 ```
 Dies ist wohl der meistgenutzte Validator überhaupt. Er prüft, ob das Feld `name` ausgefüllt wurde.
 
+Unterstützt Invertierung/Negierung durch Voranstellung von "NOT".
+
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'numericField' => 'NOTrequired',
+]);
+
+// ...
+```
+
 ##### Fehlermeldungen
 * `validation.errors.required.fieldIsRequired`
+* Bei Invertierung/Negierung: `validation.errors.required.fieldIsNotRequired`
 
 #### Same
 ```php
@@ -421,8 +476,11 @@ $validation = Validation::create($this->getRequest()->getPost(), [
 ```
 Dieser Validator prüft, ob das Feld `password_confirmation` den gleichen Wert wie das Feld `password` hat.
 
+Unterstützt Invertierung/Negierung durch Voranstellung von "NOT".
+
 ##### Fehlermeldungen
 * `validation.errors.same.fieldsDontMatch`
+* Bei Invertierung/Negierung: `validation.errors.same.fieldsMatch`
 
 #### Size
 ```php
@@ -463,6 +521,8 @@ $validation = Validation::create($this->getRequest()->getPost(), [
 // ...
 ```
 Dieser Validator prüft, ob der Wert des Feldes `email` bereits in der Datenbank vorhanden ist. Als ersten Parameter wird die Tabelle in der Datenbank angegeben, in diesem Fall `[prefix]_users`.
+
+Unterstützt Invertierung/Negierung durch Voranstellung von "NOT".
 
 ##### Andere Spalte in der Datenbank
 Normalerweise wird davon ausgegangen, dass die Spalte den gleichen Namen hat, wie das Formularfeld, also in diesem Fall `email`. Sollte dies einmal nicht der Fall sein, kann ein weiterer Parameter mit dem Namen der Spalte angefügt werden.
@@ -509,6 +569,7 @@ So würde nun der Datensatz mit der `user_id`=`1` nicht in die Überprüfung ein
 
 ##### Fehlermeldungen
 * `validation.errors.unique.valueExists`
+* Bei Invertierung/Negierung: `validation.errors.unique.valueNotExists`
 
 #### Url
 ```php
