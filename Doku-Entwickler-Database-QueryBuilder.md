@@ -417,10 +417,11 @@ $select = $this->db()->select()
     ->from('User')
     ->group(['name']);
 ```
-Diese Beispiele entsprechen der Query
+Dieses Beispiel entspricht der Query
 ```php
 SELECT * FROM `[prefix]_User` GROUP BY `name`;
 ```
+Es ist ebenfalls möglich Funktionen wie MONTH() oder MAX() zu nutzen. Sofern in einem Feld ein Funktionsaufruf gefunden wird, werden keine Quotes gesetzt.
 
 #### Joins
 
