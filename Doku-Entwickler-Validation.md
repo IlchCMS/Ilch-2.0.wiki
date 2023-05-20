@@ -166,7 +166,7 @@ Die ErrorBag-Instanz bietet einige Methoden, die das Ausgeben und Prüfen der Fe
 <?php
     //...
 
-    $errorBag->getErrorMessages();
+    $errorBag->hasErrors();
 
     //...
 ```
