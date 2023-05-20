@@ -100,7 +100,7 @@ $deleted = $this->db()->delete('User', ['name' => 'Hans'])->execute();
 
 //Lange Form
 $delete = $this->db()->delete();
-$deleted = $delete ->from('User')
+$deleted = $delete->from('User')
     ->where(['name' => 'Hans')
     ->execute();
 ```
