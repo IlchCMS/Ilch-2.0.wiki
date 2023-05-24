@@ -22,8 +22,8 @@
       <li><a href="#script-tags-seit-2150">Script-Tags (seit 2.1.50)</a>
         <ul>
           <li><a href="#hinzuf%C3%BCgen-von-script-tags">Hinzufügen von Script-Tags</a></li>
-          <li><a href="#beispiele-g%C3%BCltiger-meta-tags">Beispiele gültiger Script-Tags</a></li>
-          <li><a href="#eigenschaften-der-models-2">Eigenschaften der Models</a></li>
+          <li><a href="#beispiele-g%C3%BCltiger-script-tags">Beispiele gültiger Script-Tags</a></li>
+          <li><a href="#eigenschaften-des-models">Eigenschaften des Models</a></li>
         </ul>
       </li>
     </ul>
@@ -31,7 +31,7 @@
 </ul>
 <hr>
 </details>
-
+https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Tags#eigenschaften-des-models
 Als das Open Graph Protokoll in das Artikel-Modul eingebunden wurde, wurde gleichzeitig eine Möglichkeit geschaffen dynamisch Meta-Tags in den Header einzubinden. Auch für Link- und Script-Tags ist es wünschenswert, dass diese dynamisch eingebunden werden können. Das dynamische Einfügen von Link-, Meta- und Script-Tags ist aktuell nur im Frontend möglich.
 
 ### Link-Tags (seit 2.1.22)
