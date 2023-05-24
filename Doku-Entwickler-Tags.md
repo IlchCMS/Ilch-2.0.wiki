@@ -1,4 +1,4 @@
-## Link- und Meta-Tags dynamisch einfügen
+## Link-, Meta- und Script-Tags dynamisch einfügen
 <details closed>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
@@ -19,13 +19,20 @@
           <li><a href="#eigenschaften-der-models-1">Eigenschaften der Models</a></li>
         </ul>
       </li>
+      <li><a href="#script-tags-seit-2150">Script-Tags (seit 2.1.50)</a>
+        <ul>
+          <li><a href="#hinzuf%C3%BCgen-von-script-tags">Hinzufügen von Script-Tags</a></li>
+          <li><a href="#beispiele-g%C3%BCltiger-meta-tags">Beispiele gültiger Script-Tags</a></li>
+          <li><a href="#eigenschaften-der-models-2">Eigenschaften der Models</a></li>
+        </ul>
+      </li>
     </ul>
   </li>
 </ul>
 <hr>
 </details>
 
-Als das Open Graph Protokoll in das Artikel-Modul eingebunden wurde, wurde gleichzeitig eine Möglichkeit geschaffen dynamisch Meta-Tags in den Header einzubinden. Auch für Link- und Script-Tags ist es wünschenswert, dass diese dynamisch eingebunden werden können. Das dynamische Einbinden von Script-Tags ist aktuell noch nicht möglich. Das dynamische Einfügen von Link- und Meta-Tags ist aktuell nur im Frontend möglich.
+Als das Open Graph Protokoll in das Artikel-Modul eingebunden wurde, wurde gleichzeitig eine Möglichkeit geschaffen dynamisch Meta-Tags in den Header einzubinden. Auch für Link- und Script-Tags ist es wünschenswert, dass diese dynamisch eingebunden werden können. Das dynamische Einfügen von Link-, Meta- und Script-Tags ist aktuell nur im Frontend möglich.
 
 ### Link-Tags (seit 2.1.22)
 Die Definition von 'link' in der HTML5 Spezifikation:<br>
@@ -62,7 +69,7 @@ public function add($key, $objectKey, $value)
 ```
 
 #### Beispiele gültiger Link-Tags
-```php
+```html
 <link rel="stylesheet" href="default.css">
 
 <link rel="stylesheet" href="green.css" title="Green styles">
@@ -150,7 +157,7 @@ public function add($key, $objectKey, $value)
 ```
 
 #### Beispiele gültiger Meta-Tags
-```php
+```html
 <meta name=generator content="Frontweaver 8.2">
 
 <meta name="keywords" content="british,type face,font,fonts,highway,highways">
@@ -173,3 +180,95 @@ application/libraries/Ilch/Layout/Helper/MetaTag/Model.php
 * name
 * content
 * charset
+
+
+### Script-Tags (seit 2.1.50)
+
+Die Definition des Script-Elements in der HTML5 Spezifikation:
+https://html.spec.whatwg.org/multipage/scripting.html#the-script-element
+
+Die Implementierung sollte es ermöglichen alle laut Spezifikation möglichen Einsatzzwecke des Script-Elements abzudecken.
+
+#### Hinzufügen von Script-Tags
+```php
+use Ilch\Layout\Helper\ScriptTag\Model as ScriptTagModel;
+```
+```php
+$scriptTagModel = new ScriptTagModel();
+$scriptTagModel->setSrc('https://localhost/script.js');
+$this->getLayout()->add('scriptTags', 'snowflakeScript', $scriptTagModel);
+```
+
+Bei ungültigen Kombinationen wird versucht eine gültige Rückgabe zu liefern. Zum Beispiel wäre eine Kombination eines klassische "Inline"-Skripts mit der Angabe von "async" nicht möglich. Async wird in diesem Fall verworfen.
+Bei der Angabe eines ungültigen Wertes für "crossorigin", "referrerPolicy", "blocking" oder "fetchpriority" wird eine InvalidArgumentException mit einer entsprechenden Nachricht geworfen.
+
+### Zum Zeitpunkt der Implementierung gültige Werte für die obigen Attribute
+```
+referrerpolicy: 'no-referrer', 'no-referrer-when-downgrade', 'origin', 'origin-when-cross-origin', 'same-origin', 'strict-origin', 'strict-origin-when-cross-origin', 'unsafe-url'
+crossorigin: 'anonymous', 'use-credentials'
+blocking: 'render'
+fetchpriority: 'high', 'low', 'auto'
+```
+
+Beim abschließenden Hinzufügen des Script-Tags durch den Aufruf von add() muss für den Parameter "key" zwingend "scriptTags" übergeben werden, da der Script-Tag sonst nicht eingebunden wird. Der Parameter "objectKey" kann frei gewählt werden, sollte aber eindeutig sein und es wird empfohlen, dass dieser das Script-Tag beschreibt. Als Parameter "value" wird das entsprechende Model übergeben.
+```php
+/**
+ * Adds value with specific key ($objectKey) to an array in view data.
+ *
+ * @param string $key
+ * @param string $objectKey
+ * @param mixed $value
+ *
+ * @return bool
+ * @throws \Exception
+ * @since 2.1.0
+ */
+public function add($key, $objectKey, $value)
+{
+    // [...]
+}
+```
+
+### Beispiele gültiger Script-Tags
+```html
+<script>alert("test")</script>
+<script type="application/javascript">alert("test")</script>
+<script blocking="render">alert("test")</script>
+
+<script src="https://localhost/script.js" blocking="render"></script>
+<script src="https://localhost/script.js" async></script>
+<script src="https://localhost/script.js" defer></script>
+<script src="https://localhost/script.js" async defer></script>
+<script src="https://localhost/script.js" crossorigin="anonymous"></script>
+<script src="https://localhost/script.js" integrity="7eec02a6d"></script>
+<script src="https://localhost/script.js" referrerpolicy="origin"></script>
+<script src="https://localhost/script.js" nomodule></script>
+<script src="https://localhost/script.js" fetchpriority="high"></script>
+
+<script type="module">somecode</script>
+<script type="module" async>somecode</script>
+<script type="module" blocking="render">somecode</script>
+
+<script type="module" src="https://localhost/script.js"></script>
+<script type="module" src="https://localhost/script.js" async></script>
+<script type="module" src="https://localhost/script.js" blocking="render"></script>
+
+<script type="importmap">somecode</script>
+<script type="importmap" blocking="render">somecode</script>
+
+<script type="text/x-game-map">........U.........e</script>
+<script type="text/x-game-map" blocking="render">........U.........e</script>
+```
+
+### Eigenschaften des Models
+* src
+* type
+* nomodule
+* async
+* defer
+* crossorigi
+* integrity
+* referrerpolicy
+* blocking
+* fetchpriority
+* inline
