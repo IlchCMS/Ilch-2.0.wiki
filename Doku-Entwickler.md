@@ -13,7 +13,7 @@
   * [Meldungen/Benachrichtigungen im Admincenter](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Meldungen-Admincenter)
   * [Meldungen/Benachrichtigungen im User Panel](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Meldungen-UserPanel)
   * [Termine/Events im Kalender anzeigen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Kalender)
-  * [Link- und Meta-Tags dynamisch einfügen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Tags)
+  * [Link-, Meta- und Script-Tags dynamisch einfügen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Tags)
 
 * Sonstiges
   * [Programmierstil](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Programmierstil)
