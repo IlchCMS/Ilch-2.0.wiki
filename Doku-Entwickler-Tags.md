@@ -158,7 +158,7 @@ public function add($key, $objectKey, $value)
 
 #### Beispiele gültiger Meta-Tags
 ```html
-<meta name=generator content="Frontweaver 8.2">
+<meta name="generator" content="Frontweaver 8.2">
 
 <meta name="keywords" content="british,type face,font,fonts,highway,highways">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
