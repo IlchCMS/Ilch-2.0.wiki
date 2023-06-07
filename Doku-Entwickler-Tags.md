@@ -34,7 +34,7 @@
 https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Tags#eigenschaften-des-models
 Als das Open Graph Protokoll in das Artikel-Modul eingebunden wurde, wurde gleichzeitig eine Möglichkeit geschaffen dynamisch Meta-Tags in den Header einzubinden. Auch für Link- und Script-Tags ist es wünschenswert, dass diese dynamisch eingebunden werden können. Das dynamische Einfügen von Link-, Meta- und Script-Tags ist aktuell nur im Frontend möglich.
 
-### Link-Tags (seit 2.1.22)
+### Link-Tags (seit 2.1.22, erweitert mit 2.1.50)
 Die Definition von 'link' in der HTML5 Spezifikation:<br>
 https://www.w3.org/TR/html50/document-metadata.html#the-link-element
 
@@ -47,6 +47,17 @@ $linkTagModel = new LinkTagModel();
 $linkTagModel->setRel('stylesheet')
              ->setHref('default.css');
 $this->getLayout()->add('linkTags', 'defaultStyleSheet', $linkTagModel);
+```
+
+Bei ungültigen Kombinationen wird versucht eine gültige Rückgabe zu liefern. Bei der Angabe eines ungültigen Wertes für "crossorigin", "referrerPolicy", "as", "blocking" oder "fetchpriority" wird eine InvalidArgumentException mit einer entsprechenden Nachricht geworfen.
+
+### Zum Zeitpunkt der Implementierung gültige Werte für die obigen Attribute
+```
+referrerpolicy: 'no-referrer', 'no-referrer-when-downgrade', 'origin', 'origin-when-cross-origin', 'same-origin', 'strict-origin', 'strict-origin-when-cross-origin', 'unsafe-url'
+crossorigin: 'anonymous', 'use-credentials'
+as: 'audio', 'document', 'embed', 'fetch', 'font', 'image', 'object', 'script', 'style', 'track', 'video', 'worker'
+blocking: 'render'
+fetchpriority: 'high', 'low', 'auto'
 ```
 
 Beim abschließenden Hinzufügen des Link-Tags durch den Aufruf von add() muss für den Parameter "key" zwingend "linkTags" übergeben werden, da der Link-Tag sonst nicht eingebunden wird. Der Parameter "objectKey" kann frei gewählt werden, sollte aber eindeutig sein und es wird empfohlen, dass dieser den Link-Tag beschreibt. Als Parameter "value" wird das entsprechende Model übergeben.
@@ -84,6 +95,24 @@ public function add($key, $objectKey, $value)
 <link rel=alternate href="/fr/html/print" hreflang=fr type=text/html media=print title="French HTML (for printing)">
 <link rel=alternate href="/en/pdf" hreflang=en type=application/pdf title="English PDF">
 <link rel=alternate href="/fr/pdf" hreflang=fr type=application/pdf title="French PDF">
+
+<link rel="icon" href="demo_icon.gif" sizes="16x16" type="image/gif">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+
+<link rel="preload" href="myFont.woff2" crossorigin="anonymous" type="font/woff2" as="font">
+<link rel="preload" imagesrcset="wolf_400px.jpg 400w, wolf_800px.jpg 800w, wolf_1600px.jpg 1600w" imagesizes="50vw" as="image">
+
+<link rel="stylesheet" href="https://localhost/css/stylesheet.min.css" integrity="sha256-MfvZlkHCEqatNoGiOXveE8FIwMzZg4W85qfrfIFBfYc">
+
+<link rel="alternate stylesheet" href="css/pooh" disabled>
+
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#193860">
+
+<link rel="stylesheet" href="green.css" blocking="render">
+
+<link rel="stylesheet" href="styles.css" type="text/css" referrerpolicy="no-referrer">
+
+<link rel="stylesheet" href="/path/to/main.css" fetchpriority="high">
 ```
 
 #### Eigenschaften der Models
@@ -92,9 +121,17 @@ application/libraries/Ilch/Layout/Helper/LinkTag/Model.php
 * crossorigin
 * rel
 * media
+* integrity
 * hreflang
 * type
+* referrerpolicy
+* imagesrcset
 * sizes
+* as
+* blocking
+* color
+* disabled
+* fetchpriority
 * title
 
 ### Meta-Tags (seit 2.1.0)
