@@ -59,12 +59,12 @@ class Config extends \Ilch\Config\Install
 
     }
 
-    public function getInstallSql()
+    public function getInstallSql(): string
     {
 
     }
 
-    public function getUpdate($installedVersion)
+    public function getUpdate(string $installedVersion): string
     {
 
     }
