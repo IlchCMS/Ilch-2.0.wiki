@@ -64,7 +64,7 @@ class Config extends \Ilch\Config\Install
 
     }
 
-    public function getUpdate(string $installedVersion): string
+    public function getUpdate(string $installedVersion)
     {
 
     }
