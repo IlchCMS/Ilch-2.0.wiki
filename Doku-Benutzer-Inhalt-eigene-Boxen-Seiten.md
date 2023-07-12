@@ -21,5 +21,5 @@ In älteren Versionen kann diese nur über eine manuelle Änderung in der Datenb
 
 In der Tabelle "**[prefix]_config**" den Wert für **"disable_purifier" von "0" auf "1" ändern**. 
 
-Ein übliches Werkzeuge um an der Datenbank zu arbeiten ist z.B. phpMyAdmin.
+Ein übliches Werkzeug um an der Datenbank zu arbeiten ist z.B. phpMyAdmin.
 
