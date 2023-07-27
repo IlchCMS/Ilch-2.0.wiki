@@ -41,7 +41,7 @@ $notificationModel = new NotificationModel();
 
 $notificationModel->setModule('awards');
 $notificationModel->setMessage('Testmessage3');
-$notificationModel->setURL('http://www.google.de');
+$notificationModel->setURL('https://www.google.de');
 $notificationModel->setType('awardsNewAward');
 
 $notificationsMapper->addNotification($notificationModel);
@@ -57,7 +57,7 @@ $notificationModel = new NotificationModel();
 $notificationModel->setId(2);
 $notificationModel->setModule('awards');
 $notificationModel->setMessage('Testmessage3');
-$notificationModel->setURL('http://www.google.de');
+$notificationModel->setURL('https://www.google.de');
 
 $notificationsMapper->updateNotificationById($notificationModel);
 ```
@@ -94,7 +94,7 @@ $notificationModel = new NotificationModel();
 
 $notificationModel->setModule('article');
 $notificationModel->setMessage('Testmessage1');
-$notificationModel->setURL('http://www.google.de');
+$notificationModel->setURL('https://www.google.de');
 
 if ($notificationsMapper->isValidNotification($notificationModel)) {
     // gültig
