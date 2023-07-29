@@ -43,7 +43,7 @@ Aktuell verfügbare Typen:
 | bscolorpicker         | Bootstrap Farbauswahl                | 2.1.32          |
 | ckeditorbbcode        | CKEditor mit BBCode                  | 2.1.32, veraltet|
 | ckeditorhtml          | CKEditor mit HTML                    | 2.1.32          |
-| ckeditorhtmlfrontend  | CKEditor mit HTML fürs Frontend      | geplant         |
+| ckeditorhtmlfrontend  | CKEditor mit HTML fürs Frontend      | 2.1.52          |
 | colorpicker           | Standard HTML5 Farbauswahl           | 2.1.32          |
 | flipswitch            | Ilch 2 typischer Bootstrap Schalter  | 2.1.32          |
 | mediaselection        | Medien-Auswahl                       | 2.1.32          |
