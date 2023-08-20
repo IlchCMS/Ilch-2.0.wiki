@@ -1,5 +1,3 @@
-# Doku Benutzer BBCode Konvertierungs Modul
-
 <details closed>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
