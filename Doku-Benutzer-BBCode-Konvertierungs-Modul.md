@@ -1,3 +1,5 @@
+# Konvertieren der Inhalte von BBCode zu HTML mit dem BBCode-Konvertierungs-Modul
+
 <details closed>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
