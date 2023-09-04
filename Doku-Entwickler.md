@@ -16,7 +16,7 @@
   * [Link-, Meta- und Script-Tags dynamisch einfügen](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Tags)
 
 * Sonstiges
-  * [Hinweise für Entwickler](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Hinweise.php#hinweise-f%C3%BCr-entwickler)
+  * [Hinweise für Entwickler](https://github.com/IlchCMS/Ilch-2.0/wiki/Hinweise-f%C3%BCr-Entwickler)
   * [Programmierstil](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Programmierstil)
   * [Mitarbeiten und Versionierung](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Mitarbeiten-Versionierung)
     * [Mitarbeiten mit GitHub Desktop und der Internetseite](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Github-Desktop)
