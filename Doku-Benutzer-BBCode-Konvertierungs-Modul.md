@@ -23,7 +23,7 @@ Sie werden mit einer Benachrichtigung im Admincenter darauf hingewiesen.
 
 ![01](https://github.com/IlchCMS/Ilch-2.0/assets/18415497/c0bf440d-1308-4aab-8de5-04697df9dd35)
 
-2. Installieren Sie das bereits mit dem Update auf 2.1.52 ausgelieferte Modul "BBCode-Konvertierung". Ein Klick auf die oben erwähnte Benachrichtigung führt sie direkt zur Seite der nicht installierten Module im Admincenter.
+2. Installieren Sie das bereits mit dem Update auf 2.1.52 ausgelieferte Modul "BBCode-Konvertierung". Ein Klick auf die oben erwähnte Benachrichtigung führt sie direkt zur Seite der nicht installierten Module im Admincenter. Sollten Sie von einer älteren Version von Ilch direkt auf eine neuere Version als 2.1.52 wechseln, steht sehr wahrscheinlich ein Update für das Modul "BBCode-Konvertierung" zur Verfügung. Prüfen Sie daher nach der Installation des Moduls, ob eine neuere Version verfügbar ist.
 
 3. Es wird empfohlen die Seite für die Konvertierung in den Wartungsmodus zu versetzen und eine Sicherheitskopie der Datenbank anzulegen.
 
