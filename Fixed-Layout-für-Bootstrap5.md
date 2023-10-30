@@ -2,4 +2,4 @@ Das System wurde von Bootstrap3 auf Bootstrap5 umgestellt. Bootstrap5 supportet 
 
 > _**Diese Dokumantaion ist wichtig für Nutzer die das Standard Layout auf ihren bedürfnissen geändert haben.**_
 
-# Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
+## # Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
