@@ -81,4 +81,20 @@ alter Code:
 `<div class="hidden-xs col-sm-2 col-md-3 col-lg-2">`
 
 neuer Code:
-`<div class="d-none d-md-block col-md-3 col-lg-2">`
+`<div class="d-none d-md-block col-lg-3 col-xl-2">`
+
+Zeile 95 oder nach bearbeitung des Header zeile 87
+
+alter Code:
+`<div class="col-xs-12 col-sm-8 col-md-7 col-lg-8">`
+
+Neuer Code:
+`<div class="col-12 col-lg-7 col-xl-8">`
+
+Zeile 103 oder nach bearbeitung des Header zeile 95
+
+alter code:
+`<div class="col-xs-12 col-md-2">`
+
+neuer code:
+`<div class="col-12 col-lg-2">`
