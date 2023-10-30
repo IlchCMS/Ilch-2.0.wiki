@@ -3,7 +3,7 @@ Das System wurde von Bootstrap3 auf Bootstrap5 umgestellt. Bootstrap5 supportet 
 > _**Diese Dokumantaion ist wichtig für Nutzer die das Standard Layout auf ihren bedürfnissen geändert haben.**_
 Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" oder Rechte Maustaste - Kopieren und in der index.php/index_full.php mit "strg+V" oder rechte Maustaste - einfügen. Damit ersichtlich ist ab welche Zeile welcher Code ersetzt werden soll, werden euch die Zeile von/bis angegeben.
 
-> Vorab Wichtige Information, wenn das Layout nach euren wünschen von euch bearbeitet wurde, der Ordner name jedoch nicht geändert wurde, ist es !!!!Wichtig!!! euer Layout vor Update zu sichern und die Änderungen in eurem gesicherten Layout durchzuführen. Bei Update wird auch das application/layouts/clan3columns Layout überschrieben und bei nicht sichern eures bearbeiteten Layout würden die Arbeiten nicht mehr vorhanden sein.
+> Vorab Wichtige Information, wenn das Layout nach euren wünschen von euch bearbeitet, der Ordner name jedoch nicht geändert wurde, ist es !!!!Wichtig!!! euer Layout vor Update zu sichern und die Änderungen in eurem gesicherten Layout durchzuführen. Bei Update wird auch das application/layouts/clan3columns Layout überschrieben und bei nicht sichern eures bearbeiteten Layout würden die Arbeiten nicht mehr vorhanden sein.
 
 ### Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
 * Inhalt des Headers
