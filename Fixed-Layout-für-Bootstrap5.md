@@ -169,22 +169,26 @@ neue style klassen:
 
 Durch dieverse änderungen in der index.php und index_full.php, sowie auch darstellungsänderung von bootstrap3 zu Bootstrap5, muss auch die style.css bearbeitet werden. Hier bitte folgende Codes in eure application/layouts/clan3columns/style.css einfügen
 
-`@media (min-width: 768px) {
+@media (min-width: 768px) {
     .footer .container .gaming .nav {
         display:block;
     }
 }
+
 .btn-primary,
 .bg-primary{
     background-color:#337ab7 !important;
     color:#ffffff !important;
 }
+
 .btn-primary {
     border-color:#2e6da4;
 }
+
 .border-primary {
     border-color:#337ab7 !important;
 }
+
 /*-- begin carusel -- */
 
 header .carousel-control.left{
@@ -212,7 +216,7 @@ header .carousel-control.right{
     margin-top:8px;
     max-height:550px;
     overflow: scroll;
-}`
+}
 
 Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
 
