@@ -100,7 +100,7 @@ alter code:
 neuer code:
 `<div class="col-12 col-lg-2">`
 
-Zeile 111 oder nach bearbeitung des Header zeile 103 
+Zeile 124 oder nach bearbeitung des Header zeile 116
 
 alter code:
 `<div class="col-xs-12 col-sm-6">`
@@ -108,7 +108,7 @@ alter code:
 neuer code:
 `<div class="col-12 col-lg-6">`
 
-Zeile 114 oder nach bearbeitung des Header zeile  106
+Zeile 127 oder nach bearbeitung des Header zeile  119
 
 alter code:
 `<div class="col-xs-12 col-md-6 nav">`
@@ -135,6 +135,22 @@ alter code:
 
 neuer code:
 `<div class="col-xs-12 col-lg-9 col-xl-10">`
+
+Zeile 111 oder nach bearbeitung des Header zeile 103
+
+alter code:
+`<div class="col-xs-12 col-sm-6">`
+
+neuer code:
+`<div class="col-12 col-lg-6">`
+
+Zeile 114 oder nach bearbeitung des Header zeile  106
+
+alter code:
+`<div class="col-xs-12 col-md-6 nav">`
+
+neuer code:
+`<div class="col-12 col-md-6 nav">`
 
 ### Content style Klasse .panel zu .card
 
