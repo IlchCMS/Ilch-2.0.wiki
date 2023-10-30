@@ -142,12 +142,12 @@ alter code:
 `<div class="col-xs-12 col-sm-6">`
 
 neuer code:
-`<div class="col-12 col-lg-6">`
+`<div class="col-12 col-md-6">`
 
 Zeile 114 oder nach bearbeitung des Header zeile  106
 
 alter code:
-`<div class="col-xs-12 col-md-6 nav">`
+`<div class="col-xs-12 col-sm-6 nav">`
 
 neuer code:
 `<div class="col-12 col-md-6 nav">`
