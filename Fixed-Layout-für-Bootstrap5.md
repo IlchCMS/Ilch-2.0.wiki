@@ -76,8 +76,9 @@ Auch das Grid-System hat sich bei Bootstrap5 geändert. Auch hier bitte wie folg
 Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:
 
 Zeile82 oder nach bearbeitung des Header zeile 74
+
 alter Code:
-<div class="hidden-xs col-sm-2 col-md-3 col-lg-2">
+`<div class="hidden-xs col-sm-2 col-md-3 col-lg-2">`
 
 neuer Code:
-<div class="d-none d-md-block col-md-3 col-lg-2">
+`<div class="d-none d-md-block col-md-3 col-lg-2">`
