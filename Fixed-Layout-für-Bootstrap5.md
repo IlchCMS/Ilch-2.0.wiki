@@ -1,5 +1,70 @@
 Das System wurde von Bootstrap3 auf Bootstrap5 umgestellt. Bootstrap5 supportet einige klassen von Bootstrap3 nicht mehr oder wurden im namen geändert, so mussten alles Module und das Standard Layout geändert werden.
 
 > _**Diese Dokumantaion ist wichtig für Nutzer die das Standard Layout auf ihren bedürfnissen geändert haben.**_
+Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" oder Rechte Maustaste - Kopieren und in der index.php/index_full.php mit "strg+V" oder rechte Maustaste - einfügen. Damit ersichtlich ist ab welche Zeile welcher Code ersetzt werden soll, werden euch die Zeile von/bis angegeben.
 
 ### Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
+* Inhalt des <header></header>
+* Content style Klasse .panel zu .card
+
+_**Inhalt des Headers**_
+
+`<header>
+          <nav class="navbar navbar-expand-lg navbar-light navbar-gaming bg-light fixed-top d-sm-block d-md-none">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="<?=$this->getUrl() ?>"><?=$this->getTrans('navigation') ?></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="<?=$this->getTrans('togglenavigation') ?>">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNav">
+                <?php
+                echo $this->getMenu(
+                    1,
+                    '<div class="card card-gaming">
+                         <div class="card-header">%s</div>
+                            <div class="card-body">
+                                %c
+                            </div>
+                     </div>'
+                );
+                ?>
+              </div>
+            </div>
+          </nav>
+
+          <div class="container">
+              <div class="gaming">
+                  <div id="carousel-generic" class="carousel slide" data-bs-ride="carousel">
+                      <div class="carousel-indicators">
+                          <button type="button" data-bs-target="#carousel-generic" data-bs-slide-to="0" class="active" aria-current="true" aria-label="<?=$this->getTrans('slide1') ?>"></button>
+                          <button type="button" data-bs-target="#carousel-generic" data-bs-slide-to="1" aria-label="<?=$this->getTrans('slide2') ?>"></button>
+                          <button type="button" data-bs-target="#carousel-generic" data-bs-slide-to="2" aria-label="<?=$this->getTrans('slide3') ?>"></button>
+                      </div>
+                      <div class="carousel-inner">
+                          <div class="carousel-item active">
+                              <img src="<?=$this->getBaseUrl($this->getLayoutSetting('slider1')) ?>" alt="<?=$this->getTrans('slider1') ?>">
+                          </div>
+                          <div class="carousel-item">
+                              <img src="<?=$this->getBaseUrl($this->getLayoutSetting('slider2')) ?>" alt="<?=$this->getTrans('slider2') ?>">
+                          </div>
+                          <div class="carousel-item">
+                              <img src="<?=$this->getBaseUrl($this->getLayoutSetting('slider3')) ?>" alt="<?=$this->getTrans('slider3') ?>">
+                          </div>
+                      </div>
+                      <button class="carousel-control-prev carousel-control left" type="button" data-bs-target="#carousel-generic" data-bs-slide="prev">
+                          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                          <span class="visually-hidden"><?=$this->getTrans('previous') ?></span>
+                      </button>
+                      <button class="carousel-control-next carousel-control right" type="button" data-bs-target="#carousel-generic" data-bs-slide="next">
+                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                         <span class="visually-hidden"><?=$this->getTrans('next') ?></span>
+                     </button>
+                  </div>
+
+                  <div class="gaming-name">
+                      <?=$this->getLayoutSetting('header')?>
+                  </div>
+              </div>
+          </div>
+        </header>`
+
