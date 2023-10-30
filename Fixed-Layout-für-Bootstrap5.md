@@ -100,6 +100,22 @@ alter code:
 neuer code:
 `<div class="col-12 col-lg-2">`
 
+Zeile 111 oder nach bearbeitung des Header zeile 103 
+
+alter code:
+`<div class="col-xs-12 col-sm-6">`
+
+neuer code:
+`<div class="col-12 col-lg-6">`
+
+Zeile 114 oder nach bearbeitung des Header zeile  106
+
+alter code:
+`<div class="col-xs-12 col-md-6 nav">`
+
+neuer code:
+`<div class="col-12 col-md-6 nav">`
+
 
 _**Öffnte application/layouts/clan3coumns/index_full.php und ersetzt folgende Codes:**_
 
