@@ -73,7 +73,7 @@ Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" od
 ### **Grid System**
 
 Auch das Grid-System hat sich bei Bootstrap5 geändert. Auch hier bitte wie folgt vor gehen.
-Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:
+_**Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:**_
 
 Zeile82 oder nach bearbeitung des Header zeile 74
 
@@ -99,7 +99,9 @@ alter code:
 neuer code:
 `<div class="col-12 col-lg-2">`
 
-Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:
+
+_**Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:**_
+
 
 Zeile82 oder nach bearbeitung des Header zeile 74
 
