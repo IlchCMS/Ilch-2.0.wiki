@@ -3,10 +3,13 @@ Das System wurde von Bootstrap3 auf Bootstrap5 umgestellt. Bootstrap5 supportet 
 > _**Diese Dokumantaion ist wichtig für Nutzer die das Standard Layout auf ihren bedürfnissen geändert haben.**_
 Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" oder Rechte Maustaste - Kopieren und in der index.php/index_full.php mit "strg+V" oder rechte Maustaste - einfügen. Damit ersichtlich ist ab welche Zeile welcher Code ersetzt werden soll, werden euch die Zeile von/bis angegeben.
 
+> Vorab Wichtige Information, wenn das Layout nach euren wünschen von euch bearbeitet wurde, der Ordner name jedoch nicht geändert wurde, ist es !!!!Wichtig!!! euer Layout vor Update zu sichern und die Änderungen in eurem gesicherten Layout durchzuführen. Bei Update wird auch das application/layouts/clan3columns Layout überschrieben und bei nicht sichern eures bearbeiteten Layout würden die Arbeiten nicht mehr vorhanden sein.
+
 ### Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
 * Inhalt des Headers
 * Grid System
 * Content style Klasse .panel zu .card
+* style.css
 
 ### **Inhalt des Headers**
 
@@ -161,3 +164,62 @@ alte style klassen:
 
 neue style klassen:
 `.card .card-gaming .card.header .card-body .card-default`
+
+### style.css
+
+Durch dieverse änderungen in der index.php und index_full.php, sowie auch darstellungsänderung von bootstrap3 zu Bootstrap5, muss auch die style.css bearbeitet werden. Hier bitte folgende Codes in eure application/layouts/clan3columns/style.css einfügen
+
+`@media (min-width: 768px) {
+    .footer .container .gaming .nav {
+        display:block;
+    }
+}
+.btn-primary,
+.bg-primary{
+    background-color:#337ab7 !important;
+    color:#ffffff !important;
+}
+.btn-primary {
+    border-color:#2e6da4;
+}
+.border-primary {
+    border-color:#337ab7 !important;
+}
+/*-- begin carusel -- */
+
+header .carousel-control.left{
+    background-image: -webkit-linear-gradient(left,rgba(0,0,0,.5) 0,rgba(0,0,0,.0001) 100%);
+    background-image: -o-linear-gradient(left,rgba(0,0,0,.5) 0,rgba(0,0,0,.0001) 100%);
+    background-image: -webkit-gradient(linear,left top,right top,from(rgba(0,0,0,.5)),to(rgba(0,0,0,.0001)));
+    background-image: linear-gradient(to right,rgba(0,0,0,.5) 0,rgba(0,0,0,.0001) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#80000000', endColorstr='#00000000', GradientType=1);
+    background-repeat: repeat-x;
+}
+
+header .carousel-control.right{
+    right: 0;
+    left: auto;
+    background-image: -webkit-linear-gradient(left,rgba(0,0,0,.0001) 0,rgba(0,0,0,.5) 100%);
+    background-image: -o-linear-gradient(left,rgba(0,0,0,.0001) 0,rgba(0,0,0,.5) 100%);
+    background-image: -webkit-gradient(linear,left top,right top,from(rgba(0,0,0,.0001)),to(rgba(0,0,0,.5)));
+    background-image: linear-gradient(to right,rgba(0,0,0,.0001) 0,rgba(0,0,0,.5) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00000000', endColorstr='#80000000', GradientType=1);
+    background-repeat: repeat-x;
+}
+
+/*-- ende carusel -- */
+.navbar-gaming >.container-fluid>#navbarNav {
+    margin-top:8px;
+    max-height:550px;
+    overflow: scroll;
+}`
+
+Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
+
+alte style klassen:
+`.panel .panel-gaming .panel-heading .panel-body .panel-default`
+
+neue style klassen:
+`.card .card-gaming .card.header .card-body .card-default`
+
+Nach diesen Änderungen ist euer Layout bereit für Bootstrap5.
