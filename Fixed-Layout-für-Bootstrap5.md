@@ -119,3 +119,13 @@ alter code:
 
 neuer code:
 `<div class="col-xs-12 col-lg-9 col-xl-10">`
+
+### Content style Klasse .panel zu .card
+
+Unter Bootstrap5 wurde die klasse .panel in .card geändert, daher ersetzt alle .panel in der application/layouts/clan3columns/index.php und index_full.php
+
+alte style klassen:
+`.panel .panel-gaming .panel-heading .panel-body .panel-default`
+
+neue style klassen:
+`.card .card-gaming .card.header .card-body .card-default`
