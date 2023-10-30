@@ -4,10 +4,11 @@ Das System wurde von Bootstrap3 auf Bootstrap5 umgestellt. Bootstrap5 supportet 
 Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" oder Rechte Maustaste - Kopieren und in der index.php/index_full.php mit "strg+V" oder rechte Maustaste - einfügen. Damit ersichtlich ist ab welche Zeile welcher Code ersetzt werden soll, werden euch die Zeile von/bis angegeben.
 
 ### Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
-* Inhalt des <header></header>
+* Inhalt des Headers
+* Grid System
 * Content style Klasse .panel zu .card
 
-_**Inhalt des Headers**_
+### _**Inhalt des Headers**_
 
 Öffnet unter application/layouts/clan3columns/index.php , ersetzt alles von einschließlich Zeile 13 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L13 ) - einschließlich  Zeile 76 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L76 ) mit dem unten stehenden Code. Das gleiche vorhaben bitte auch in der application/layouts/clan3columns/index_full.php durchführen.
 
@@ -69,3 +70,14 @@ _**Inhalt des Headers**_
               </div>
           </div>
 
+### **Grid System**
+
+Auch das Grid-System hat sich bei Bootstrap5 geändert. Auch hier bitte wie folgt vor gehen.
+Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:
+
+Zeile82 oder nach bearbeitung des Header zeile 74
+alter Code:
+> <div class="hidden-xs col-sm-2 col-md-3 col-lg-2">
+
+neuer Code:
+> <div class="d-none d-md-block col-md-3 col-lg-2">
