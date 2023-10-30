@@ -66,5 +66,4 @@ _**Inhalt des Headers**_
                   </div>
               </div>
           </div>
-        </header>
 
