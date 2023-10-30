@@ -9,7 +9,7 @@ Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" od
 
 _**Inhalt des Headers**_
 
-Öffnet unter application/layouts/clan3columns/index.php , ersetzt alles von einschließlich Zeile 13 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L13 ) - einschließlich  Zeile 76 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L76 ) mit dem unten stehenden Code.
+Öffnet unter application/layouts/clan3columns/index.php , ersetzt alles von einschließlich Zeile 13 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L13 ) - einschließlich  Zeile 76 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L76 ) mit dem unten stehenden Code. Das gleiche vorhaben bitte auch in der application/layouts/clan3columns/index_full.php durchführen.
 
 > <header>
           <nav class="navbar navbar-expand-lg navbar-light navbar-gaming bg-light fixed-top d-sm-block d-md-none">
