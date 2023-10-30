@@ -8,7 +8,7 @@ Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" od
 * Grid System
 * Content style Klasse .panel zu .card
 
-### _**Inhalt des Headers**_
+### **Inhalt des Headers**
 
 Öffnet unter application/layouts/clan3columns/index.php , ersetzt alles von einschließlich Zeile 13 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L13 ) - einschließlich  Zeile 76 ( https://github.com/IlchCMS/Ilch-2.0/blob/master/application/layouts/clan3columns/index.php#L76 ) mit dem unten stehenden Code. Das gleiche vorhaben bitte auch in der application/layouts/clan3columns/index_full.php durchführen.
 
@@ -98,3 +98,21 @@ alter code:
 
 neuer code:
 `<div class="col-12 col-lg-2">`
+
+Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:
+
+Zeile82 oder nach bearbeitung des Header zeile 74
+
+alter code:
+`<div class="hidden-xs col-sm-3 col-md-2">`
+
+Neuer code:
+`<div class="d-none d-md-block col-lg-3 col-xl-2">`
+
+Zeile95 oder nach bearbeitung des Header zeile 87
+
+alter code:
+`<div class="col-12 col-md-9 col-lg-10">`
+
+neuer code:
+`<div class="col-xs-12 col-lg-9 col-xl-10">`
