@@ -31,3 +31,6 @@ Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 
 ### JBBCode wird entfernt
 Es ist geplant nach der Entfernung von CKEditor 4 auch JBBCode zu entfernen. Dies betrifft auch die "getHtmlFromBbcode"-Funktion.
 Hier liegt noch kein Zeitplan vor.
+
+### bootstrap-datetimepicker wird entfernt
+Es ist geplant nach dem Wechsel zu Bootstrap 5 den bootstrap-datetimepicker zu entfernen. Als Nachfolger wird voraussichtlich "Tempus Dominus" eingebunden. Siehe https://getdatepicker.com
