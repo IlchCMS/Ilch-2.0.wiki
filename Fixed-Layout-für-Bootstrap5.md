@@ -1,11 +1,13 @@
-Das System wurde von Bootstrap3 auf Bootstrap5 umgestellt. Bootstrap5 supportet einige klassen von Bootstrap3 nicht mehr oder wurden im namen geändert, so mussten alles Module und das Standard Layout geändert werden.
+_Die Umstellung auf Bootstrap 5 ist geplant, aber noch nicht umgesetzt. Diese Dokumentation ist noch in Bearbeitung._
 
-> _**Diese Dokumantaion ist wichtig für Nutzer die das Standard Layout auf ihren bedürfnissen geändert haben.**_
-Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" oder Rechte Maustaste - Kopieren und in der index.php/index_full.php mit "strg+V" oder rechte Maustaste - einfügen. Damit ersichtlich ist ab welche Zeile welcher Code ersetzt werden soll, werden euch die Zeile von/bis angegeben.
+Das System wurde von Bootstrap 3 auf Bootstrap 5 umgestellt. Bootstrap5 unterstützt einige Klassen von Bootstrap 3 nicht mehr oder diese wurden im Namen geändert. Daher mussten alle Module und das Standard Layout angepasst werden.
 
-> Vorab Wichtige Information, wenn das Layout nach euren wünschen von euch bearbeitet, der Ordner name jedoch nicht geändert wurde, ist es !!!!Wichtig!!! euer Layout vor Update zu sichern und die Änderungen in eurem gesicherten Layout durchzuführen. Bei Update wird auch das application/layouts/clan3columns Layout überschrieben und bei nicht sichern eures bearbeiteten Layout würden die Arbeiten nicht mehr vorhanden sein.
+> _**Diese Dokumentation ist wichtig für Nutzer die das Standard Layout auf ihren Bedürfnisse angepasst haben.**_
+Alle hier stehenden Codes sind für Bootstrap 5. Ihr könnt diese mit "strg + c" oder rechte Maustaste - Kopieren und in die index.php/index_full.php mit "strg + v" oder rechte Maustaste - einfügen. Damit ersichtlich ist ab welche Zeile welcher Code ersetzt werden soll, werden euch die Zeile von/bis angegeben.
 
-### Vollgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
+> Vorab wichtige Information: Wenn das Layout nach euren Wünschen von euch bearbeitet, der Ordnername jedoch nicht geändert wurde, ist es **wichtig** euer Layout vor dem Update zu sichern und die Änderungen in eurem gesicherten Layout durchzuführen. Beim Update wird auch das application/layouts/clan3columns Layout überschrieben und bei nicht sichern eures bearbeiteten Layout würden die Arbeiten nicht mehr vorhanden sein.
+
+### Folgendes wurde am Standard Layout application/layouts/clan3colmns geändert:
 * Inhalt des Headers
 * Grid System
 * Content style Klasse .panel zu .card
@@ -13,7 +15,7 @@ Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" od
 
 ### **Inhalt des Headers**
 
-Öffnet unter application/layouts/clan3columns/index.php , ersetzt alles von einschließlich Zeile 13  - einschließlich  Zeile 76 mit dem unten stehenden Code. Das gleiche vorhaben bitte auch in der application/layouts/clan3columns/index_full.php durchführen.
+Öffnet die Datei application/layouts/clan3columns/index.php , ersetzt alles von einschließlich Zeile 13 bis einschließlich Zeile 76 mit dem unten stehenden Code. Das gleiche Vorhaben bitte auch in der application/layouts/clan3columns/index_full.php durchführen.
 
 > <header>
           <nav class="navbar navbar-expand-lg navbar-light navbar-gaming bg-light fixed-top d-sm-block d-md-none">
@@ -75,11 +77,11 @@ Alle hier stehenden Codes sind für Bootstrap5. Ihr könnt diese mit "strg+c" od
 
 ### **Grid System**
 
-Auch das Grid-System hat sich bei Bootstrap5 geändert. Auch hier bitte wie folgt vor gehen.
+Auch das Grid-System hat sich bei Bootstrap 5 geändert. Auch hier bitte wie folgt vor gehen:
 
-_**Öffnte application/layouts/clan3coumns/index.php und ersetzt folgende Codes:**_
+_**Öffnet application/layouts/clan3coumns/index.php und ersetzt folgende Codes:**_
 
-Zeile82 oder nach bearbeitung des Header zeile 74
+Zeile 82 oder nach Bearbeitung des Header Zeile 74
 
 alter Code:
 `<div class="hidden-xs col-sm-2 col-md-3 col-lg-2">`
@@ -87,7 +89,7 @@ alter Code:
 neuer Code:
 `<div class="d-none d-md-block col-lg-3 col-xl-2">`
 
-Zeile 95 oder nach bearbeitung des Header zeile 87
+Zeile 95 oder nach Bearbeitung des Header Zeile 87
 
 alter Code:
 `<div class="col-xs-12 col-sm-8 col-md-7 col-lg-8">`
@@ -95,7 +97,7 @@ alter Code:
 Neuer Code:
 `<div class="col-12 col-lg-7 col-xl-8">`
 
-Zeile 103 oder nach bearbeitung des Header zeile 95
+Zeile 103 oder nach Bearbeitung des Header Zeile 95
 
 alter code:
 `<div class="col-xs-12 col-md-2">`
@@ -103,7 +105,7 @@ alter code:
 neuer code:
 `<div class="col-12 col-lg-2">`
 
-Zeile 124 oder nach bearbeitung des Header zeile 116
+Zeile 124 oder nach Bearbeitung des Header Zeile 116
 
 alter code:
 `<div class="col-xs-12 col-sm-6">`
@@ -111,7 +113,7 @@ alter code:
 neuer code:
 `<div class="col-12 col-lg-6">`
 
-Zeile 127 oder nach bearbeitung des Header zeile  119
+Zeile 127 oder nach Bearbeitung des Header Zeile  119
 
 alter code:
 `<div class="col-xs-12 col-md-6 nav">`
@@ -120,10 +122,10 @@ neuer code:
 `<div class="col-12 col-md-6 nav">`
 
 
-_**Öffnte application/layouts/clan3coumns/index_full.php und ersetzt folgende Codes:**_
+_**Öffnet application/layouts/clan3coumns/index_full.php und ersetzt folgende Codes:**_
 
 
-Zeile82 oder nach bearbeitung des Header zeile 74
+Zeile82 oder nach Bearbeitung des Header Zeile 74
 
 alter code:
 `<div class="hidden-xs col-sm-3 col-md-2">`
@@ -131,7 +133,7 @@ alter code:
 Neuer code:
 `<div class="d-none d-md-block col-lg-3 col-xl-2">`
 
-Zeile95 oder nach bearbeitung des Header zeile 87
+Zeile 95 oder nach Bearbeitung des Header Zile 87
 
 alter code:
 `<div class="col-12 col-md-9 col-lg-10">`
@@ -139,7 +141,7 @@ alter code:
 neuer code:
 `<div class="col-xs-12 col-lg-9 col-xl-10">`
 
-Zeile 111 oder nach bearbeitung des Header zeile 103
+Zeile 111 oder nach Bearbeitung des Header Zeile 103
 
 alter code:
 `<div class="col-xs-12 col-sm-6">`
@@ -147,7 +149,7 @@ alter code:
 neuer code:
 `<div class="col-12 col-md-6">`
 
-Zeile 114 oder nach bearbeitung des Header zeile  106
+Zeile 114 oder nach Bearbeitung des Header Zeile  106
 
 alter code:
 `<div class="col-xs-12 col-sm-6 nav">`
@@ -157,17 +159,17 @@ neuer code:
 
 ### Content style Klasse .panel zu .card
 
-Unter Bootstrap5 wurde die klasse .panel in .card geändert, daher ersetzt alle .panel in der application/layouts/clan3columns/index.php und index_full.php
+Unter Bootstrap 5 wurde die Klasse .panel in .card geändert, daher ersetzt alle .panel in der application/layouts/clan3columns/index.php und index_full.php
 
-alte style klassen:
+alte style Klassen:
 `.panel .panel-gaming .panel-heading .panel-body .panel-default`
 
-neue style klassen:
+neue style Klassen:
 `.card .card-gaming .card.header .card-body .card-default`
 
 ### style.css
 
-Durch dieverse änderungen in der index.php und index_full.php, sowie auch darstellungsänderung von bootstrap3 zu Bootstrap5, muss auch die style.css bearbeitet werden. Hier bitte folgende Codes in eure application/layouts/clan3columns/style.css einfügen
+Durch diverse Änderungen in der index.php und index_full.php, sowie auch Darstellungsänderung von Bootstrap 3 zu Bootstrap 5, muss auch die style.css bearbeitet werden. Hier bitte folgende Codes in eure application/layouts/clan3columns/style.css einfügen
 
 @media (min-width: 768px) {
     .footer .container .gaming .nav {
@@ -220,26 +222,26 @@ header .carousel-control.right{
 
 Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
 
-alte style klassen:
+alte style Klassen:
 `.panel .panel-gaming .panel-heading .panel-body .panel-default`
 
-neue style klassen:
+neue style Klassen:
 `.card .card-gaming .card.header .card-body .card-default
 
 Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
 
-alte style klassen:
+alte style Klassen:
 `.panel .panel-gaming .panel-heading .panel-body .panel-default`
 
-neue style klassen:
+neue style Klassen:
 `.card .card-gaming .card.header .card-body .card-default
 
 Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
 
-alte style klassen:
+alte style Klassen:
 `.panel .panel-gaming .panel-heading .panel-body .panel-default`
 
-neue style klassen:
+neue style Klassen:
 `.card .card-gaming .card.header .card-body .card-default`
 
-Nach diesen Änderungen ist euer Layout bereit für Bootstrap5.
+Nach diesen Änderungen ist euer Layout bereit für Bootstrap 5.
