@@ -8,6 +8,7 @@
   <li><a href="#unterst%C3%BCtzung-von-php-73">Unterstützung von PHP 7.3</a></li>
   <li><a href="#unterst%C3%BCtzung-von-php-74">Unterstützung von PHP 7.4</a></li>
   <li><a href="#jbbcode-wird-entfernt">JBBCode wird entfernt</a></li>
+  <li><a href="#bootstrap-datetimepicker-wird-entfernt>bootstrap-datetimepicker wird entfernt</a></li>
 </ul>
 <hr>
 </details>
