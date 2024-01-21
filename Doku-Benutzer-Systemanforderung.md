@@ -23,7 +23,7 @@
 
 Software | Mindestens | Empfohlen
 ----- | ----- | -----
-PHP Unterstützung | >= 7.3 | >= 7.4
+PHP Unterstützung | >= 7.4 | >= 8.1
 MySQL Datenbank | 5.5.3 | aktuelle Version
 Speicher/Webspace | 50 MB Speicher um Ilch installieren zu können | 250 MB und mehr um u.a. Bilder für Galerie oder Avatare und Downloads speichern zu können
 Apache-Webserver | - | aktuelle Version
