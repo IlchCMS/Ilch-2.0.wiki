@@ -38,17 +38,18 @@ Diese Bezeichnungen werden in den Sprachdateien des Layouts gesucht und falls vo
 Mit "type" wird der Typ der Einstellmöglichkeit angegeben. Hier gibt es eine Vorauswahl an Typen.
 
 Aktuell verfügbare Typen:
-| Typ                   | Beschreibung                         | Unterstützt ab  |
-| ----------------------|:------------------------------------:| :--------------:|
-| bscolorpicker         | Bootstrap Farbauswahl                | 2.1.32          |
-| ckeditorbbcode        | CKEditor mit BBCode                  | 2.1.32, veraltet|
-| ckeditorhtml          | CKEditor mit HTML                    | 2.1.32          |
-| ckeditorhtmlfrontend  | CKEditor mit HTML fürs Frontend      | 2.1.52          |
-| colorpicker           | Standard HTML5 Farbauswahl           | 2.1.32          |
-| flipswitch            | Ilch 2 typischer Bootstrap Schalter  | 2.1.32          |
-| mediaselection        | Medien-Auswahl                       | 2.1.32          |
-| text                  | Text                                 | 2.1.32          |
-| url                   | URL                                  | 2.1.37          |
+| Typ                   | Beschreibung                         | Unterstützt ab                                 |
+| ----------------------|:------------------------------------:| :---------------------------------------------:|
+| bscolorpicker         | Bootstrap Farbauswahl                | 2.1.32                                         |
+| ckeditorbbcode        | CKEditor mit BBCode                  | 2.1.32, veraltet                               |
+| ckeditorhtml          | CKEditor mit HTML                    | 2.1.32                                         |
+| ckeditorhtmlfrontend  | CKEditor mit HTML fürs Frontend      | 2.1.52                                         |
+| colorpicker           | Standard HTML5 Farbauswahl           | 2.1.32                                         |
+| flipswitch            | Ilch 2 typischer Bootstrap Schalter  | 2.1.32                                         |
+| mediaselection        | Medien-Auswahl                       | 2.1.32                                         |
+| text                  | Text                                 | 2.1.32 (40 Zeichen), ab 2.1.59 mit 255 Zeichen |
+| textarea              | Textarea                             | 2.1.59                                         |
+| url                   | URL                                  | 2.1.37                                         |
 
 Mit "default" gibt man einen Standardwert an.
 
