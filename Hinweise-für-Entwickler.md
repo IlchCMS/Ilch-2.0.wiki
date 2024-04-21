@@ -34,4 +34,12 @@ Es ist geplant nach der Entfernung von CKEditor 4 auch JBBCode zu entfernen. Die
 Hier liegt noch kein Zeitplan vor.
 
 ### bootstrap-datetimepicker wird entfernt
-Es ist geplant nach dem Wechsel zu Bootstrap 5 den bootstrap-datetimepicker zu entfernen. Als Nachfolger wird voraussichtlich "Tempus Dominus" eingebunden. Siehe https://getdatepicker.com
+Es ist geplant mit dem Wechsel zu Bootstrap 5 den bootstrap-datetimepicker zu entfernen. Als Nachfolger wurde "Tempus Dominus" eingebunden. Siehe https://getdatepicker.com
+
+### LoadingOverlay wird entfernt
+LoadingOverlay wird mit dem Wechsel zu Bootstrap 5 entfernt. Als Alternative werden nun "Spinners" aus Bootstrap 5 genutzt.
+https://getbootstrap.com/docs/5.3/components/spinners/
+
+### bootstrap-progressbar v0.8.5 wird entfernt
+bootstrap-progressbar wird mit dem Wechsel zu Bootstrap 5 entfernt. Als Alternative wird nun "Progress" aus Bootstrap 5 ohne Animation genutzt.
+https://getbootstrap.com/docs/5.3/components/progress/
