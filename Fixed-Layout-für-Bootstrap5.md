@@ -228,22 +228,6 @@ alte style Klassen:
 `.panel .panel-gaming .panel-heading .panel-body .panel-default`
 
 neue style Klassen:
-`.card .card-gaming .card.header .card-body .card-default
-
-Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
-
-alte style Klassen:
-`.panel .panel-gaming .panel-heading .panel-body .panel-default`
-
-neue style Klassen:
-`.card .card-gaming .card.header .card-body .card-default
-
-Jetzt müssen wir noch noch die style Klasse .panel in der style.css ändern auf .card 
-
-alte style Klassen:
-`.panel .panel-gaming .panel-heading .panel-body .panel-default`
-
-neue style Klassen:
 `.card .card-gaming .card.header .card-body .card-default`
 
 Nach diesen Änderungen ist euer Layout bereit für Bootstrap 5.
