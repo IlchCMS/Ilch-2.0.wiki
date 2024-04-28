@@ -43,3 +43,8 @@ https://getbootstrap.com/docs/5.3/components/spinners/
 ### bootstrap-progressbar v0.8.5 wird entfernt
 bootstrap-progressbar wird mit dem Wechsel zu Bootstrap 5 entfernt. Als Alternative wird nun "Progress" aus Bootstrap 5 ohne Animation genutzt.
 https://getbootstrap.com/docs/5.3/components/progress/
+
+### jscolor wird aktualisiert
+jscolor wird mit dem Wechsel zu Bootstrap 5 auf Version 2.5.2 aktualisiert. Falls Sie jscolor nutzen sind einige kleinere Anpassungen nötig.
+https://jscolor.com/docs/#doc-install-add-data-jscolor
+https://jscolor.com/docs/#doc-accessing-instances
