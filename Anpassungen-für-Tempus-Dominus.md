@@ -25,6 +25,7 @@ Einbindung der Abhängigkeit "Popper" von Tempus Dominus, Tempus-Dominus selber 
 
 Laden der Lokalisierung. Dies ist nötig, damit Tempus Dominus vollständig lokalisiert dargestellt wird.
 Der anschließend folgende Code ist je nachdem wie die Datumsauswahl dargestellt werden soll unterschiedlich. Es sollte problemlos möglich sein, die Funktion des vorher eingebundenen Dialogs von bootstrap-datetimepicker mit Tempus Dominus zu realisieren. Werfen sie hierzu einen Blick in die offizielle Dokumentation: https://getdatepicker.com/6/
+
 Es wird ebenfalls ein Werkzeug zur Migration der alten Konfiguration zur neuen Konfiguration von Tempus Dominus zur Verfügung gestellt:
 https://getdatepicker.com/6/migration.html
 
