@@ -198,3 +198,19 @@ https://getbootstrap.com/docs/5.3/components/progress/
 > Print utilities no longer start with .hidden- or .visible-, but with .d-print-.
 
 Siehe: https://getbootstrap.com/docs/4.1/migration/#responsive-utilities
+
+
+### "panels", "thumbnails" und "wells" wurden komplett entfernt und durch cards ersetzt
+Halten Sie vor allem Ausschau nach "panels". Diese Komponente wurde in Ilch genutzt. Hier müssen Sie oft nur Klassen umbenennen.
+* "panel-heading" zu "card-header"
+* "panel-title" zu "card-title"
+* "panel-body" zu "card-body"
+* "panel-footer" zu "card-footer"
+
+> Dropped panels, thumbnails, and wells for a new all-encompassing component, [cards](https://getbootstrap.com/docs/4.1/components/card/).
+
+Siehe: 
+
+https://getbootstrap.com/docs/4.1/migration/#components
+
+https://getbootstrap.com/docs/5.3/components/card/
