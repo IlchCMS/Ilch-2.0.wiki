@@ -193,7 +193,7 @@ https://getbootstrap.com/docs/5.3/components/progress/
 
 
 ### Die "hidden"- und "show"-Klassen wurden entfernt.
-> The .hidden and .show classes have been removed [...]
+`The .hidden and .show classes have been removed because they conflicted with jQuery’s $(...).hide() and $(...).show() methods. **Instead, try toggling the [hidden] attribute or use inline styles like style="display: none;" and style="display: block;"**.`
 
 > All .hidden- classes have been removed, save for the print utilities which have been renamed. [...]
 
