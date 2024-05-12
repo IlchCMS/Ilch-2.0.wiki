@@ -193,13 +193,19 @@ https://getbootstrap.com/docs/5.3/components/progress/
 
 
 ### Die "hidden"- und "show"-Klassen wurden entfernt.
-`The .hidden and .show classes have been removed because they conflicted with jQuery’s $(...).hide() and $(...).show() methods. **Instead, try toggling the [hidden] attribute or use inline styles like style="display: none;" and style="display: block;"**.`
+Sie können diese oft durch das "hidden"-Attribut ersetzen.
+
+> The .hidden and .show classes have been removed [...]
 
 > All .hidden- classes have been removed, save for the print utilities which have been renamed. [...]
 
 > Print utilities no longer start with .hidden- or .visible-, but with .d-print-.
 
-Siehe: https://getbootstrap.com/docs/4.1/migration/#responsive-utilities
+Siehe:
+
+https://getbootstrap.com/docs/4.1/migration/#responsive-utilities
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/hidden
 
 
 ### "panels", "thumbnails" und "wells" wurden komplett entfernt und durch cards ersetzt
