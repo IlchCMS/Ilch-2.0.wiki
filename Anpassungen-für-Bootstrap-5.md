@@ -17,6 +17,18 @@ Siehe: https://getbootstrap.com/docs/5.2/migration/#utilities
 Siehe: https://getbootstrap.com/docs/5.2/migration/#utilities
 
 
+### "pull-left" zu "float-start" und "pull-right" zu "float-end"
+> Added .float-{sm,md,lg,xl}-{left,right,none} classes for responsive floats and removed .pull-left and .pull-right since they’re redundant to .float-left and .float-right.
+
+> Renamed .float-left and .float-right to .float-start and .float-end.
+
+Siehe:
+
+https://getbootstrap.com/docs/5.2/migration/#utilities
+
+https://getbootstrap.com/docs/4.1/migration/#utilities
+
+
 ### "text-justify" ist weggefallen
 > Dropped .text-justify class. [See #29793](https://github.com/twbs/bootstrap/pull/29793)
 
@@ -136,8 +148,8 @@ https://getbootstrap.com/docs/4.1/migration/#dropdowns
 https://getbootstrap.com/docs/5.3/components/dropdowns/
 
 
-### "<span class="caret"></span>" ist nicht mehr nötig.
-> Dropdown toggles no longer require an explicit <span class="caret"></span>; this is now provided automatically via CSS’s ::after on .dropdown-toggle.
+### `<span class="caret"></span>` ist nicht mehr nötig.
+`Dropdown toggles no longer require an explicit <span class="caret"></span>; this is now provided automatically via CSS’s ::after on .dropdown-toggle.`
 
 Siehe: https://getbootstrap.com/docs/4.1/migration/#dropdowns
 
