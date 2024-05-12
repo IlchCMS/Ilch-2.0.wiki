@@ -224,3 +224,19 @@ Siehe:
 https://getbootstrap.com/docs/4.1/migration/#components
 
 https://getbootstrap.com/docs/5.3/components/card/
+
+
+### JavaScript: Data-Attribute haben nun einen Namespace
+Dies betrifft verschiedene Komponenten von Bootstrap 5. Beispiele wären Dropdowns, Navbar und Tooltips.
+
+> Data attributes for all JavaScript plugins are now namespaced to help distinguish Bootstrap functionality from third parties and your own code. **For example, we use data-bs-toggle instead of data-toggle.**
+
+Siehe:
+
+https://getbootstrap.com/docs/5.2/migration/#javascript
+
+https://getbootstrap.com/docs/5.3/components/dropdowns/
+
+https://getbootstrap.com/docs/5.3/components/navbar/
+
+https://getbootstrap.com/docs/5.3/components/tooltips/
