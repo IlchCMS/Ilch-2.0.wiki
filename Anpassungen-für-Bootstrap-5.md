@@ -41,11 +41,25 @@ Siehe: https://getbootstrap.com/docs/5.2/migration/#content-reboot-etc
 Siehe: https://getbootstrap.com/docs/5.2/migration/#forms
 
 
-### Form labels benötigen jetzt die "form-label"-Klasse
+### Form labels benötigen jetzt die "form-label"-Klasse bzw. "col-form-label"-Klasse
+In Ilch haben wir überwiegend horizontale Forms genutzt. Hier wäre die "col-form-label"-Klasse nötig.
+
 > Form labels now require .form-label.
 
-Siehe: https://getbootstrap.com/docs/5.2/migration/#forms
+Siehe: 
 
+https://getbootstrap.com/docs/5.2/migration/#forms
+
+https://getbootstrap.com/docs/5.3/forms/overview/
+
+> **For horizontal forms, each row (with .row) contains the label and a form control, so the label needs a .col-form-label** to have the right padding in order to be vertically aligned to the form control.
+> For vertical forms (by default in our doc), .form-label is used.
+
+Siehe: 
+
+https://getbootstrap.com/docs/5.3/forms/layout/#horizontal-form
+
+https://github.com/orgs/twbs/discussions/39276
 
 ### Die Klasse "close" wurde in "btn-close" umbenannt
 > Renamed .close to .btn-close for a less generic name.
