@@ -1,0 +1,128 @@
+_Diese Dokumentation ist noch in Bearbeitung._
+
+Mit Ilch 2.2.0 wurde mit dem Wechsel zu Bootstrap 5 und CKEditor 5 umfangreiche Änderungen vorgenommen, die leider auch Anpassungen an Layouts und Modulen erfordern. Seit Bootstrap 3.4, welches in Ilch bis Version 2.1.60 genutzt wurde, hat sich viel geändert. Klassen und sogar Komponenten sind weggefallen, wurden umbenannt oder durch andere ersetzt. Natürlich können wir hier nicht die gesamte Bootstrap 5 Dokumentation durchgehen, aber typischerweise werden häufig auch nur bestimmte Teile von Bootstrap genutzt. Einige Punkte, die wir im Hinblick auf Bootstrap 5 an den Layouts und Modulen anpassen mussten, werden nun auf dieser Seite aufgelistet.
+
+### "text-left" zu "text-start" und "text-right" zu "text-end"
+> Renamed .text-left and .text-right to .text-start and .text-end.
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#utilities
+
+### "float-left" zu "float-start" und "float-right" zu "float-end"
+> Renamed .float-left and .float-right to .float-start and .float-end.
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#utilities
+
+
+### "text-justify" ist weggefallen
+> Dropped .text-justify class. [See #29793](https://github.com/twbs/bootstrap/pull/29793)
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#content-reboot-etc
+
+
+### "form-group", "form-row" und "form-inline" sind weggefallen
+> Dropped form-specific layout classes for our grid system. Use our grid and utilities instead of .form-group, .form-row, or .form-inline.
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#forms
+
+
+### Form labels benötigen jetzt die "form-label"-Klasse
+> Form labels now require .form-label.
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#forms
+
+
+### Die Klasse "close" wurde in "btn-close" umbenannt
+> Renamed .close to .btn-close for a less generic name.
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#close-button
+
+
+### "input-group-addon" und "input-group-btn wurden durch "input-group-text" ersetzt
+Mit Bootstrap 4.1 wurden die beiden Klassen durch zwei neue Klasse ersetzt und mit Bootstrap 5.2 wurde dies vereinfacht, indem nun nur noch die Klasse "input-group-text" nötig ist.
+> Dropped .input-group-append and .input-group-prepend. You can now just add buttons and .input-group-text as direct children of the input groups.
+
+Siehe: https://getbootstrap.com/docs/5.2/migration/#forms
+
+
+### "img-responsive" wurde in "img-fluid" umbenannt
+> Renamed .img-responsive to .img-fluid.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#images
+
+
+### "img-circle" wurde in "rounded-circle" umbenannt
+> Renamed .img-circle to .rounded-circle
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#images
+
+
+### Die "form-group-*"-Klassen wurden entfernt. Es sollen nun die "form-control-*"-Klassen genutzt werden.
+> Dropped .form-group-* classes for simplicity’s sake. Use .form-control-* classes instead now.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#forms-1
+
+
+### "form-horizontal" wird nicht mehr benötigt
+> Dropped the .form-horizontal class requirement.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#forms-1
+
+
+### "form-control-static" wurde in "form-control-plaintext" umbenannt
+> Renamed .form-control-static to .form-control-plaintext.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#forms-1
+
+
+### "btn-default" wurde in "btn-secondary" umbenannt
+> Renamed .btn-default to .btn-secondary.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#buttons
+
+
+### "btn-xs" wurde entfernt. "btn-sm" kann genutzt werden, da sie nun kleiner ist als in Bootstrap 3.x.
+> Dropped the .btn-xs class entirely as .btn-sm is proportionally much smaller than v3’s.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#buttons
+
+
+### "divider" wurde in "dropdown-divider" umbenannt
+> Renamed .divider to .dropdown-divider.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#dropdowns
+
+
+### Dropdown items benötigen nun die Klasse "dropdown-item"
+> Dropdown items now require .dropdown-item.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#dropdowns
+
+
+### "<span class="caret"></span>" ist nicht mehr nötig.
+> Dropdown toggles no longer require an explicit <span class="caret"></span>; this is now provided automatically via CSS’s ::after on .dropdown-toggle.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#dropdowns
+
+
+### "navbar-toggle" wurde umbenannt in "navbar-toggler"
+> .navbar-toggle is now .navbar-toggler and has different styles and inner markup (no more three <span>s).
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#navbar
+
+
+### Bei der progressbar wurden einige Klassen ersetzt
+> Replaced contextual .progress-bar-* classes with .bg-* utilities. For example, class="progress-bar progress-bar-danger" becomes class="progress-bar bg-danger".
+
+> Replaced .active for animated progress bars with .progress-bar-animated.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#progress
+
+
+### Die "hidden"- und "show"-Klassen wurden entfernt.
+> The .hidden and .show classes have been removed [...]
+
+> All .hidden- classes have been removed, save for the print utilities which have been renamed. [...]
+
+> Print utilities no longer start with .hidden- or .visible-, but with .d-print-.
+
+Siehe: https://getbootstrap.com/docs/4.1/migration/#responsive-utilities
