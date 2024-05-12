@@ -38,6 +38,8 @@ Siehe: https://getbootstrap.com/docs/5.2/migration/#content-reboot-etc
 
 
 ### "form-group", "form-row" und "form-inline" sind weggefallen
+Das Ersetzen der Klasse "form-group" durch die beiden Klassen "row" und "mb-3" führt häufig zu einer sehr ähnlichen Darstellung.
+
 > Dropped form-specific layout classes for our grid system. Use our grid and utilities instead of .form-group, .form-row, or .form-inline.
 
 Siehe: https://getbootstrap.com/docs/5.2/migration/#forms
