@@ -2,7 +2,9 @@ _Diese Dokumentation ist noch in Bearbeitung._
 
 Mit Ilch 2.2.0 wurde mit dem Wechsel zu Bootstrap 5 und CKEditor 5 umfangreiche Änderungen vorgenommen, die leider auch Anpassungen an Layouts und Modulen erfordern. Seit Bootstrap 3.4, welches in Ilch bis Version 2.1.60 genutzt wurde, hat sich viel geändert. Klassen und sogar Komponenten sind weggefallen, wurden umbenannt oder durch andere ersetzt. Natürlich können wir hier nicht die gesamte Bootstrap 5 Dokumentation durchgehen, aber typischerweise werden häufig auch nur bestimmte Teile von Bootstrap genutzt. Einige Punkte, die wir im Hinblick auf Bootstrap 5 an den Layouts und Modulen anpassen mussten, werden nun auf dieser Seite aufgelistet.
 
-Offizielle Dokumentation zur Migration zu Bootstrap 5: https://getbootstrap.com/docs/5.2/migration/
+Offizielle Dokumentation zur Migration zu Bootstrap 5.2: https://getbootstrap.com/docs/5.2/migration/
+
+Offizielle Dokumentation zur Migration zu Bootstrap 5.3: https://getbootstrap.com/docs/5.3/migration/
 
 Offizielle Seite von Bootstrap: https://getbootstrap.com/
 
