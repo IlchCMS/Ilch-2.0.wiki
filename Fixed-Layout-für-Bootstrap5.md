@@ -165,7 +165,7 @@ alte style Klassen:
 `.panel .panel-gaming .panel-heading .panel-body .panel-default`
 
 neue style Klassen:
-`.card .card-gaming .card.header .card-body .card-default`
+`.card .card-gaming .card-header .card-body .card-default`
 
 ### style.css
 
