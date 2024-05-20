@@ -41,7 +41,7 @@ Aktuell verfügbare Typen:
 | Typ                   | Beschreibung                         | Unterstützt ab                                 |
 | ----------------------|:------------------------------------:| :---------------------------------------------:|
 | bscolorpicker         | Bootstrap Farbauswahl                | 2.1.32                                         |
-| ckeditorbbcode        | CKEditor mit BBCode                  | 2.1.32, veraltet                               |
+| ~~ckeditorbbcode~~    | CKEditor mit BBCode                  | 2.1.32 bis 2.1.60                              |
 | ckeditorhtml          | CKEditor mit HTML                    | 2.1.32                                         |
 | ckeditorhtmlfrontend  | CKEditor mit HTML fürs Frontend      | 2.1.52                                         |
 | colorpicker           | Standard HTML5 Farbauswahl           | 2.1.32                                         |
