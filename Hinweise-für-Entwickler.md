@@ -29,6 +29,9 @@ Die Unterstützung von Ilch unter PHP 7.3 wird zum Juli 2024 eingestellt. Sollte
 ### Unterstützung von PHP 7.4
 Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 
+### Unterstützung von PHP 8.0
+Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
+
 ### JBBCode wird entfernt
 Es ist geplant nach der Entfernung von CKEditor 4 auch JBBCode zu entfernen. Dies betrifft auch die "getHtmlFromBbcode"-Funktion.
 Hier liegt noch kein Zeitplan vor.
