@@ -37,11 +37,14 @@ Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für Il
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/f91d2009-9333-4e35-940e-b02b3b9d9525"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/f91d2009-9333-4e35-940e-b02b3b9d9525" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit Slider als Header, Navigation (nur Menülinks / keine Boxen) oben, sowie rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522912/basic_layout_dark_slideheader_topnav_rightbar.zip) |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/4826dc7e-6cca-4436-a774-df6f115647c4"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/4826dc7e-6cca-4436-a774-df6f115647c4" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit Slider als Header, Navigation (komplettes Menü 1 mit Boxen) per Slide von rechts und vollem Content | [download](https://github.com/user-attachments/files/15522913/basic_layout_dark_slideheader_topslidenav_full.zip) |
 
+### Installation
+
+* den Inhalt des ZIP Ordners in die Ordnerstruktur "application/layouts/" kopieren
+
 ### Folgende Basics von Bootstrap 5.3 fanden in den Layouts Anwendung
 
-* <a href="https://getbootstrap.com/docs/5.3/components/carousel/#captions">Carousel mit Captions</a>
 * <a href="https://getbootstrap.com/docs/5.3/components/navbar/#toggler">Navbar mit Toggle</a>
 * <a href="https://getbootstrap.com/docs/5.3/components/navbar/#offcanvas">Navbar mit Offcanvas</a>
+* <a href="https://getbootstrap.com/docs/5.3/components/carousel/#captions">Carousel mit Captions</a>
 * <a href="https://getbootstrap.com/docs/5.3/customize/color-modes/">Farbmodus für Themen (dark/light)</a>
-
 
