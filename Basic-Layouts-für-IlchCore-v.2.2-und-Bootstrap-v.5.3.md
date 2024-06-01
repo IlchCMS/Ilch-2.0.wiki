@@ -1,3 +1,21 @@
+## Basic Layouts für IlchCore v.2.2 und Bootstrap v.5.3
+
+<details closed>
+<hr>
+<summary><u>Inhaltsverzeichnis<u></summary>
+<ul>
+  <li>Basic Layouts
+    <ul>
+      <li><a href="[#helle-layouts-mit-festem-header]">Helle Layouts mit festem Header</a></li>
+      <li><a href="[#helle-layouts-mit-slider-header-carousel]">Helle Layouts mit Slider Header (Carousel)</a></li>
+      <li><a href="[#dunkle-layouts-mit-festem-header]">Dunkle Layouts mit festem Header</a></li>
+      <li><a href="[#dunkle-layouts-mit-slider-header-carousel]">Dunkle Layouts mit Slider Header (Carousel)</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+</details>
+
 Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für IlchCore v.2.2 und Bootstrap v.5.3 auf. Diese dienen zur Veranschaulichung für den Aufbau und Funktionen, sowie für die Nutzung und Anpassung für ein eigenes Layout.
 
 
