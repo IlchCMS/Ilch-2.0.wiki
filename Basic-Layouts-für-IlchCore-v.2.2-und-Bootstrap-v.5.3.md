@@ -19,7 +19,7 @@ Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für Il
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/ea62cbb7-c798-44ab-8d32-59feec3e0777"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/ea62cbb7-c798-44ab-8d32-59feec3e0777" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit Slider als Header, Navigation (nur Menülinks / keine Boxen) oben, sowie rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522881/basic_layout_light_slideheader_topnav_rightbar.zip) |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/1e37550c-7fc5-400e-a2ed-11ba12f943ad"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/1e37550c-7fc5-400e-a2ed-11ba12f943ad" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit Slider als Header, Navigation (komplettes Menü 1 mit Boxen) per Slide von rechts und vollem Content | [download](https://github.com/user-attachments/files/15522885/basic_layout_light_slideheader_topslidenav_full.zip) |
 
-### Dunkle Layouts
+### Dunkle Layouts mit festem Header
 
 | Screenshot | Beschreibung | Download |
 | :---: | --- | --- |
@@ -28,6 +28,14 @@ Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für Il
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/6ff67bc7-dcf0-41d7-8327-d6a8a79ead34"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/6ff67bc7-dcf0-41d7-8327-d6a8a79ead34" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit festem Header, Navigation (nur Menülinks / keine Boxen) oben und vollem Content | [download](https://github.com/user-attachments/files/15522899/basic_layout_dark_simpleheader_topnav_full.zip) |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/4e297461-087b-4a98-be4b-8cc00bf73d7e"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/4e297461-087b-4a98-be4b-8cc00bf73d7e" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit festem Header, Navigation (nur Menülinks / keine Boxen) oben und rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522902/basic_layout_dark_simpleheader_topnav_rightbar.zip) |
 
+### Dunkle Layouts mit Slider Header (Carousel)
+
+| Screenshot | Beschreibung | Download |
+| :---: | --- | --- |
+| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/7bc77d3a-ec06-46dc-a680-8ec15c8fc6d8"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/7bc77d3a-ec06-46dc-a680-8ec15c8fc6d8" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit Slider als Header und linker Sidebar für die Navigation | [download](https://github.com/user-attachments/files/15522906/basic_layout_dark_slideheader_leftnav.zip) |
+| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/a22c0ead-21e3-45d1-8e3f-ab78ef524826"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/a22c0ead-21e3-45d1-8e3f-ab78ef524826" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit Slider als Header und linker Sidebar für die Navigation, sowie rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522909/basic_layout_dark_slideheader_leftnav_rightbar.zip) |
+| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/f91d2009-9333-4e35-940e-b02b3b9d9525"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/f91d2009-9333-4e35-940e-b02b3b9d9525" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit Slider als Header, Navigation (nur Menülinks / keine Boxen) oben, sowie rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522912/basic_layout_dark_slideheader_topnav_rightbar.zip) |
+| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/4826dc7e-6cca-4436-a774-df6f115647c4"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/4826dc7e-6cca-4436-a774-df6f115647c4" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Dunkles Layout mit Slider als Header, Navigation (komplettes Menü 1 mit Boxen) per Slide von rechts und vollem Content | [download](https://github.com/user-attachments/files/15522913/basic_layout_dark_slideheader_topslidenav_full.zip) |
 
 
 
