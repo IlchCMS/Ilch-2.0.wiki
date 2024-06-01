@@ -6,10 +6,10 @@
 <ul>
   <li>Basic Layouts
     <ul>
-      <li><a href="[#helle-layouts-mit-festem-header]">Helle Layouts mit festem Header</a></li>
-      <li><a href="[#helle-layouts-mit-slider-header-carousel]">Helle Layouts mit Slider Header (Carousel)</a></li>
-      <li><a href="[#dunkle-layouts-mit-festem-header]">Dunkle Layouts mit festem Header</a></li>
-      <li><a href="[#dunkle-layouts-mit-slider-header-carousel]">Dunkle Layouts mit Slider Header (Carousel)</a></li>
+      <li><a href="#helle-layouts-mit-festem-header">Helle Layouts mit festem Header</a></li>
+      <li><a href="#helle-layouts-mit-slider-header-carousel">Helle Layouts mit Slider Header (Carousel)</a></li>
+      <li><a href="#dunkle-layouts-mit-festem-header">Dunkle Layouts mit festem Header</a></li>
+      <li><a href="#dunkle-layouts-mit-slider-header-carousel">Dunkle Layouts mit Slider Header (Carousel)</a></li>
     </ul>
   </li>
 </ul>
