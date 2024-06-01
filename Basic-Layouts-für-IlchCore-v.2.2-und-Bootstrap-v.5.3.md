@@ -6,7 +6,7 @@ Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für Il
 | Screenshot | Beschreibung | Download |
 | :---: | --- | --- |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/a650d28c-8363-4609-8cfd-0d909bec3228"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/a650d28c-8363-4609-8cfd-0d909bec3228" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit festem Header und linker Sidebar für die Navigation | [download](https://github.com/user-attachments/files/15522783/basic_layout_light_simpleheader_leftnav.zip) |
-| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/ae2e9480-e94a-4bed-af68-5433ea72b671"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/ae2e9480-e94a-4bed-af68-5433ea72b671" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit festem Header und linker Sidebar für die Navigation und rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522804/basic_layout_light_simpleheader_leftnav_rightbar.zip) |
+| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/ae2e9480-e94a-4bed-af68-5433ea72b671"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/ae2e9480-e94a-4bed-af68-5433ea72b671" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit festem Header und linker Sidebar für die Navigation, sowie rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522804/basic_layout_light_simpleheader_leftnav_rightbar.zip) |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/537ab5ba-469f-4e89-a88f-618527df1909"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/537ab5ba-469f-4e89-a88f-618527df1909" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit festem Header, Navigation (nur Menülinks / keine Boxen) oben und vollem Content | [download](https://github.com/user-attachments/files/15522811/basic_layout_light_simpleheader_topnav_full.zip) |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/9c195d94-f70d-4a03-b892-f0c1c247d22a"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/9c195d94-f70d-4a03-b892-f0c1c247d22a" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit festem Header, Navigation (nur Menülinks / keine Boxen) oben und rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522820/basic_layout_light_simpleheader_topnav_rightbar.zip) |
 
@@ -15,6 +15,9 @@ Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für Il
 | Screenshot | Beschreibung | Download |
 | :---: | --- | --- |
 | <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/cd5a79bc-ba76-432d-8fd0-16f37998ef47"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/cd5a79bc-ba76-432d-8fd0-16f37998ef47" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit Slider als Header und linker Sidebar für die Navigation | [download](https://github.com/user-attachments/files/15522840/basic_layout_light_slideheader_leftnav.zip) |
+| <a href="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/c43a952d-1ec5-4c3d-9835-70ff0483d307"><img src="https://github.com/IlchCMS/Ilch-2.0/assets/1036070/c43a952d-1ec5-4c3d-9835-70ff0483d307" width="300"></a><br><sub>Zum Vergrößern auf das Bild klicken!</sub> | Helles Layout mit mit Slider als Header und linker Sidebar für die Navigation, sowie rechter Sidebar für Boxen | [download](https://github.com/user-attachments/files/15522853/basic_layout_light_slideheader_leftnav_rightbar.zip) |
+
+
 
 
 
