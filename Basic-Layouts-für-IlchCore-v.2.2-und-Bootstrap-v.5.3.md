@@ -2,7 +2,7 @@
 
 <details closed>
 <hr>
-<summary><u>Inhaltsverzeichnis<u></summary>
+<summary><u>INHALTSVERZEICHNIS<u></summary>
 <ul>
   <li><a href="#basic-layouts-für-ilchcore-v22-und-bootstrap-v53">Basic Layouts</a></li>
     <ul>
