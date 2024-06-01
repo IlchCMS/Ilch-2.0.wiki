@@ -12,6 +12,10 @@
       <li><a href="#dunkle-layouts-mit-slider-header-carousel">Dunkle Layouts mit Slider Header (Carousel)</a></li>
     </ul>
   </li>
+  <li><a href="#ordnerstruktur">Ordnerstruktur</a></li>
+  <li><a href="#installation">Installation</a></li>
+  <li><a href="#folgende-optionen-von-bootstrap-53-fanden-in-den-layouts-anwendung">Folgende Optionen von Bootstrap 5.3 fanden in den Layouts Anwendung</a></li>
+  <li><a href="#download_aller_basic_layouts">Download aller hier aufgeführten Basic Layouts</a></li>
 </ul>
 <hr>
 </details>
@@ -68,10 +72,14 @@ Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für Il
 * den Inhalt des ZIP Ordners in die Ordnerstruktur "application/layouts/" kopieren
 * im Backend / Adminbereich unter Layouts "www.domain.de/index.php/admin/admin/layouts/index" das hochgeladene Layout auswählen 
 
-### Folgende Basics von Bootstrap 5.3 fanden in den Layouts Anwendung
+### Folgende Optionen von Bootstrap 5.3 fanden in den Layouts Anwendung
 
 * <a href="https://getbootstrap.com/docs/5.3/components/navbar/#toggler">Navbar mit Toggle</a>
 * <a href="https://getbootstrap.com/docs/5.3/components/navbar/#offcanvas">Navbar mit Offcanvas</a>
 * <a href="https://getbootstrap.com/docs/5.3/components/carousel/#captions">Carousel mit Captions</a>
 * <a href="https://getbootstrap.com/docs/5.3/customize/color-modes/">Farbmodus für Themen (dark/light)</a>
 
+### Download aller hier aufgeführten Basic Layouts
+| Beschreibung | Download |
+| --- | --- |
+| 16 Layouts | [download](https://github.com/user-attachments/files/15523007/basic_layouts.zip) |
