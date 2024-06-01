@@ -4,7 +4,7 @@
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
-  <li>Basic Layouts
+  <li><a href="#basic-layouts-für-ilchcore-v22-und-bootstrap-v53">Basic Layouts</a></li>
     <ul>
       <li><a href="#helle-layouts-mit-festem-header">Helle Layouts mit festem Header</a></li>
       <li><a href="#helle-layouts-mit-slider-header-carousel">Helle Layouts mit Slider Header (Carousel)</a></li>
@@ -82,4 +82,4 @@ Hier listen wir eine Auswahl an einfachen und responsiven Layouts für den IlchC
 ### Download aller hier aufgeführten Basic Layouts
 | Beschreibung | Download |
 | --- | --- |
-| 16 Layouts | [download](https://github.com/user-attachments/files/15523007/basic_layouts.zip) |
+| Alle hier aufgeführten 16 Layouts | [download](https://github.com/user-attachments/files/15523007/basic_layouts.zip) |
