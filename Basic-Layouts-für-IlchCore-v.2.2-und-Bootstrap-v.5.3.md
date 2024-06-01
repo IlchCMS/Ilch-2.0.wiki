@@ -15,12 +15,12 @@
   <li><a href="#ordnerstruktur">Ordnerstruktur</a></li>
   <li><a href="#installation">Installation</a></li>
   <li><a href="#folgende-optionen-von-bootstrap-53-fanden-in-den-layouts-anwendung">Folgende Optionen von Bootstrap 5.3 fanden in den Layouts Anwendung</a></li>
-  <li><a href="#download_aller_basic_layouts">Download aller hier aufgeführten Basic Layouts</a></li>
+  <li><a href="#download-aller-hier-aufgeführten-basic-layouts">Download aller hier aufgeführten Basic Layouts</a></li>
 </ul>
 <hr>
 </details>
 
-Hier listen wir eine kleine Auswahl an einfachen und responsiven Layouts für IlchCore v.2.2 und Bootstrap v.5.3 auf. Diese dienen zur Veranschaulichung für den Aufbau und Funktionen, sowie für die Nutzung und Anpassung für ein eigenes Layout.
+Hier listen wir eine Auswahl an einfachen und responsiven Layouts für den IlchCore v.2.2 und Bootstrap v.5.3 auf. Diese dienen zur Veranschaulichung für den Aufbau und Funktionen, sowie für die Nutzung und Anpassung für ein eigenes Layout.
 
 
 ### Helle Layouts mit festem Header
