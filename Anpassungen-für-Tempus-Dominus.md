@@ -1,5 +1,3 @@
-_Diese Dokumentation ist noch in Bearbeitung._
-
 Mit Ilch 2.2.0 wurde neben den größeren Änderungen, wie der Wechsel auf Bootstrap 5 und CKEditor 5 auch bootstrap-datetimepicker durch Tempus Dominus ersetzt. Dies war nötig, da bootstrap-datetimepicker schon länger nicht mehr weiterentwickelt wurde und nicht mit Bootstrap 5 kompatibel ist.
 
 > Tempus Dominus is the successor to the very popular "eonasdan/bootstrap-datetimepicker". The plugin provides a wide array of options that allow developers to provide date and or time selections to users as simple pickers, date of birth selection, appointments and more.
