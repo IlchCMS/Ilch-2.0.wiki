@@ -1,5 +1,3 @@
-_Diese Dokumentation ist noch in Bearbeitung._
-
 Mit Ilch 2.2.0 wurde neben den größeren Änderungen, wie der Wechsel auf Bootstrap 5 und CKEditor 5 auch jscolor auf Version 2.5.2 aktualisiert.
 Hier sind kleinere Anpassungen nötig, die hier anhand der nötigen Änderungen am Kalender-Modul erläutert werden. Sollten Sie jscolor in einer anderen Art nutzen, ziehen Sie bitte die offizielle Dokumentation für eventuell nötige Änderungen zu Rate.
 
