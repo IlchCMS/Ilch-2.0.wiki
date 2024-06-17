@@ -1,5 +1,3 @@
-_Diese Dokumentation ist noch in Bearbeitung._
-
 Mit Ilch 2.2.0 wurde von Bootstrap 3 Popovers auf Bootstrap 5 Tooltips gewechselt.
 
 Siehe: https://getbootstrap.com/docs/5.3/components/tooltips/
