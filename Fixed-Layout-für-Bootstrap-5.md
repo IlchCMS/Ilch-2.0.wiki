@@ -1,5 +1,3 @@
-_Die Umstellung auf Bootstrap 5 ist geplant, aber noch nicht umgesetzt. Diese Dokumentation ist noch in Bearbeitung._
-
 Das System wurde von Bootstrap 3 auf Bootstrap 5 umgestellt. Bootstrap5 unterstützt einige Klassen von Bootstrap 3 nicht mehr oder diese wurden im Namen geändert. Daher mussten alle Module und das Standard Layout angepasst werden.
 
 > _**Diese Dokumentation ist wichtig für Nutzer die das Standard Layout auf ihren Bedürfnisse angepasst haben.**_
