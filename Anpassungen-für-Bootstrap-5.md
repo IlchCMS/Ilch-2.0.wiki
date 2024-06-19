@@ -69,7 +69,7 @@ https://github.com/orgs/twbs/discussions/39276
 Siehe: https://getbootstrap.com/docs/5.2/migration/#close-button
 
 
-### "input-group-addon" und "input-group-btn wurden durch "input-group-text" ersetzt
+### "input-group-addon" und "input-group-btn" wurden durch "input-group-text" ersetzt
 Mit Bootstrap 4.1 wurden die beiden Klassen durch zwei neue Klasse ersetzt und mit Bootstrap 5.2 wurde dies vereinfacht, indem nun nur noch die Klasse "input-group-text" nötig ist.
 > Dropped .input-group-append and .input-group-prepend. You can now just add buttons and .input-group-text as direct children of the input groups.
 
