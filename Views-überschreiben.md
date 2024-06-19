@@ -1,4 +1,5 @@
-## Views überschreiben 
+## Views überschreiben
+_Diese Dokumentation ist veraltet, da sie sich auf Bootstrap 3.4 bezieht. Ilch nutzt ab Version 2.2.0 Bootstrap 5.3 oder neuer._
 <details open>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
