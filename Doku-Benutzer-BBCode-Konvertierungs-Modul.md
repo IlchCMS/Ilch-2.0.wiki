@@ -1,5 +1,7 @@
 # Konvertieren der Inhalte von BBCode zu HTML mit dem BBCode-Konvertierungs-Modul
 
+**Stand 23.06.2024: Das BBCode-Konvertierungs-Modul wird nicht mehr weiterentwickelt. Sollten Sie noch Inhalte im BBCode-Format haben, wird empfohlen diese vor dem Update auf Ilch 2.2.2 zu konvertieren.**
+
 <details closed>
 <hr>
 <summary><u>Inhaltsverzeichnis<u></summary>
