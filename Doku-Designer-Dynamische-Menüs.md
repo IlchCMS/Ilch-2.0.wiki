@@ -69,7 +69,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
 
 ### Vertikales Menü
 
-Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und auf Basis von Bootstrap "list-group" als flexible Anzeige einer Reihe von Inhalten.
+Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und auf Basis von Bootstraps "list-group" als flexible Anzeige einer Reihe von Inhalten.
 
 ```php
 <?=$this->getMenu
@@ -95,7 +95,11 @@ Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und auf Basi
 ); ?>
 ```
 
-So sieht das das Ergbnis mit aus
+Backend / Adminbereich die Menüeinstellung
+
+![backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_backend.png)
+
+So sieht dann das Ergbnis auf Grundlage der Admin-Menüeinstellung und des aufgeführten Code aus.
 
 ![vertmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box.png)
 
