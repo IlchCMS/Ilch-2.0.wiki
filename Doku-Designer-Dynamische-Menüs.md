@@ -69,30 +69,38 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
 
 ### Vertikales Menü
 
-Um aktuell ein dynamisches Menü in einem Layout zu erzeugen, ist folgender Code notwendig.
+Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und auf Basis von Bootstrap "list-group" als flexible Anzeige einer Reihe von Inhalten.
 
 ```php
-$this->getMenu(2,'<div class="panel-heading"><i class="fa fa-navicon"></i> %s</div> %c', [
-    'menus' => [
-        'ul-class-root'  => 'list-group ilch_menu_ul',
-        'ul-class-child' => '',
-        'li-class-root'  => 'list-group-item',
-        'li-class-child' => '',
-        'a-class'        => 'ilch_menu_a',  
-    ],
-    'boxes' => [
-        'render' => true,
-    ],
-]);
+<?=$this->getMenu
+(
+    1,
+    '<div class="card mb-3">
+        <div class="card-header">%s</div>
+        <div class="card-body">%c</div>
+    </div>', [
+        'menus' => [
+            'ul-class-root' => 'list-group list-group-flush',
+            'ul-class-child' => 'list-group list-group-flush my-2',
+            'li-class-root' => 'list-group-item list-group-item-action pe-0',
+            'li-class-child' => 'list-group-item list-group-item-action',
+            'li-class-active' => 'active',
+            'a-class' => 'nav-link',
+            'allow-nesting' => false,
+        ],
+        'boxes' => [
+            'render' => true,
+        ],
+    ]
+); ?>
 ```
-Mit dem ersten Parameter, hier die 2, wird festgelegt, um welches Menü es sich handelt.
 
-![ersterparamter](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/lZIzu4a.png)
+So sieht das das Ergbnis aus
 
-Der zweite Parameter enthält das HTML-Template, das für die Ausgabe der einzelnen Menüs und Boxen genutzt werden soll.
-Zu beachten sind hier vor allem **%s** und **%c**.
 
-**%s** wird dynamisch mit dem jeweiligen Menü- oder Boxennamen gefüllt, während **%c** mit dem entsprechenden Content der Box oder des Menüs gefüllt wird.
+
+
+
 
 ![zweiterparamter](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/ClBf00e.png)
 
