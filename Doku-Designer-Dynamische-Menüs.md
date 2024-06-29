@@ -95,43 +95,14 @@ Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und auf Basi
 ); ?>
 ```
 
-So sieht das das Ergbnis aus
-
-
-
-
-
-
-![zweiterparamter](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/ClBf00e.png)
-
-Mit dem letzten Parameter, kann man nun noch bestimmte Klassen vom generierten Menü überschreiben oder die Ausgabe beeinflussen. Alle aktuell möglichen Angaben sind nachfolgend aufgelistet, weitere sind in Zukunft möglich.
-
-```php
-[
-    'menus' => [
-        // Überschreibt die Klasse aller <ul>'s in Ebene 1
-        'ul-class-root' => 'list-group ilch_menu_ul',
-
-        // Überschreibt die Klasse aller <ul>'s ab Ebene 2
-        'ul-class-child' => '',
-
-        // Überschreibt die Klasse aller <li>'s in Ebene 1
-        'li-class-root' => 'list-group-item',
-
-        // Überschreibt die Klasse aller <li>'s ab Ebene 2
-        'li-class-child' => '',
-        
-        // Überschreibt die Klasse aller <a>'s ab Ebene 1
-        'a-class'          => 'ilch_menu_a',
-    ],
-    'boxes' => [
-        // Auf false setzen, um in diesem Menü keine(!) Boxen anzuzeigen. Es werden dann nur Menüs ausgegeben!
-        'render' => true,
-    ],
-]
-```
+So sieht das das Ergbnis mit aus
 
 ![vertmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box.png)
+
+
+
+***
+
 
 Das `<ul>`, in dem Artikel und Kalender liegen, hat dadurch jetzt die Klassen `list-group` und `ilch_menu_ul`. Die `<li>`s der beiden Verlinkungen die Klasse list-group-item. Alle anderen `<ul>`s und `<li>`s haben keine weitere Klasse, da diese oben als leer überschrieben wurden.
 Das `<a>` innerhalb der Liste, überschreibt die Klasse `ilch_menu_a`.
