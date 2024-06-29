@@ -154,9 +154,32 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 ```
 ![vertmenu3](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_with_nesting.png)
 
+3. Nun mal ein Beispiel auf Bootstraps Navigationskomponente "nav" mit erlaubten Boxen und Untermenüpunkten:
 
-
-
+```php
+<?=$this->getMenu
+(
+    1,
+    '<div class="card mb-3">
+        <div class="card-header">%s</div>
+        <div class="card-body">%c</div>
+    </div>', [
+        'menus' => [
+            'ul-class-root' => 'nav nav-pills flex-column',
+            'ul-class-child' => '',
+            'li-class-root' => 'nav-item',
+            'li-class-child' => 'nav-item',
+            'li-class-active' => '',
+            'a-class' => 'nav-link',
+            'allow-nesting' => true,
+        ],
+        'boxes' => [
+            'render' => true,
+        ],
+    ]
+); ?>
+```
+![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vvertical_menu_nav_with_box_with_nesting.png)
 
 
 
