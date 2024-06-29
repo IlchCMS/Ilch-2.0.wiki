@@ -8,7 +8,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
     <ul>
       <li><a href="#men%C3%BC-parameter">Menü Parameter / Aufbau im Quellcode</a></li>
       <li><a href="#vertikales-men%C3%BC">vertikales Menü</a></li>
-      <li><a href="#horizontales-men%C3%BC)">allow-nesting</a></li>
+      <li><a href="#horizontales-men%C3%BC)">horizontales Menü</a></li>
     </ul>
   </li>
 </ul>
