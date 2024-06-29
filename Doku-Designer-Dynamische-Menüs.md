@@ -6,7 +6,7 @@ _Diese Dokumentation ist veraltet, da sie sich auf Bootstrap 3.4 bezieht. Ilch n
 <ul>
   <li><a href="#dynamische-men%C3%BCs">Dynamische Menüs</a>
     <ul>
-      <li><a href="#">vertikales Menü</a></li>
+      <li><a href="#">Menü Parameter / Aufbau im Quellcode</a></li>
       <li><a href="#">vertikales Menü</a></li>
       <li><a href="#allow-nesting">allow-nesting</a></li>
     </ul>
@@ -15,7 +15,7 @@ _Diese Dokumentation ist veraltet, da sie sich auf Bootstrap 3.4 bezieht. Ilch n
 <hr>
 </details>
 
-_TODO: allow-nesting hinzufügen_
+### Menü Parameter
 
 Um aktuell ein dynamisches Menü in einem Layout zu erzeugen, ist folgender Code notwendig.
 
