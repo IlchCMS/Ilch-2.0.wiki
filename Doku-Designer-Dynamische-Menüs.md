@@ -17,6 +17,48 @@ _Diese Dokumentation ist veraltet, da sie sich auf Bootstrap 3.4 bezieht. Ilch n
 
 ### Menü Parameter
 
+
+```php
+<?=$this->getMenu
+(
+    1,
+    '<div class="card mb-3">
+        <div class="card-header">%s</div>
+        <div class="card-body">%c</div>
+    </div>', [
+        'menus' => [
+            // Integriert eine Klasse in alle <ul>'s in Ebene 1
+            'ul-class-root' => '',
+
+            // Integriert eine Klasse in alle <ul>'s ab Ebene 2
+            'ul-class-child' => '',
+
+            // Integriert eine Klasse in alle <li>'s in Ebene 1
+            'li-class-root' => '',
+
+            // Integriert eine Klasse in alle <li>'s ab Ebene 2
+            'li-class-child' => '',
+
+            // Integriert eine Klasse in dem aktiven Menüpunkt
+            'li-class-active' => '',
+
+            // Integriert eine Klasse in alle <a>'s ab Ebene 1
+            'a-class' => '',
+
+            // Integriert eine Klasse in alle <span>'s ab Ebene 1
+            'span-class' => '',
+
+            // Erlaubt "true" oder verbietet "false" eine Menüverschachtelung / Untermenüpunkt
+            'allow-nesting' => true,
+        ],
+        'boxes' => [
+            // Erlaubt "true" oder verbietet "false" das Anzeigen von Boxen in diesem Menü
+            'render' => true,
+        ],
+    ]
+); ?>
+```
+
 ### Vertikales Menü
 
 Um aktuell ein dynamisches Menü in einem Layout zu erzeugen, ist folgender Code notwendig.
