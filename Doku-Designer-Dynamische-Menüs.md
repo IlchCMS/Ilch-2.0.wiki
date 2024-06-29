@@ -73,7 +73,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 
 ![menu_backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_backend.png)
 
-1. Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und verbotenen Untermenüpunkten, sowie Basis von Bootstraps "list-group" als flexible Anzeige einer Reihe von Inhalten:
+1. Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und verbotenen Untermenüpunkten, sowie auf Basis von Bootstraps "list-group" als flexible Anzeige einer Reihe von Inhalten:
 
 ```php
 <?=$this->getMenu
@@ -100,7 +100,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 ```
 ![vertmenu1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_without_nesting.png)
 
-2. Nun wenn man die Boxen verbietet:
+2. Nun das Gleiche, nur wenn man die Boxen verbietet:
 
 ```php
 <?=$this->getMenu
@@ -127,7 +127,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 ```
 ![vertmenu2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_without_box_without_nesting.png)
 
-3. Nun wenn man die Boxen und Untermenüpunkte erlaubt:
+3. Nun wenn man die Boxen und die Untermenüpunkte erlaubt:
 
 ```php
 <?=$this->getMenu
@@ -181,7 +181,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 ```
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_nav_with_box_with_nesting.png)
 
-> Man sieht somit, dass es viele verschiedene Möglichkeiten gibt. Es müssen auch keine Bootstrap Klassen sein, es können eigene CSS Klassen definiert und ins Menü eingebunden werden. Insbesondere stellt das Nesting (Erlauben von Untermenüpunkten) und eine optisch schöne Einbindung eine kleine Herausforderung dar.
+> Man sieht somit, dass es viele verschiedene Möglichkeiten gibt. Es müssen auch keine Bootstrap Klassen sein, es können eigene CSS Klassen definiert und ins Menü eingebunden werden. Insbesondere stellt das Nesting (Erlauben von Untermenüpunkten) und eine optisch schöne Einbindung in das Layout eine kleine Herausforderung dar.
 
 ### Horizontales Menü
 
