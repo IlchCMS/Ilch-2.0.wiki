@@ -98,7 +98,6 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     ]
 ); ?>
 ```
-
 ![vertmenu1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_without_nesting.png)
 
 2. Nun wenn man die Boxen verbietet:
@@ -126,32 +125,45 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     ]
 ); ?>
 ```
+![vertmenu2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_without_box_without_nesting.png)
 
-![vertmenu1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_without_box_without_nesting.png)
-
-
-
-
-
+3. Nun wenn man die Boxen und Untermenüpunkte erlaubt:
 
 ```php
+<?=$this->getMenu
+(
+    1,
+    '<div class="card mb-3">
+        <div class="card-header">%s</div>
+        <div class="card-body">%c</div>
+    </div>', [
+        'menus' => [
+            'ul-class-root' => 'list-group list-group-flush',
+            'ul-class-child' => 'list-group list-group-flush my-2',
+            'li-class-root' => 'list-group-item list-group-item-action pe-0',
+            'li-class-child' => 'list-group-item list-group-item-action',
+            'li-class-active' => 'active',
+            'a-class' => 'nav-link',
+            'allow-nesting' => true,
+        ],
+        'boxes' => [
+            'render' => true,
+        ],
+    ]
+); ?>
 ```
+![vertmenu3](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_with_nesting.png)
+
+
+
+
+
+
+
+
+
+
 ***
+```php
+```
 
-
-Das `<ul>`, in dem Artikel und Kalender liegen, hat dadurch jetzt die Klassen `list-group` und `ilch_menu_ul`. Die `<li>`s der beiden Verlinkungen die Klasse list-group-item. Alle anderen `<ul>`s und `<li>`s haben keine weitere Klasse, da diese oben als leer überschrieben wurden.
-Das `<a>` innerhalb der Liste, überschreibt die Klasse `ilch_menu_a`.
-
-Die vorerst letzte Einstellungsmöglichkeit ist boxes.render. Diese hat hauptsächlich den Sinn, die Ausgabe von Boxen zu unterdrücken, wenn eine Box in dem Menü an dieser Stelle des Layouts nicht sinnvoll eingebunden werden kann. Ist render nun auf false gesetzt, passiert das folgende:
-
-![horizmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/xah7cEi.png)
-
-![admmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/3PkWbI9.png)
-
-Wie man sieht, wird die Box 'Archive' nicht im Layout ausgegeben.
-
-### allow-nesting
-
-![nestingmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/navAllowNestingFalse.png)
-
-![admnestingmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/navAllowNestingFalseAdmin.png)
