@@ -179,7 +179,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     ]
 ); ?>
 ```
-![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vvertical_menu_nav_with_box_with_nesting.png)
+![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_nav_with_box_with_nesting.png)
 
 
 
