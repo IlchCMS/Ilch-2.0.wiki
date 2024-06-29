@@ -6,6 +6,8 @@ _Diese Dokumentation ist veraltet, da sie sich auf Bootstrap 3.4 bezieht. Ilch n
 <ul>
   <li><a href="#dynamische-men%C3%BCs">Dynamische Menüs</a>
     <ul>
+      <li><a href="#">vertikales Menü</a></li>
+      <li><a href="#">vertikales Menü</a></li>
       <li><a href="#allow-nesting">allow-nesting</a></li>
     </ul>
   </li>
