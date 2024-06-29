@@ -17,6 +17,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
 
 ### Menü Parameter
 
+Der Aufbau erfolgt in diesem Beispiel auf Bootstrap "**card**" als flexibler Container. In der Kopfzeile mit der Klasse "**card-header**" wird der Titel des Menüs oder der jeweiligen eingebundenen Box dynamisch mit der Variable "**%s**" eingesetzt. Der zweite Parameter "**%c**", welcher Bootstrap "**card-body**" eingefügt ist, enthält das HTML-Gerüst für die Ausgabe der einzelnen Menüpunkte oder des Boxeninhaltes.
 
 ```php
 <?=$this->getMenu
