@@ -73,7 +73,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 
 ![backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_backend.png)
 
-Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und verbotenen Untermenüpunkten, sowie Basis von Bootstraps "list-group" als flexible Anzeige einer Reihe von Inhalten:
+1. Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und verbotenen Untermenüpunkten, sowie Basis von Bootstraps "list-group" als flexible Anzeige einer Reihe von Inhalten:
 
 ```php
 <?=$this->getMenu
@@ -99,16 +99,43 @@ Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und verboten
 ); ?>
 ```
 
-So sieht das Ergebnis aus:
+![vertmenu1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_without_nesting.png)
 
-![vertmenu](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_without_nesting.png)
+2. Nun wenn man die Boxen verbietet:
+
+```php
+<?=$this->getMenu
+(
+    1,
+    '<div class="card mb-3">
+        <div class="card-header">%s</div>
+        <div class="card-body">%c</div>
+    </div>', [
+        'menus' => [
+            'ul-class-root' => 'list-group list-group-flush',
+            'ul-class-child' => 'list-group list-group-flush my-2',
+            'li-class-root' => 'list-group-item list-group-item-action pe-0',
+            'li-class-child' => 'list-group-item list-group-item-action',
+            'li-class-active' => 'active',
+            'a-class' => 'nav-link',
+            'allow-nesting' => false,
+        ],
+        'boxes' => [
+            'render' => false,
+        ],
+    ]
+); ?>
+```
+
+![vertmenu1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_without_box_without_nesting.png)
 
 
 
 
 
 
-
+```php
+```
 ***
 
 
