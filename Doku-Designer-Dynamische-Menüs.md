@@ -71,7 +71,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
 
 Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich 
 
-![backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_backend1.png)
+![menu_backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_backend.png)
 
 1. Hier nun ein Beispiel eines vertikalen Menü´s mit erlaubten Boxen und verbotenen Untermenüpunkten, sowie Basis von Bootstraps "list-group" als flexible Anzeige einer Reihe von Inhalten:
 
