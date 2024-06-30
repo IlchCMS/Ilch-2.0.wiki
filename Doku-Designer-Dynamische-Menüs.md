@@ -152,6 +152,71 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     ]
 ); ?>
 ```
+![vertmenu3](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_nav_with_box_with_nesting.png)
+
+4. Jetzt ein Beispiel mit einer individuellen CSS Umsetzung:
+
+```css
+ul.mynavi * {
+    list-style: none;
+    text-decoration: none;
+}
+ul.mynavi {
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+ul.mynavi li a {
+    display: block;
+    padding: 10px 5px;
+    border-bottom: 1px dotted #aaa;
+    color: #666;
+    font-size: 16px;
+    position: relative;
+}
+ul.mynavi li a:before {
+    content: "\2606";
+    display: block;
+    float: left;
+    margin-right: 5px;
+}
+ul.mynavi li a:hover,
+ul.mynavi li.active a {
+    color: #000;
+    background: #eee;
+    border-right: 2px solid #000;
+}
+ul.mynavi li a:hover::before,
+ul.mynavi li.active a:before {
+    content: "\2605";
+}
+```
+```php
+<?=$this->getMenu
+(
+    1,
+    '<div class="card mb-3">
+        <div class="card-header">%s</div>
+        <div class="card-body">%c</div>
+    </div>', [
+        'menus' => [
+            'ul-class-root' => 'mynavi',
+            'ul-class-child' => '',
+            'li-class-root' => '',
+            'li-class-child' => '',
+            'li-class-active' => 'active',
+            'a-class' => '',
+            'allow-nesting' => true,
+        ],
+        'boxes' => [
+            'render' => true,
+        ],
+    ]
+); ?>
+```
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_nav_with_box_with_nesting.png)
 
 > Man sieht somit, dass es viele verschiedene Möglichkeiten gibt. Es müssen auch keine Bootstrap Klassen sein, es können eigene CSS Klassen definiert und ins Menü eingebunden werden. Insbesondere stellt das Nesting (Erlauben von Untermenüpunkten) und eine optisch schöne Einbindung in das Layout eine kleine Herausforderung dar.
