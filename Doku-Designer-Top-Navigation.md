@@ -1,5 +1,5 @@
 ## Top-Navigation
-Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das eigene Layout auf Basis von Ilch v.2.2 und Bootstrap 5.3 oder neuer.
+Diese Dokumentation beschreibt die Integrierung eines responsiven Topmenüs in das eigene Layout auf Basis von Ilch v.2.2 und Bootstrap 5.3 oder neuer.
 
 <details closed>
 <hr>
