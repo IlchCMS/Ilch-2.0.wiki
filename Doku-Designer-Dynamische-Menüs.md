@@ -170,7 +170,6 @@ ul.mynavi li a {
     padding: 10px 5px;
     border-bottom: 1px dotted #aaa;
     color: #666;
-    font-size: 16px;
     position: relative;
 }
 ul.mynavi li a::before {
