@@ -324,4 +324,4 @@ Mobile Ansicht / Menü aktiviert<br>
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp3.png)
 
 > [!NOTE]
-> Die Darstellung der Webseite (Menübar, CVontent und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0
+> Die Darstellung der Webseite (Menübar, Content und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0
