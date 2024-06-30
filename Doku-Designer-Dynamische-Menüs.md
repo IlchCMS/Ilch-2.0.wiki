@@ -8,7 +8,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
     <ul>
       <li><a href="#men%C3%BC-parameter">Menü Parameter / Aufbau im Quellcode</a></li>
       <li><a href="#vertikales-men%C3%BC">vertikales Menü</a></li>
-      <li><a href="#horizontales-men%C3%BC">horizontales Menü</a></li>
+      <li><a href="#responsives-vertikales-men%C3%BC">responsives vertikales Menü</a></li>
     </ul>
   </li>
 </ul>
@@ -212,7 +212,7 @@ ul.mynavi li.active a::before {
 
 > Man sieht somit, dass es viele verschiedene Möglichkeiten gibt. Es müssen auch keine Bootstrap Klassen sein, es können eigene CSS Klassen definiert und ins Menü eingebunden werden. Insbesondere stellt das Nesting (Erlauben von Untermenüpunkten) und eine optisch schöne Einbindung in das Layout eine kleine Herausforderung dar.
 
-### Horizontales Menü
+### Responsives vertikales Menü
 
 ```php
 ```
