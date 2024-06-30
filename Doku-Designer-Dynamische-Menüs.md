@@ -314,13 +314,14 @@ Damit auch auf mobilen Endgeräten das Menü geeignet dargestellt wird, ohne den
 
 </html>
 ```
-Normale Ansicht
+> Normale Ansicht
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp1.png)
 
-Mobile Ansicht / Menü geschlossen
+> Mobile Ansicht / Menü geschlossen
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp2.png)
 
-Mobile Ansicht / Menü aktiviert
+> Mobile Ansicht / Menü aktiviert
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp3.png)
 
-_Die Darstellung der Webseite (Menübar, CVontent und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0_
+> [!NOTE]
+> Die Darstellung der Webseite (Menübar, CVontent und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0
