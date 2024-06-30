@@ -7,9 +7,9 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
 <ul>
   <li><a href="#top-navigation">Top-Navigation</a>
     <ul>
-      <li><a href="#schritt-1---grundger%C3%BCst">Schritt 1 - Grundgerüst</a></li>
-      <li><a href="#schritt-2---stylen">Schritt 2 - Stylen</a></li>
-      <li><a href="#schritt-3---admincenter">Schritt 3 - Admincenter</a></li>
+      <li><a href="#topmenu">1</a></li>
+      <li><a href="#topmenu">2</a></li>
+      <li><a href="#topmenu">3</a></li>
     </ul>
   </li>
   <li><a href="#top-navigation-f%C3%BCr-mobile-navigation-hinzuf%C3%BCgen">Top-Navigation für Mobile-Navigation hinzufügen</a>
