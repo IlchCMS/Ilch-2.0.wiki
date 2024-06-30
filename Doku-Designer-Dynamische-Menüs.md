@@ -100,34 +100,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 ```
 ![vmenu1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu1.png)
 
-2. Nun das Gleiche, nur wenn man die Boxen verbietet:
-
-```php
-<?=$this->getMenu
-(
-    1,
-    '<div class="card mb-3">
-        <div class="card-header">%s</div>
-        <div class="card-body">%c</div>
-    </div>', [
-        'menus' => [
-            'ul-class-root' => 'list-group list-group-flush',
-            'ul-class-child' => 'list-group list-group-flush my-2',
-            'li-class-root' => 'list-group-item list-group-item-action pe-0',
-            'li-class-child' => 'list-group-item list-group-item-action',
-            'li-class-active' => 'active',
-            'a-class' => 'nav-link',
-            'allow-nesting' => false,
-        ],
-        'boxes' => [
-            'render' => false,
-        ],
-    ]
-); ?>
-```
-![vertmenu2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_without_box_without_nesting.png)
-
-3. Nun wenn man die Boxen und die Untermenüpunkte erlaubt:
+2. Nun das Gleiche, nur wenn man die Boxen verbietet und die Untermenüpunkte erlaubt:
 
 ```php
 <?=$this->getMenu
@@ -147,12 +120,12 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
             'allow-nesting' => true,
         ],
         'boxes' => [
-            'render' => true,
+            'render' => false,
         ],
     ]
 ); ?>
 ```
-![vertmenu3](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_list-group_with_box_with_nesting.png)
+![vmenu2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu2.png)
 
 3. Nun mal ein Beispiel auf Bootstraps Navigationskomponente "nav" mit erlaubten Boxen und Untermenüpunkten:
 
