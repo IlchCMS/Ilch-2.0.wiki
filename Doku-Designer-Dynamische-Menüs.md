@@ -152,7 +152,7 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     ]
 ); ?>
 ```
-![vertmenu3](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/vertical_menu_nav_with_box_with_nesting.png)
+![vertmenu3](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu3.png)
 
 4. Jetzt ein Beispiel mit einer individuellen CSS Umsetzung:
 
