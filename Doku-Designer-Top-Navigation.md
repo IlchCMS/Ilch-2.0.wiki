@@ -62,3 +62,31 @@ Normale Ansicht<br>
 
 Mobile Ansicht<br>
 ![topnav2mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown_mobile.png)
+
+Bootstraps "navbar" erwartet einen aktiven Klick auf den Menüpunkt um ihn zu öffnen, wenn jedoch auf der nicht mobilen Ansicht ein Öffnen per hover gewünscht ist, kann folgendes Javascript helfen:
+
+```js
+document.addEventListener("DOMContentLoaded", function() {
+    // make it as accordion for smaller screens
+    if (window.innerWidth > 992) {
+        document.querySelectorAll('.navbar .nav-item').forEach(function(everyitem) {
+            everyitem.addEventListener('mouseover', function(e) {
+                let el_link = this.querySelector('a[data-bs-toggle]');
+                if (el_link != null) {
+                    let nextEl = el_link.nextElementSibling;
+                    el_link.classList.add('show');
+                    nextEl.classList.add('show');
+                }
+            });
+            everyitem.addEventListener('mouseleave', function(e) {
+                let el_link = this.querySelector('a[data-bs-toggle]');
+                if (el_link != null) {
+                    let nextEl = el_link.nextElementSibling;
+                    el_link.classList.remove('show');
+                    nextEl.classList.remove('show');
+                }
+            });
+        });
+    }
+});
+```
