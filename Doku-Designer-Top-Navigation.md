@@ -22,7 +22,7 @@ Hier ein Beispiel für ein Top-Menü auf Grundlagen von Bootstraps "navbar" als 
 Die Parameter des Menüs wurden in der [Doku Designer Dynamische Menüs](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Designer-Dynamische-Men%C3%BCs) behandelt.
 
 Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
-![topnav1](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_backend.png)
+![topnav_dropdown_backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_backend.png)
 
 ```php
 <!-- top navigation -->
@@ -55,10 +55,10 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
 </nav><!-- /top navigation -->
 ```
 Normale Ansicht<br>
-![topnav2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown.png)
+![topnav_dropdown](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown.png)
 
 Mobile Ansicht<br>
-![topnav2mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown_mobile.png)
+![topnav_dropdown_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown_mobile.png)
 
 Bootstraps "navbar" erwartet einen aktiven Klick auf den Menüpunkt um ihn zu öffnen, wenn jedoch auf der nicht mobilen Ansicht ein Öffnen per hover gewünscht ist, kann folgendes Javascript helfen:
 
@@ -208,4 +208,37 @@ Insgesamt würde dann der Code des Layouts mit einem responsiven Dropdown-Topmen
 ### Top Navigation mit Menülinks
 
 Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
-![topnav2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_backend2.png)
+![topnav_link_backend](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_backend2.png)
+
+```php
+<!-- top navigation -->
+<nav id="navigation" class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="<?=$this->getUrl() ?>">Logo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <?=$this->getMenu(
+                1, 
+                '%s %c', [
+                    'menus' => [
+                        'ul-class-root'  => 'navbar-nav ms-auto',
+                        'li-class-root'  => 'nav-item',
+                        'a-class'        => 'nav-link',
+                        'allow-nesting' => false
+                    ],
+                    'boxes' => [
+                        'render' => false
+                    ],
+                ]
+            ); ?>
+        </div>
+    </div>
+</nav><!-- /top navigation -->
+```
+Normale Ansicht<br>
+![topnav2_link](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link.png)
+
+Mobile Ansicht<br>
+![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_mobile.png)
