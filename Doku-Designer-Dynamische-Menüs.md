@@ -177,7 +177,7 @@ ul.mynavi li a {
     font-size: 16px;
     position: relative;
 }
-ul.mynavi li a:before {
+ul.mynavi li a::before {
     content: "\2606";
     display: block;
     float: left;
@@ -190,7 +190,7 @@ ul.mynavi li.active a {
     border-right: 2px solid #000;
 }
 ul.mynavi li a:hover::before,
-ul.mynavi li.active a:before {
+ul.mynavi li.active a::before {
     content: "\2605";
 }
 ```
