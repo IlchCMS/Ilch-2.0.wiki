@@ -361,3 +361,7 @@ Normale Ansicht<br>
 Mobile Ansicht<br>
 ![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_css_mobile.png)
 ![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_css_mobile2.png)
+
+> [!NOTE]
+> Die Darstellung der Webseite (Menübar, Content und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0
+> Beispiele von Layouts in Bezug auf Aufbau und mit verschiedenen Menüs findet ihr hier: [Basic Layouts für ilchCore 2.2 und Bootstrap 5.3](https://github.com/IlchCMS/Ilch-2.0/wiki/Basic-Layouts-f%C3%BCr-IlchCore-v.2.2-und-Bootstrap-v.5.3)
