@@ -214,6 +214,110 @@ ul.mynavi li.active a::before {
 
 ### Responsives vertikales Menü
 
+Damit auch auf mobilen Endgeräten das Menü geeignet dargestellt wird, ohne den Content bzw. den Inhalt der Webseite nachteilig zu beeinflussen, wird hier eine Möglichkeit aufgezeigt, die das vertikale Seitenmenü je nach Darstellungsgröße in eine versteckte Navigations-Seitenleiste verschiebt.
+
 ```php
+<?php /** @var $this \Ilch\Layout\Frontend */ ?><!doctype html>
+<html lang="de">
+
+<head>
+    <!-- required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- required ilch header -->
+    <?=$this->getHeader() ?>
+    <!-- bootstrap css -->
+    <link href="<?=$this->getVendorUrl('twbs/bootstrap/dist/css/bootstrap.min.css') ?>" rel="stylesheet">
+    <!-- layout css -->
+    <link href="<?=$this->getLayoutUrl('style.css') ?>" rel="stylesheet">
+    <?=$this->getCustomCSS() ?>
+    <!-- bootstrap javascript -->
+    <script src="<?=$this->getVendorUrl('twbs/bootstrap/dist/js/bootstrap.bundle.min.js') ?>"></script>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- site -->
+    <div id="site" class="wrapper flex-grow-1">
+
+        <!-- mobile navigation -->
+        <nav id="navigation" class="navbar d-block d-lg-none navbar-expand-lg bg-dark navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="<?=$this->getUrl() ?>">Titel der Seite</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Navigation</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1">
+                            <?=$this->getMenu(
+                                1,
+                                '<div class="card mb-3" data-bs-theme="dark">
+                                    <div class="card-header">%s</div>
+                                    <div class="card-body">%c</div>
+                                </div>'
+                            ) ?>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav><!-- /mobile navigation -->
+
+        <!-- header -->
+        <div id="header" class="py-5 text-center">
+            <h2>HEADER</h2>
+        </div>
+
+        <!-- main -->
+        <div id="main" class="container pt-3">
+            <div class="row">
+            
+                <!-- left sidebar -->
+                <div class="d-none d-lg-block col-lg-3">
+                    <?=$this->getMenu(
+                        1,
+                        '<div class="card mb-3">
+                            <div class="card-header">%s</div>
+                            <div class="card-body">%c</div>
+                        </div>'
+                    ) ?>
+                </div><!-- /sidebar -->
+                
+                <!-- content -->
+                <div class="col-12 col-lg-9">
+                    <div class="card">
+                        <div class="card-body">
+                            <!-- breadcrumb -->
+                            <?=$this->getHmenu() ?>
+                            <?=$this->getContent() ?>
+                        </div>
+                    </div>
+                </div><!-- /content -->
+                
+            </div>
+        </div><!-- /main -->
+
+    </div><!-- /site -->
+
+    <!-- footer -->
+    <div id="footer" class="py-5 text-center">
+        <h2>FOOTER</h2>
+    </div><!-- /footer -->
+    
+    <!-- required ilch footer -->
+    <?=$this->getFooter() ?>
+</body>
+
+</html>
 ```
+Normale Ansicht
+![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp1.png)
+Mobile Ansicht / Menü geschlossen
+![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp2.png)
+Mobile Ansicht / Menü aktiviert
+![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp3.png)
 
