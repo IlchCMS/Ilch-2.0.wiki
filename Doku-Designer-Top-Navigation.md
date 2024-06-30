@@ -155,9 +155,6 @@ Insgesamt würde dann der Code des Layouts mit einem responsiven Dropdown-Topmen
                             </li>', [
                                 'menus' => [
                                     'ul-class-root'  => 'dropdown-menu dropdown-menu-dark',
-                                    'ul-class-child' => '',
-                                    'li-class-root'  => '',
-                                    'li-class-child' => '',
                                     'a-class'        => 'dropdown-item',
                                     'allow-nesting' => false
                                 ],
@@ -210,3 +207,5 @@ Insgesamt würde dann der Code des Layouts mit einem responsiven Dropdown-Topmen
 
 ### Top Navigation mit Menülinks
 
+Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
+![topnav2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_backend2.png)
