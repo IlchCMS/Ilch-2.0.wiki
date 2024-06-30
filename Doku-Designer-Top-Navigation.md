@@ -9,7 +9,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
     <ul>
       <li><a href="#top-navigation-mit-dropdown">Top Navigation mit Dropdown</a></li>
       <li><a href="#top-navigation-mit-men%C3%BClinks">Top Navigation mit Menülinks</a></li>
-      <li><a href="#topmenu">3</a></li>
+      <li><a href="#topmenu">Top Navigation mit Menülinks eigener Style</a></li>
     </ul>
   </li>
 </ul>
@@ -242,3 +242,5 @@ Normale Ansicht<br>
 
 Mobile Ansicht<br>
 ![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_mobile.png)
+
+### Top Navigation mit Menülinks eigener Style
