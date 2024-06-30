@@ -8,7 +8,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
   <li><a href="#top-navigation">Top-Navigation</a>
     <ul>
       <li><a href="#top-navigation-mit-dropdown">Top Navigation mit Dropdown</a></li>
-      <li><a href="#top-navigation-mit-menulinks">Top Navigation mit Menülinks</a></li>
+      <li><a href="#top-navigation-mit-men%C3%BClinks">Top Navigation mit Menülinks</a></li>
       <li><a href="#topmenu">3</a></li>
     </ul>
   </li>
