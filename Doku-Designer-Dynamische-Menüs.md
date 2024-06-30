@@ -162,8 +162,6 @@ ul.mynavi * {
     text-decoration: none;
 }
 ul.mynavi {
-    list-style: none;
-    text-decoration: none;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
