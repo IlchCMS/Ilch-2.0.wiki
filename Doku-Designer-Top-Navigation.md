@@ -57,4 +57,8 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     </div>
 </nav><!-- /top navigation -->
 ```
+Normale Ansicht<br>
 ![topnav2](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown.png)
+
+Mobile Ansicht<br>
+![topnav2mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_dropdown_mobile.png)
