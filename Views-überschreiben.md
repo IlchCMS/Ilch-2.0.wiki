@@ -110,7 +110,7 @@ Mit der Entfernung folgenden Codes aus der **archive/index.php** des Layout-View
 > <?php if ($article->getAuthorId() != ''): ?>
 >     <?php $user = $userMapper->getUserById($article->getAuthorId()); ?>
 >     <?php if ($user != ''): ?>
->         <i class="fa fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $user->getId()]) ?>"><?=$this->escape($user->getName()) ?></a>&nbsp;&nbsp;
+>         <i class="fa-solid fa-user" title="<?=$this->getTrans('author') ?>"></i> <a href="<?=$this->getUrl(['module' => 'user', 'controller' => 'profil', 'action' => 'index', 'user' => $user->getId()]) ?>"><?=$this->escape($user->getName()) ?></a>&nbsp;&nbsp;
 >     <?php endif; ?>
 > <?php endif; ?>
 > ```
