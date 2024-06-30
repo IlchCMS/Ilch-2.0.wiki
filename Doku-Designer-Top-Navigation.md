@@ -34,21 +34,21 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
         </button>
         <div class="collapse navbar-collapse" id="collapsibleNavbar">
             <ul class="navbar-nav ms-auto">
-                    <?=$this->getMenu(
-                        1, 
-                        '<li class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" title="%s">%s</a>%c
-                        </li>', [
-                            'menus' => [
-                                'ul-class-root'  => 'dropdown-menu dropdown-menu-dark',
-                                'a-class'        => 'dropdown-item',
-                                'allow-nesting' => false
-                            ],
-                            'boxes' => [
-                                'render' => false
-                            ],
-                        ]
-                    ); ?>
+                <?=$this->getMenu(
+                    1, 
+                    '<li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" title="%s">%s</a>%c
+                    </li>', [
+                        'menus' => [
+                            'ul-class-root'  => 'dropdown-menu dropdown-menu-dark',
+                            'a-class'        => 'dropdown-item',
+                            'allow-nesting' => false
+                        ],
+                        'boxes' => [
+                            'render' => false
+                        ],
+                    ]
+                ); ?>
             </ul>
         </div>
     </div>
