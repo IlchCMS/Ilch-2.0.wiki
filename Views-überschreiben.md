@@ -62,13 +62,13 @@ Es werden nun am **`Gästebuch-Modul „application/modules/guestbook/“`** und
 
 Nun kann im Code der index.php des Views im Layout der Link mit einer CSS Klasse versehen werden:
 > ```php
-> <div class="pull-right">
+> <div class="float-end">
 >     <a href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
 > </div>
 > ```
 z.B. mit der Klasse **class="guestbook_newentry"**
 > ```php
-> <div class="pull-right">
+> <div class="float-end">
 >     <a class="guestbook_newentry" href="<?=$this->getUrl(['action' => 'newentry']) ?>"><?=$this->getTrans('entry') ?></a>
 > </div>
 > ```
