@@ -314,13 +314,13 @@ Damit auch auf mobilen Endgeräten das Menü geeignet dargestellt wird, ohne den
 
 </html>
 ```
-> Normale Ansicht
+> Normale Ansicht<br>
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp1.png)
 
-> Mobile Ansicht / Menü geschlossen
+> Mobile Ansicht / Menü geschlossen<br>
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp2.png)
 
-> Mobile Ansicht / Menü aktiviert
+> Mobile Ansicht / Menü aktiviert<br>
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp3.png)
 
 > [!NOTE]
