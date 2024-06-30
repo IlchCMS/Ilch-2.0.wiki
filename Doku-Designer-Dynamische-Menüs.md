@@ -139,10 +139,8 @@ Zuerst zum Vergleich die Menüeinstellung im Backend / Adminbereich
     </div>', [
         'menus' => [
             'ul-class-root' => 'nav nav-pills flex-column',
-            'ul-class-child' => '',
             'li-class-root' => 'nav-item',
             'li-class-child' => 'nav-item',
-            'li-class-active' => '',
             'a-class' => 'nav-link',
             'allow-nesting' => true,
         ],
@@ -202,11 +200,7 @@ ul.mynavi li.active a::before {
     </div>', [
         'menus' => [
             'ul-class-root' => 'mynavi',
-            'ul-class-child' => '',
-            'li-class-root' => '',
-            'li-class-child' => '',
             'li-class-active' => 'active',
-            'a-class' => '',
             'allow-nesting' => true,
         ],
         'boxes' => [
