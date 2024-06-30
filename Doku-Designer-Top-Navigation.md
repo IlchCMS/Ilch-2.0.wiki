@@ -9,7 +9,7 @@ Diese Dokumentation beschreibt die Integrierung eines dynamischen Menüs in das 
     <ul>
       <li><a href="#top-navigation-mit-dropdown">Top Navigation mit Dropdown</a></li>
       <li><a href="#top-navigation-mit-men%C3%BClinks">Top Navigation mit Menülinks</a></li>
-      <li><a href="#topmenu">Top Navigation mit Menülinks eigener Style</a></li>
+      <li><a href="#top-navigation-mit-men%C3%BClinks-eigener-style">Top Navigation mit Menülinks eigener Style</a></li>
     </ul>
   </li>
 </ul>
@@ -244,3 +244,120 @@ Mobile Ansicht<br>
 ![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_mobile.png)
 
 ### Top Navigation mit Menülinks eigener Style
+
+Nun ein Beispiel eines Topmenüs mit Links mit einer individuellen CSS Umsetzung:
+
+```php
+<!-- top navigation -->
+<nav id="navigation">
+    <input type="checkbox" id="check">
+    <label for="check" class="check-btn">
+        <i class="fa-solid fa-bars"></i>
+    </label>
+    <label class="logo">Logo</label>
+        <?=$this->getMenu(
+            1, 
+            '%c', [
+                'menus' => [
+                    'li-class-active' => 'active',
+                    'allow-nesting' => false
+                ],
+                'boxes' => [
+                    'render' => false
+                ],
+            ]
+        ); ?>
+</nav><!-- /top navigation -->
+```
+```css
+nav#navigation {
+    background: #0082e6;
+    height: 80px;
+    width: 100%;
+}
+nav#navigation label.logo {
+    color: #fff;
+    font-size: 35px;
+    line-height: 80px;
+    font-weight: 600;
+    cursor: pointer;
+    float: left;
+    width: 200px;
+    padding: 0 30px;
+    margin-right: 10px;
+}
+nav#navigation ul {
+    margin-left: 210px;
+    margin-right: 20px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    color: #fff;
+}
+nav#navigation ul li {
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+nav#navigation ul li a {
+    color: #fff;
+    padding: 10px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+nav#navigation li.active a,
+nav#navigation a:hover {
+    background: #1b9bff;
+    transition: .5s;
+}
+nav#navigation .check-btn {
+    color: #fff;
+    font-size: 30px;
+    float: right;
+    line-height: 80px;
+    margin-right: 30px;
+    cursor: pointer;
+    display: none;
+}
+nav#navigation #check {
+    display: none;
+}
+@media (max-width: 992px) {
+    nav#navigation .check-btn {
+        display: block;
+    }
+    nav#navigation ul {
+        position: fixed;
+        height: 100vh;
+        width: 100%;
+        background: #2c3e50;
+        top: 80px;
+        left: -100%;
+        text-align: center;
+        transition: all .5s;
+        z-index: 1000;
+        margin: 0;
+    }
+    nav#navigation ul li {
+        display: block;
+        margin: 30px 0;
+        line-height: 30px;
+    }
+    nav#navigation ul li a {
+        font-size: 20px;
+    }
+    nav#navigation #check:checked ~ ul {
+        left: 0;
+    }
+}
+```
+
+Das Ergebnis sieht dann so aus:
+
+Normale Ansicht<br>
+![topnav2_link](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_css.png)
+
+Mobile Ansicht<br>
+![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_css_mobile.png)
+![topnav2_link_mobile](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/topnav/topnav_frontend_link_css_mobile2.png)
