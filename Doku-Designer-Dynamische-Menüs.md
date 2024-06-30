@@ -324,4 +324,4 @@ Mobile Ansicht / Menü aktiviert<br>
 ![vertmenu4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/dynmenu/frontend_vmenu_resp3.png)
 
 > [!NOTE]
-> Die Darstellung der Webseite (Menübar, Content und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0
+> Die Darstellung der Webseite (Menübar, Content und responsives Menü) erfolgen auf dem Grid System und Display Property von Bootstrap 5.0. Beispiele von Layouts in Bezug auf Aufbau und mit verschiedenen Menüs findet ihr hier: [Basic Layouts für ilchCore 2.2 und Bootstrap 5.3](https://github.com/IlchCMS/Ilch-2.0/wiki/Basic-Layouts-f%C3%BCr-IlchCore-v.2.2-und-Bootstrap-v.5.3)
