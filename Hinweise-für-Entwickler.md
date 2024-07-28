@@ -1,17 +1,15 @@
-## Hinweise für Entwickler
+# Hinweise für Entwickler
+
+## Zukünfig
+
+### Unterstützung von PHP 7.4
+Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
+
+### Unterstützung von PHP 8.0
+Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
+
+## Abgeschlossen
 <details closed>
-<hr>
-<summary><u>Inhaltsverzeichnis<u></summary>
-<ul>
-  <li><a href="#wechsel-zu-ckeditor-5">Wechsel zu CKEditor 5</a></li>
-  <li><a href="#wechsel-zu-bootstrap-5">Wechsel zu Bootstrap 5</a></li>
-  <li><a href="#unterst%C3%BCtzung-von-php-73">Unterstützung von PHP 7.3</a></li>
-  <li><a href="#unterst%C3%BCtzung-von-php-74">Unterstützung von PHP 7.4</a></li>
-  <li><a href="#jbbcode-wird-entfernt">JBBCode wird entfernt</a></li>
-  <li><a href="#bootstrap-datetimepicker-wird-entfernt">bootstrap-datetimepicker wird entfernt</a></li>
-</ul>
-<hr>
-</details>
 
 ### Wechsel zu CKEditor 5 (Ilch 2.2.0)
 Der Typ "ckeditorbbcode" bei den erweiterten Layout Einstellungen ist veraltet. Es wird empfohlen "ckeditorhtml" (seit Ilch 2.1.32 vorhanden) oder "ckeditorhtmlfrontend" (seit Ilch 2.1.52) zu nutzen. Siehe auch die Dokumentation zu den erweiterten Layout Einstellungen: [Erweiterte Layout Einstellungen (settings Array)](https://github.com/IlchCMS/Ilch-2.0/wiki/Erweiterte-Layout-Einstellungen-(settings-Array))
@@ -23,18 +21,11 @@ Der Hintergrund dieser Änderungen ist, dass auf einen Wechsel zu CKEditor 5 hin
 ### Wechsel zu Bootstrap 5 (Ilch 2.2.0)
 Es wird auf einen Wechsel zu Bootstrap 5 hingearbeitet. Der Wechsel ist mit Ilch 2.2.0 geplant.
 
-### Unterstützung von PHP 7.3
+### Unterstützung von PHP 7.3 (Ilch 2.2.2)
 Die Unterstützung von Ilch unter PHP 7.3 wird zum Juli 2024 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 
-### Unterstützung von PHP 7.4
-Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
-
-### Unterstützung von PHP 8.0
-Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
-
-### JBBCode wird entfernt
+### JBBCode wird entfernt (Ilch 2.2.2)
 Es ist geplant nach der Entfernung von CKEditor 4 auch JBBCode zu entfernen. Dies betrifft auch die "getHtmlFromBbcode"-Funktion.
-Hier liegt noch kein Zeitplan vor.
 
 ### bootstrap-datetimepicker wird entfernt (Ilch 2.2.0)
 Es ist geplant mit dem Wechsel zu Bootstrap 5 den bootstrap-datetimepicker zu entfernen. Als Nachfolger wurde "Tempus Dominus" eingebunden. Siehe https://getdatepicker.com
@@ -51,3 +42,4 @@ https://getbootstrap.com/docs/5.3/components/progress/
 jscolor wird mit dem Wechsel zu Bootstrap 5 auf Version 2.5.2 aktualisiert. Falls Sie jscolor nutzen sind einige kleinere Anpassungen nötig.
 https://jscolor.com/docs/#doc-install-add-data-jscolor
 https://jscolor.com/docs/#doc-accessing-instances
+</details>
