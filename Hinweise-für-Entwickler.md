@@ -9,7 +9,7 @@ Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 
 Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 
 ## Abgeschlossen
-<details closed>
+<details open>
 
 ### Wechsel zu CKEditor 5 (Ilch 2.2.0)
 Der Typ "ckeditorbbcode" bei den erweiterten Layout Einstellungen ist veraltet. Es wird empfohlen "ckeditorhtml" (seit Ilch 2.1.32 vorhanden) oder "ckeditorhtmlfrontend" (seit Ilch 2.1.52) zu nutzen. Siehe auch die Dokumentation zu den erweiterten Layout Einstellungen: [Erweiterte Layout Einstellungen (settings Array)](https://github.com/IlchCMS/Ilch-2.0/wiki/Erweiterte-Layout-Einstellungen-(settings-Array))
