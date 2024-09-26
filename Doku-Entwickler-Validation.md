@@ -27,23 +27,23 @@
           </li>
           <li><a href="#domain">Domain</a>
             <ul>
-              <li><a href="#fehlermeldungen-13">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-2">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#email">Email</a>
             <ul>
               <li><a href="#aufbau">Aufbau</a></li>
-              <li><a href="#fehlermeldungen-2">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-3">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#exists">Exists</a>
             <ul>
-              <li><a href="#fehlermeldungen-3">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-4">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#integer">Integer</a>
             <ul>
-              <li><a href="#fehlermeldungen-4">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-5">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#max">Max</a>
@@ -51,7 +51,7 @@
               <li><a href="#numerische-werte">Numerische Werte</a></li>
               <li><a href="#arrays">Arrays</a></li>
               <li><a href="#zeichenketten">Zeichenketten</a></li>
-              <li><a href="#fehlermeldungen-5">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-6">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#min">Min</a>
@@ -59,22 +59,22 @@
               <li><a href="#numerische-werte-1">Numerische Werte</a></li>
               <li><a href="#arrays-1">Arrays</a></li>
               <li><a href="#zeichenketten-1">Zeichenketten</a></li>
-              <li><a href="#fehlermeldungen-6">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-7">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#numeric">Numeric</a>
             <ul>
-              <li><a href="#fehlermeldungen-7">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-8">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#required">Required</a>
             <ul>
-              <li><a href="#fehlermeldungen-8">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-9">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#same">Same</a>
             <ul>
-              <li><a href="#fehlermeldungen-9">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-10">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#size">Size</a>
@@ -82,19 +82,19 @@
               <li><a href="#numerische-werte-2">Numerische Werte</a></li>
               <li><a href="#arrays-2">Arrays</a></li>
               <li><a href="#zeichenketten-2">Zeichenketten</a></li>
-              <li><a href="#fehlermeldungen-10">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-11">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#unique">Unique</a>
             <ul>
               <li><a href="#andere-spalte-in-der-datenbank">Andere Spalte in der Datenbank</a></li>
               <li><a href="#einen-datensatz-von-der-%C3%9Cberpr%C3%BCfung-ausnehmen">Einen Datensatz von der Überprüfung ausnehmen</a></li>
-              <li><a href="#fehlermeldungen-11">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-12">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#url">Url</a>
             <ul>
-              <li><a href="#fehlermeldungen-12">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-13">Fehlermeldungen</a></li>
             </ul>
           </li>
         </ul>
@@ -206,6 +206,7 @@ Diese Method gibt einen booleschen Wert zurück. Als Parameter wird der Name ein
 Aktuell sind die folgenden Validatoren vorhanden:
 * captcha
 * date
+* domain
 * email
 * exists
 * integer
