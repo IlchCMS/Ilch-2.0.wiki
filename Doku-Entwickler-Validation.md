@@ -25,6 +25,11 @@
               <li><a href="#fehlermeldungen-1">Fehlermeldungen</a></li>
             </ul>
           </li>
+          <li><a href="#domain">Domain</a>
+            <ul>
+              <li><a href="#fehlermeldungen-13">Fehlermeldungen</a></li>
+            </ul>
+          </li>
           <li><a href="#email">Email</a>
             <ul>
               <li><a href="#aufbau">Aufbau</a></li>
@@ -257,6 +262,33 @@ $validation = Validation::create($this->getRequest()->getPost(), [
 ```
 ##### Fehlermeldungen
 * `validation.errors.date.mustBeDate`
+
+#### Domain
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'domain' => 'domain',
+]);
+
+// ...
+```
+Dieser Validator prüft, ob es sich um eine gültige Domain handelt.
+
+Standardmäßig wird auf eine gültige Domain geprüft. Auf Wunsch kann geprüft werden, ob die Domain auch ein gültiger Hostname ist.
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'domain' => 'domain,hostname',
+]);
+
+// ...
+```
+##### Fehlermeldungen
+* `validation.errors.domain.noValidDomain`
 
 #### Email
 ```php
