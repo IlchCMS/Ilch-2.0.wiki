@@ -12,9 +12,9 @@ Ilch enthält seit Version 2.0 eine Update-Funktion für die Module, Layouts und
 
 Die erste Anlaufstelle ist die Startseite des Admincenters. Hier wird direkt angezeigt ob die neueste Version von Ilch installiert ist. Falls ein Update verfügbar ist, kommt man von hier aus mit einem Mausklick zur Update-Funktion von Ilch.
 
-![admincenter](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/aktuell/admincenter-startpage-update.png)
+![admincenter](https://github.com/user-attachments/assets/f743580b-8fd4-40e8-ab30-494750c5697a)
 
-![updater](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/aktuell/ilchUpdater.png)
+![img_3388](https://github.com/user-attachments/assets/d7d129ab-a3df-4de9-a292-61a3093b62f9)
 
 Wenn Sie länger keine Ilch-Updates installiert haben, können nach dem Update noch weitere Updates verfügbar sein.
 Sie werden dann wie oben abgebildet auf der Admincenter Startseite oder beim erneuten Aufruf der Update-Funktion auf eventuelle weitere Updates hingewiesen.
