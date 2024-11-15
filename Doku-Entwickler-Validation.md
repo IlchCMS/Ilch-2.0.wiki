@@ -85,16 +85,21 @@
               <li><a href="#fehlermeldungen-11">Fehlermeldungen</a></li>
             </ul>
           </li>
+          <li><a href="#timezone">Timezone</a>
+            <ul>
+              <li><a href="#fehlermeldungen-12">Fehlermeldungen</a></li>
+            </ul>
+          </li>
           <li><a href="#unique">Unique</a>
             <ul>
               <li><a href="#andere-spalte-in-der-datenbank">Andere Spalte in der Datenbank</a></li>
               <li><a href="#einen-datensatz-von-der-%C3%9Cberpr%C3%BCfung-ausnehmen">Einen Datensatz von der Überprüfung ausnehmen</a></li>
-              <li><a href="#fehlermeldungen-12">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-13">Fehlermeldungen</a></li>
             </ul>
           </li>
           <li><a href="#url">Url</a>
             <ul>
-              <li><a href="#fehlermeldungen-13">Fehlermeldungen</a></li>
+              <li><a href="#fehlermeldungen-14">Fehlermeldungen</a></li>
             </ul>
           </li>
         </ul>
@@ -541,6 +546,33 @@ Soll es sich bei dem Inhalt um eine Zeichenkette handeln, so sollte der Validati
 * `validation.errors.size.numeric`
 * `validation.errors.size.array`
 * `validation.errors.size.string`
+
+#### Timezone
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'timezone' => 'timezone',
+]);
+
+// ...
+```
+Dieser Validator prüft, ob es sich um eine gültige Zeitzone handelt.
+
+Standardmäßig wird auf eine aktuell gültige Zeitzone geprüft. Auf Wunsch können aus Gründen der Abwärtskompatibilität auch inzwischen nicht mehr gültige Zeitzonen akzeptiert werden.
+```php
+<?php
+// ...
+
+$validation = Validation::create($this->getRequest()->getPost(), [
+    'timezone' => 'timezone,backwardsCompatible',
+]);
+
+// ...
+```
+##### Fehlermeldungen
+* `validation.errors.timezone.notAValidTimezone`
 
 #### Unique
 ```php
