@@ -288,7 +288,7 @@ Standardmäßig wird auf eine gültige Domain geprüft. Auf Wunsch kann geprüft
 // ...
 
 $validation = Validation::create($this->getRequest()->getPost(), [
-    'domain' => 'domain,hostname',
+    'domain' => 'domain:hostname',
 ]);
 
 // ...
