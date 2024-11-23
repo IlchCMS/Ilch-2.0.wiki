@@ -221,6 +221,7 @@ Aktuell sind die folgenden Validatoren vorhanden:
 * required
 * same
 * size
+* timezone
 * unique
 * url
 
