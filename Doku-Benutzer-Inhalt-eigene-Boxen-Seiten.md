@@ -18,6 +18,8 @@ Mit **Ilch 2.1.52** wurde von BBCode zu HTML auch im Frontend gewechselt. Die Ei
 
 Mit **Ilch 2.2.4** wurde eine Konfigurationsmöglichkeit für die Domain eingeführt. Sofern Sie bei der Installation von Ilch oder nachträglich ihre Domain gesetzt haben, wird diese als sicher angesehen. Über diese Domain eingebundene Medien werden dann nicht herausgefiltert.
 
+Mit **Ilch 2.2.5** wurden die Konfigurationsmöglichkeiten erweitert. Es lassen sich nun weitere Domains zur Liste sicherer Domains hinzufügen.
+
 ![disableHtmlPurifier](https://www.ilch.de/include/images/usergallery/img_2923.png)
 
 In älteren Versionen kann diese nur über eine manuelle Änderung in der Datenbank deaktiviert werden. Hierfür wäre folgende Änderung nötig: 
