@@ -20,7 +20,9 @@ Mit **Ilch 2.2.4** wurde eine Konfigurationsmöglichkeit für die Domain eingef�
 
 Mit **Ilch 2.2.5** wurden die Konfigurationsmöglichkeiten erweitert. Es lassen sich nun weitere Domains zur Liste sicherer Domains hinzufügen.
 
-![disableHtmlPurifier](https://www.ilch.de/include/images/usergallery/img_2923.png)
+![htmlpurifier-settings](https://github.com/user-attachments/assets/61f6fcde-acb1-43c0-be9e-d4bf2c76d89e)
+
+![htmlpurifier-settings-2](https://github.com/user-attachments/assets/6a5f0089-6123-48fc-8ba9-eecef484d4b2)
 
 In älteren Versionen kann diese nur über eine manuelle Änderung in der Datenbank deaktiviert werden. Hierfür wäre folgende Änderung nötig: 
 
