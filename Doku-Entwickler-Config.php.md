@@ -247,6 +247,17 @@ public $config = [
 ];
 ```
 
+### phpExtensions
+
+Benötigte PHP-Erweiterungen können vom Modul in dieser Form angegeben werden:
+```php
+public $config = [
+    'phpExtensions' => [
+        'intl'
+    ],
+];
+```
+
 ### folderRights
 
 Ein Modul, kann Pfade angeben, für welche Schreibrechte nötig sind. Die Pfade können in Form eines Arrays angegeben werden.
