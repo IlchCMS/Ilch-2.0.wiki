@@ -246,22 +246,34 @@ public $config = [
     'phpVersion' => '5.6',
 ];
 ```
+
+### folderRights
+
+Ein Modul, kann Pfade angeben, für welche Schreibrechte nötig sind. Die Pfade können in Form eines Arrays angegeben werden.
+```php
+public $config = [
+    'folderRights' => [
+        'static/upload/image'
+    ],
+];
+```
 Hier einmal eine Beispiel **config.php** vom Veranstaltungen (events) Modul.
 ```php
 public $config = [
     'key' => 'events',
-    'version' => '1.0.0',
-    'icon_small' => 'fa-ticket',
+    'version' => '1.23.5',
+    'icon_small' => 'fa-solid fa-ticket',
     'author' => 'Veldscholten, Kevin',
-    'link' => 'http://ilch.de',
+    'link' => 'https://ilch.de',
+    'official' => true,
     'languages' => [
         'de_DE' => [
             'name' => 'Veranstaltungen',
-            'description' => 'Hier kannst du Veranstaltungen erstellen und bearbeiten.',
+            'description' => 'Es können Veranstaltungen erstellt und bearbeitet werden. Diese können auf einer Seite oder in einer Box angezeigt werden.',
         ],
         'en_EN' => [
             'name' => 'Events',
-            'description' => 'Here you can add and change events.',
+            'description' => 'You can add or modify events. These events can be shown on a page or inside a box.',
         ],
     ],
     'boxes' => [
@@ -274,8 +286,11 @@ public $config = [
             ]
         ]
     ],
-    'ilchCore' => '2.0.0',
-    'phpVersion' => '5.6'
+    'ilchCore' => '2.2.0',
+    'phpVersion' => '7.3',
+    'folderRights' => [
+        'static/upload/image'
+    ]
 ];
 ```
 
