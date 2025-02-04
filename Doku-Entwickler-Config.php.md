@@ -25,6 +25,8 @@
           <li><a href="#hide_menu">hide_menu</a></li>
           <li><a href="#ilchcore">ilchCore</a></li>
           <li><a href="#phpversion">phpVersion</a></li>
+          <li><a href="#phpextensions">phpExtensions</a></li>
+          <li><a href="#folderrights">folderRights</a></li>
         </ul>
       </li>
       <li><a href="#install-funktion">install Funktion</a></li>
