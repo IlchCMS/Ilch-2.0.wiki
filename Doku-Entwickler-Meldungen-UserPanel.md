@@ -34,14 +34,13 @@ Auf der Startseite im Benutzer-Panel werden Meldungen angezeigt, die über diese
 ### Hinzufügen einer Meldung
 Es können wie folgt Meldungen eingetragen werden:
 ```php
-$notification = new AdminNotificationModel();
-$adminNotificationsMapper = new AdminNotificationsMapper();
+$notificationsMapper = new NotificationsMapper();
+$notificationModel = new NotificationModel();
 
-$notification->setModule('away');
-$notification->setMessage('Testmessage3');
-$notification->setURL('http://www.google.de');
-$notification->setType('awayAdminNewEntry');
-$adminNotificationsMapper->addNotification($notification);
+$notificationModel->setModule('awards');
+$notificationModel->setMessage('awardReceived');
+$notificationModel->setURL('http://www.google.de');
+$notificationModels[] = $notificationModel;
 ```
 
 Der Funktion addNotification() wird ein NotificationModel übergeben, in dem Werte für "Module", "Message", "URL" und "Type" gesetzt wurden. "Module" dient der Zuordnung einer Meldung zu einem Modul. "URL" bietet sich an um z.B. eine bestimmten Seite des Moduls zu verlinken. "Type" kann genutzt werden um die Meldung als eine eines bestimmten Typs kenntlich zu machen. Beim erstmaligen Aufruf von addNotification() bekommt das Modul automatisch die Erlaubnis Meldungen einzutragen.
