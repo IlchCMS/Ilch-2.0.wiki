@@ -40,6 +40,7 @@ $notificationModel = new NotificationModel();
 $notificationModel->setModule('awards');
 $notificationModel->setMessage('awardReceived');
 $notificationModel->setURL('http://www.google.de');
+$notificationModel->setType('awardReceived');
 $notificationModels[] = $notificationModel;
 ```
 
