@@ -8,12 +8,6 @@ Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 
 ### Unterstützung von PHP 8.0
 Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 
-### sliptree/bootstrap-tokenfield wird entfernt
-Wir haben mit Ilch 2.2.4 die Nutzung von sliptree/bootstrap-tokenfield durch Choices ersetzt. Nach einer Übergangsfrist wird sliptree/bootstrap-tokenfield aus Ilch entfernt. Siehe: https://github.com/Choices-js/Choices
-
-### harvesthq/chosen wird entfernt
-Wir haben mit Ilch 2.2.4 die Nutzung von harvesthq/chosen durch Choices ersetzt. Nach einer Übergangsfrist wird harvesthq/chosen aus Ilch entfernt. Siehe: https://github.com/Choices-js/Choices
-
 ## Abgeschlossen
 <details open>
 
@@ -48,4 +42,10 @@ https://getbootstrap.com/docs/5.3/components/progress/
 jscolor wird mit dem Wechsel zu Bootstrap 5 auf Version 2.5.2 aktualisiert. Falls Sie jscolor nutzen sind einige kleinere Anpassungen nötig.
 https://jscolor.com/docs/#doc-install-add-data-jscolor
 https://jscolor.com/docs/#doc-accessing-instances
+
+### sliptree/bootstrap-tokenfield wird entfernt (Ilch 2.2.9)
+Wir haben mit Ilch 2.2.4 die Nutzung von sliptree/bootstrap-tokenfield durch Choices ersetzt. Nach einer Übergangsfrist wird sliptree/bootstrap-tokenfield aus Ilch entfernt. Siehe: https://github.com/Choices-js/Choices
+
+### harvesthq/chosen wird entfernt (Ilch 2.2.9)
+Wir haben mit Ilch 2.2.4 die Nutzung von harvesthq/chosen durch Choices ersetzt. Nach einer Übergangsfrist wird harvesthq/chosen aus Ilch entfernt. Siehe: https://github.com/Choices-js/Choices
 </details>
