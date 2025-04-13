@@ -21,38 +21,47 @@
 ### System
 1. Artikel
 2. Benutzer
-3. Boxen
-4. Cookieconsent
-5. Datenschutz
-6. Impressum
-7. Kommentar
-8. Kontakt
-9. Medien
-10. Seiten
-11. Statistik
+3. Cookieconsent
+4. Datenschutz
+5. Impressum
+6. Kommentar
+7. Kontakt
+8. Medien
+9. Statistik
 
 ### Variable
-1. Awards
-2. Awaylist
-3. Birthday
+1. Abwesenheit
+2. Auszeichnungen
+3. BBCode-Konvertierung
 4. Downloads
-5. Events
-6. FAQ
-7. Forum
-8. Gallery
-9. Gästebuch
-10. History
+5. F.A.Q.
+6. Forum
+7. Galerie
+8. Geburtstag
+9. Geschichte
+10. Gästebuch
 11. Jobs
-12. Kasse
-13. Links
-14. Link Us
-15. Newsletter
-16. Partner
-17. Rules
-18. Shoutbox
-19. Team
-20. Training
-21. Umfragen / Vote
+12. Kalender
+13. Kasse
+14. Kasse INTL
+15. Link Us
+16. Links
+17. Membermap
+18. Newsletter
+19. Partner
+20. Radio Hörer Charts
+21. Regeln
+22. Shop
+23. Shoutbox
+24. Social-Bar
+25. Spieleliste
+26. Team
+27. Teams
+28. Tickets
+29. Training
+30. Umfrage
+31. Veranstaltungen
+32. War
 
 ***
 
@@ -60,9 +69,3 @@
 ***
 
 ### In Planung
-1. Bilderbox (Slider)
-2. Live Ticker
-3. Suche
-4. Ticket
-5. Toplist
-6. Mitglieder Map
