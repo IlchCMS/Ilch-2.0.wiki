@@ -29,7 +29,7 @@
 8. Medien
 9. Statistik
 
-### Variable
+### Optional
 1. Abwesenheit
 2. Auszeichnungen
 3. BBCode-Konvertierung
