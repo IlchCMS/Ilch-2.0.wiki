@@ -146,7 +146,7 @@ public $config = [
 Wenn du dein **author** Namen verlinken möchtest, kannst du es durch das angeben von **link** machen.
 ```php
 public $config = [
-    'link' => 'http://ilch.de',
+    'link' => 'https://ilch.de',
 ];
 ```
 
@@ -175,7 +175,7 @@ Für die Übersetzung des Modul Namens und der Beschreibung selbst fügt man ein
 public $config = [
     'languages' => [
         'languageKey' => [
-            'name' => 'Bespiel Module',
+            'name' => 'Beispiel Module',
             'description' => 'Dieses Module ist nur ein Beispiel',
         ]
     ]
@@ -336,9 +336,9 @@ Diese Funktion wird bei der Deinstallation des Moduls aufgerufen. Sie sollte z.B
 ```php
 public function uninstall()
 {
-    $this->db()->queryMulti('DROP TABLE `[prefix]_events`;
-                             DROP TABLE `[prefix]_events_entrants`;
-                             DROP TABLE `[prefix]_events_currencies`');
+    $this->db()->queryMulti('DROP TABLE IF EXISTS `[prefix]_events`;
+                             DROP TABLE IF EXISTS `[prefix]_events_entrants`;
+                             DROP TABLE IF EXISTS `[prefix]_events_currencies`');
     $this->db()->queryMulti("DELETE FROM `[prefix]_config` WHERE `key` = 'event_boxEventLimit';
                              DELETE FROM `[prefix]_config` WHERE `key` = 'event_uploadpath';
                              DELETE FROM `[prefix]_config` WHERE `key` = 'event_height';
