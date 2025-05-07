@@ -267,6 +267,14 @@ $validation = Validation::create($this->getRequest()->getPost(), [
 
 // ...
 ```
+
+Sollten im Format Doppelpunkte sein, wie es z.B. bei Uhrzeiten der Fall sind diesem zwei umgekehrte Schrägstriche ("\") voranzustellen.
+Beispiele für gültige Formate:
+```
+d.m.Y
+Y-m-d H\\:i\\:s
+H\\:i\\:s
+```
 ##### Fehlermeldungen
 * `validation.errors.date.mustBeDate`
 
