@@ -2,7 +2,7 @@
 
 ## Zukünfig
 
-### blueimp/jquery-file-upload wird verschoben
+### blueimp/jquery-file-upload wird verschoben (Ilch 2.2.14)
 Mit Ilch 2.2.13 wurde jQuery auf Version 4.0.0 aktualisiert. Dies führte zu Problemen mit blueimp/jquery-file-upload.
 blueimp/jquery-file-upload wird mit Ilch 2.2.14 aus dem vendor-Ordner entfernt und in einer angepassten Version im static-Ordner verlegt.
 Mit dieser angepassten Version können z.B. wieder Bilder fehlerfrei im Medien-Modul hochgeladen werden. Falls Sie blueimp/jquery-file-upload z.B. in einem ihrer Module in direkter Form nutzen, müssen Sie mit Ilch 2.2.14 die Pfade/URLs anpassen.
