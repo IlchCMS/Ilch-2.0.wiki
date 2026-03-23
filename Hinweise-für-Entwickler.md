@@ -2,13 +2,6 @@
 
 ## Zukünfig
 
-### blueimp/jquery-file-upload wird verschoben (Ilch 2.2.14)
-Mit Ilch 2.2.13 wurde jQuery auf Version 4.0.0 aktualisiert. Dies führte zu Problemen mit blueimp/jquery-file-upload.
-blueimp/jquery-file-upload wird mit Ilch 2.2.14 aus dem vendor-Ordner entfernt und in einer angepassten Version im static-Ordner verlegt.
-Mit dieser angepassten Version können z.B. wieder Bilder fehlerfrei im Medien-Modul hochgeladen werden. Falls Sie blueimp/jquery-file-upload z.B. in einem ihrer Module in direkter Form nutzen, müssen Sie mit Ilch 2.2.14 die Pfade/URLs anpassen.
-
-<img width="769" height="143" alt="blueimp-jquery-file-upload-path" src="https://github.com/user-attachments/assets/3e97145e-16c8-4288-9617-0737bfceca56" />
-
 ### Unterstützung von PHP 7.4
 Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 
@@ -55,4 +48,11 @@ Wir haben mit Ilch 2.2.4 die Nutzung von sliptree/bootstrap-tokenfield durch Cho
 
 ### harvesthq/chosen wird entfernt (Ilch 2.2.9)
 Wir haben mit Ilch 2.2.4 die Nutzung von harvesthq/chosen durch Choices ersetzt. Nach einer Übergangsfrist wird harvesthq/chosen aus Ilch entfernt. Siehe: https://github.com/Choices-js/Choices
+
+### blueimp/jquery-file-upload wird verschoben (Ilch 2.2.14)
+Mit Ilch 2.2.13 wurde jQuery auf Version 4.0.0 aktualisiert. Dies führte zu Problemen mit blueimp/jquery-file-upload.
+blueimp/jquery-file-upload wird mit Ilch 2.2.14 aus dem vendor-Ordner entfernt und in einer angepassten Version im static-Ordner verlegt.
+Mit dieser angepassten Version können z.B. wieder Bilder fehlerfrei im Medien-Modul hochgeladen werden. Falls Sie blueimp/jquery-file-upload z.B. in einem ihrer Module in direkter Form nutzen, müssen Sie mit Ilch 2.2.14 die Pfade/URLs anpassen.
+
+<img width="769" height="143" alt="blueimp-jquery-file-upload-path" src="https://github.com/user-attachments/assets/3e97145e-16c8-4288-9617-0737bfceca56" />
 </details>
