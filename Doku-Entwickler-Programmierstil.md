@@ -15,6 +15,8 @@
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-12-extended-coding-style-guide.md
 * **Veraltet:** https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
 
+Siehe auch: https://github.com/IlchCMS/Ilch-2.0/blob/master/CONTRIBUTING.md
+
 ### Beispiel:
 ```php
 /**
