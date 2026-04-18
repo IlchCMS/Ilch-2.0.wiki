@@ -21,7 +21,7 @@ Erklärt anhand des ilchps-Plugins.
 >   * `npm run stylelint` - for running a tool for static analyzing CSS files.
 
 4. Bei Bedarf `npm install` ausführen, wenn z.B. das "**node_modules**"-Verzeichnis fehlt.
-5. `npm build` ausführen und die erstelle **dist/browser/index.es.js** nutzen um die entsprechende Datei im Ilch-Repository zu aktualisieren.
+5. `npm build` ausführen und die erstelle **dist/browser/index.es.js**, sowie den geänderten Code des Plugins nutzen um die entsprechenden Dateien im Ilch-Repository zu aktualisieren.
 
 Siehe auch:
 https://github.com/IlchCMS/Ilch-2.0/tree/master/static/js/ckeditor5
