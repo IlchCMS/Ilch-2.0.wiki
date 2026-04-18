@@ -4,6 +4,10 @@ https://ckeditor.com/ckeditor-5/download/#self-hosted-zip
 
 2. Aktualisieren der genutzten Dateien mit den Dateien aus der neuesten Version. Wir benötigen nur **ckeditor5.css**, **ckeditor5.js** und den **translations**-Ordner mit den ***.umd.js**-Dateien.
 
+Es sind Einträge in der **.gitignore**-Datei vorhanden, um dabei zu helfen unnötige Dateien nicht unbeabsichtigt ins Ilch-Repository zu übernehmen.
+
+Siehe auch: https://github.com/IlchCMS/Ilch-2.0/blob/master/.gitignore
+
 ### Änderungen an den custom-Plugins
 Erklärt anhand des ilchps-Plugins.
 1. `npx ckeditor5-package-generator @ilch/ckeditor5-ilchps`
@@ -24,4 +28,5 @@ Erklärt anhand des ilchps-Plugins.
 5. `npm build` ausführen und die erstelle **dist/browser/index.es.js**, sowie den geänderten Code des Plugins nutzen um die entsprechenden Dateien im Ilch-Repository zu aktualisieren.
 
 Siehe auch:
-https://github.com/IlchCMS/Ilch-2.0/tree/master/static/js/ckeditor5
+* https://github.com/IlchCMS/Ilch-2.0/tree/master/static/js/ckeditor5
+* https://github.com/IlchCMS/Ilch-2.0/blob/master/.gitignore
