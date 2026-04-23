@@ -27,6 +27,11 @@ Erklärt anhand des ilchps-Plugins.
 4. Bei Bedarf `npm install` ausführen, wenn z.B. das "**node_modules**"-Verzeichnis fehlt.
 5. `npm build` ausführen und die erstelle **dist/browser/index.es.js**, sowie den geänderten Code des Plugins nutzen um die entsprechenden Dateien im Ilch-Repository zu aktualisieren.
 
+### Emoji-Datenbank
+Die Emoji-Datenbank wird als "emoji-definitions.json" mit Ilch ausgeliefert, um diese nicht von einem CDN laden zu müssen.
+Details hierzu und ein Link zur aktuellen Version der Datei sind hier zu finden:
+https://ckeditor.com/docs/ckeditor5/latest/features/emoji.html#emoji-source
+
 Siehe auch:
 * https://github.com/IlchCMS/Ilch-2.0/tree/master/static/js/ckeditor5
 * https://github.com/IlchCMS/Ilch-2.0/blob/master/.gitignore
