@@ -8,6 +8,9 @@ Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 
 ### Unterstützung von PHP 8.0
 Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 
+### Tempus Dominus wird entfernt
+Tempus Dominus wird nicht länger gepflegt. Wir haben daher entschieden native HTML5-Datumseingaben zu nutzen. Es ist geplant nach einer Übergangszeit Tempus Dominus aus Ilch zu entfernen. Module, welche Tempus Dominus nutzen, müssen daher bis dahin angepasst werden.
+
 ## Abgeschlossen
 <details open>
 
