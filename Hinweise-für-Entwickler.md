@@ -2,12 +2,6 @@
 
 ## Zukünfig
 
-### Unterstützung von PHP 7.4
-Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
-
-### Unterstützung von PHP 8.0
-Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
-
 ### Tempus Dominus wird entfernt
 Tempus Dominus wird nicht länger gepflegt. Wir haben daher entschieden native HTML5-Datumseingaben zu nutzen. Es ist geplant nach einer Übergangszeit Tempus Dominus aus Ilch zu entfernen. Module, welche Tempus Dominus nutzen, müssen daher bis dahin angepasst werden.
 
@@ -58,4 +52,10 @@ blueimp/jquery-file-upload wird mit Ilch 2.2.14 aus dem vendor-Ordner entfernt u
 Mit dieser angepassten Version können z.B. wieder Bilder fehlerfrei im Medien-Modul hochgeladen werden. Falls Sie blueimp/jquery-file-upload z.B. in einem ihrer Module in direkter Form nutzen, müssen Sie mit Ilch 2.2.14 die Pfade/URLs anpassen.
 
 <img width="768" height="98" alt="blueimp-jquery-file-upload-path" src="https://github.com/user-attachments/assets/0d9b1a48-cd63-4c3e-bce5-ef338da0644a" />
+
+### Unterstützung von PHP 7.4 (Ilch 2.2.18)
+Die Unterstützung von Ilch unter PHP 7.4 wird voraussichtlich um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
+
+### Unterstützung von PHP 8.0 (Ilch 2.2.18)
+Die Unterstützung von Ilch unter PHP 8.0 wird voraussichtlich zusammen mit der Unterstützung für PHP 7.4 um den Juni 2026 eingestellt. Sollte es die Weiterentwicklung von Ilch übermäßig erschweren, kann dies auch eher geschehen.
 </details>
