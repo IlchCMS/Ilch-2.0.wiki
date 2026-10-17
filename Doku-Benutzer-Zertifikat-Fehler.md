@@ -49,4 +49,5 @@ Installieren Sie die angebotenen Ilch-Updates solange, bis Sie den aktuellsten S
 
 Aktualisieren Sie bei Bedarf auch Ihre Module. Auch in den aktuellen Versionen der Module können Sicherheitslücken behoben worden sein. Siehe: [Wie halte ich Ilch auf den aktuellen Stand?](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Ilch-aktuell-halten)
 
-Sollte Ilch Probleme haben, eine Verbindung mit dem Update-Server aufzubauen, ist dieser möglicherweise vorübergehend oder dauerhaft nicht erreichbar. In diesem Fall können Sie versuchen, einen anderen Update-Server auszuwählen. Siehe: [Update-Server](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Update-Server)
+Sollte Ilch Probleme haben, eine Verbindung mit dem Update-Server aufzubauen, ist dieser möglicherweise vorübergehend oder dauerhaft nicht erreichbar. In diesem Fall können Sie versuchen, einen anderen Update-Server auszuwählen.
+Siehe: [Update-Server](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Update-Server)
