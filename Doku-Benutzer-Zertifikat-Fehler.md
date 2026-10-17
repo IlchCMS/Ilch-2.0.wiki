@@ -38,7 +38,9 @@ Nachdem Sie z. B. mit den angezeigten Informationen im Admincenter festgestellt 
 
 1. Die aktuelle Version von Ilch hier herunterladen: https://github.com/IlchCMS/Ilch-2.0/releases/latest
 2. Das Archiv entpacken und die Datei „Certificate.crt" aus dem Ordner „certificate" in den entsprechenden Ordner auf dem Webspace/Server hochladen. Sie können vorab prüfen, ob es das richtige Zertifikat ist. Siehe auch: [Überprüfung des Zertifikats](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Zertifikat-%C3%BCberpr%C3%BCfen)
+
 ![certificate4](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/zertifikat_fehl/certificateExpired-04.png)
+
 3. Im Admincenter die angezeigten Informationen zum Zertifikat überprüfen. Sicherstellen, dass es das richtige Zertifikat ist. Siehe auch: [Überprüfung des Zertifikats](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Benutzer-Zertifikat-%C3%BCberpr%C3%BCfen)
 4. Wenn das Zertifikat in Ordnung ist, können nun nacheinander alle veröffentlichten Updates installiert werden.
 Installieren Sie die angebotenen Ilch-Updates solange, bis Sie den aktuellsten Stand erreicht haben. Es wird empfohlen, eine Sicherheitskopie der Installation und der Datenbank anzulegen, bevor ein Update durchgeführt wird.
