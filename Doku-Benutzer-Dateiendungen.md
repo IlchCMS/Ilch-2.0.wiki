@@ -1,7 +1,7 @@
 ## Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben
 <details closed>
+<summary><u>Inhaltsverzeichnis</u></summary>
 <hr>
-<summary><u>Inhaltsverzeichnis<u></summary>
 <ul>
   <li><a href="#meldung-sie-haben-versucht-eine-unerlaubte-dateiendung-einzutragen-wird-ausgegeben">Meldung "Sie haben versucht eine unerlaubte Dateiendung einzutragen." wird ausgegeben</a></li>
 </ul>
@@ -10,13 +10,13 @@
 
 ![mediaExtensionBlacklist](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/extensions/mediaExtensionBlacklist.png)
 
-Mit Ilch 2.1.26 werden die eingegebenen Dateiendungen mit einer internen Liste von potentiell gefährlichen Dateiendungen verglichen (Blacklist). Ilch verweigert das Hinzufügen von Dateiendungen, die in dieser Liste eingetragen sind.
+Seit Ilch 2.1.26 werden die eingegebenen Dateiendungen mit einer internen Liste von potenziell gefährlichen Dateiendungen verglichen (Blacklist). Ilch verweigert das Hinzufügen von Dateiendungen, die in dieser Liste eingetragen sind.
 
 Administratoren mit Zugriff auf die Datenbank können diese Liste anpassen.
 
 Die Blacklist ist in der Tabelle "**[prefix]_config**" unter "**media_extensionBlacklist**" zu finden.
 
-**! Es wird nicht empfohlen vorhandene Einträge zu entfernen.**
+**Achtung: Es wird nicht empfohlen, vorhandene Einträge zu entfernen.**
 
 Einträge in der Blacklist (Stand 21.10.2019):
 
