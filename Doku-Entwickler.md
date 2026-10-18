@@ -27,3 +27,4 @@
   * [Validation](https://github.com/IlchCMS/Ilch-2.0/wiki/Doku-Entwickler-Validation)
   * [Nutzung von Labels auf GitHub](https://github.com/IlchCMS/Ilch-2.0/wiki/Nutzung-von-Labels-auf-GitHub)
   * [CKEditor 5 aktualisieren](https://github.com/IlchCMS/Ilch-2.0/wiki/CKEditor-5-aktualisieren)
+  * [Task-Scheduler](https://github.com/IlchCMS/Ilch-2.0/wiki/Task-Scheduler)
