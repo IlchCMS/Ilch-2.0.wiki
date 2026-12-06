@@ -1,6 +1,6 @@
 # Task-Scheduler (Ilch 2 ≥ 2.2.21)
 
-Der Task-Scheduler führt regelmäßig anfallende Wartungsaufgaben aus, **ohne Cron-Job, ohne Queue und ohne zusätzlichen Endpunkt**: Normaler Seitenbesuch ist der Auslöser. Pro Besucheranfrage (Frontend, Admin-Center, AJAX- und CMS-Seiten) wird **höchstens eine** fällige Aufgabe gestartet.
+Der Task-Scheduler führt regelmäßig anfallende Wartungsaufgaben aus, **ohne Queue** und **ohne zwingend benötigten Cron-Job**: Normaler Seitenbesuch ist der Auslöser. Pro Besucheranfrage (Frontend, Admin-Center, AJAX- und CMS-Seiten) wird **höchstens eine** fällige Aufgabe gestartet. Ab **Ilch 2.2.23** steht zusätzlich ein optionaler, token-geschützter Cron-Endpunkt zur Verfügung (siehe [Cron-Endpunkt](#cron-endpunkt-ab-ilch-2223)), der fällige Aufgaben auch ohne Besucheranfragen abarbeitet.
 
 ## Funktionsprinzip
 
@@ -9,6 +9,41 @@ Der Task-Scheduler führt regelmäßig anfallende Wartungsaufgaben aus, **ohne C
 - Die Aufgabe wird **atomar per Lease-Token** in Besitz genommen, sodass parallele Besucher dieselbe Aufgabe nie doppelt ausführen.
 - Der Handler wird außerhalb einer Transaktion ausgeführt; das Ergebnis-Update greift nur, solange das eigene Lease-Token noch gültig ist.
 - Alle Fehler – fehlende Tabelle bei einer frischen Installation, die Update-Anfrage selbst, die OpCache-Übergangsphase, Handler-Fehler – werden abgefangen. **Kein Fehler des Schedulers schlägt auf die aktuelle Seite durch.**
+
+## Cron-Endpunkt (ab Ilch 2.2.23)
+
+Ab **Ilch 2.2.23** wird der Task-Scheduler um einen optionalen, **token-geschützten Cron-Endpunkt** ergänzt. Er richtet sich an Seiten mit wenig oder keinem Traffic, bei denen fällige Aufgaben sonst lange auf den nächsten Seitenbesuch warten würden. Der normale Seitenbesuch bleibt der primäre Auslöser – der Endpunkt ist eine Ergänzung, kein Ersatz.
+
+**Modul `cron`:** Der Endpunkt gehört zum neuen Systemmodul `cron` (nicht in der Modul-Auswahl gelistet). Das Modul wird mit der Version 2.2.23 ausgeliefert und verwaltet den Endpunkt-Token.
+
+**Endpunkt-URL:**
+
+```
+index.php/cron/cron/check/token/<token>
+```
+
+Der Token ist die einzige Zugangsprüfung: Der Endpunkt ist ohne Session und ohne Login von einer einfachen Crontab aufrufbar. Ein fehlender oder falscher Token wird mit einem kahlen **404** beantwortet, der sich von jeder anderen unbekannten URL unterscheidet (kein „Oracle“). Der Endpunkt beendet die Anfrage sofort nach dem JSON-Output.
+
+**Verhalten pro Aufruf:**
+
+1. **Update-Prüfung** – gecacht und mit einer Stundengrenze zur Aktualität sowie einem nicht blockierenden File-Lock geschützt (läuft dadurch pro Stunde höchstens einmal).
+2. **Fällige Scheduler-Aufgaben** – werden in einer Schleife abgearbeitet, begrenzt durch das Request-Budget des Schedulers (`timeLeftMs()`). Eine lange laufende Aufgabe kann das Budget daher um höchstens eine Aufgabe überschreiten.
+
+Die JSON-Antwort enthält den Update-Status (`'fresh'`, `'ok'` oder `'failed'`) und die verstrichene Zeit in Millisekunden:
+
+```json
+{"update": "ok", "ms": 42}
+```
+
+**Token-Verwaltung:** Der Token wird beim Install bzw. beim Update auf 2.2.23 als `cron_check_token` in der Config-Tabelle erzeugt (64 hex-Zeichen). Er ist unter *Einstellungen → Cronjob* im Admin-Center einsehbar (als Reiter dort verlinkt) und kann dort regeneriert werden. Nach einer Regeneration muss die neue URL in der Crontab eingetragen werden.
+
+Empfohlener Crontab-Eintrag (wird auf der Einstellungsseite angezeigt):
+
+```
+* * * * * curl -s -o /dev/null 'https://<domain>/index.php/cron/cron/check/token/<token>'
+```
+
+**Schutzmechanismen:** Alle Schutzmechanismen des Schedulers gelten für den Endpunkt unverändert (Budget, Lease, Retry/Backoff, Protokollierung). Auch hier gilt: **Handler müssen idempotent sein** – der Endpunkt kann dieselben Zeit-Slots ausführen wie Catch-up- oder Lease-Läufe.
 
 ## Schutzmechanismen
 
@@ -200,6 +235,7 @@ while ($remaining = true) {
 | `getTask(string $name): ?Task` | Eine Aufgabe nach Name laden |
 | `getAllTasks(): array` | Alle Aufgaben, nach Name sortiert |
 | `timeLeftMs(): float` | Restbudget der aktuellen Anfrage in ms |
+| `countDueTasks(): int` | Anzahl der aktuell fälligen Aufgaben (read-only, Fehler werden abgefangen). Ab 2.2.23; wird u. a. vom Cron-Endpunkt genutzt |
 
 ## Best Practices
 
@@ -209,3 +245,4 @@ while ($remaining = true) {
 - Aufgabennamen nach der Konvention `<modulkey>.<aufgabekey>` vergeben.
 - `ensureTask()` statt `createTask()` verwenden, damit Install/Update sicher wiederholbar sind.
 - Nicht-Systemmodule: `deleteTask()` in `uninstall()` nicht vergessen; Systemmodule können darauf verzichten.
+- Ab 2.2.23: Auf Seiten mit wenig Traffic den Cron-Endpunkt (Modul `cron`) über eine Crontab einrichten, damit fällige Aufgaben nicht auf den nächsten Seitenbesuch warten.
