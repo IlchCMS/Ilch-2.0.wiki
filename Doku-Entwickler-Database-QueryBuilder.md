@@ -55,15 +55,12 @@
 <hr>
 </details>
 
-Der QueryBuilder sollte direkt vom Mysql erstellt werden (also $this->db() in einem Mapper z.B.). Es gibt 4 verschiedene QueryBuilder für die verschiedenen Arten von Queries:
+Der jeweilige QueryBuilder wird direkt über die Klasse `Mysql` erstellt, zum Beispiel über `$this->db()` in einem Mapper. Für die verschiedenen Abfragearten gibt es vier QueryBuilder:
 
-- Select
-
-- Insert
-
-- Update
-
-- Delete
+- `Select`
+- `Insert`
+- `Update`
+- `Delete`
 
 Der Ablauf ist stets gleich: Der QueryBuilder wird über eine der Methoden der `Mysql`-Klasse erzeugt, mit Methoden konfiguriert (Tabelle, Felder, Bedingungen usw.) und schließlich mit `execute()` ausgeführt. `Select` liefert dabei ein `Result`-Objekt zurück. `Insert`, `Update` und `Delete` geben die Anzahl der betroffenen Zeilen als `int` zurück; beim Einzel-Insert wird stattdessen der neue Primärschlüssel zurückgegeben.
 
