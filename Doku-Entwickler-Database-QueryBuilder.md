@@ -33,18 +33,18 @@
           <li><a href="#funktionen">Funktionen</a></li>
           <li><a href="#verwendung-von-aliasen">Verwendung von Aliasen</a></li>
           <li><a href="#distinct">DISTINCT</a></li>
-          <li><a href="#kompliziertere-bedingungen---1-andere-operatoren-als-">Kompliziertere Bedingungen - 1. andere Operatoren als =</a></li>
-          <li><a href="#kompliziertere-bedingungen---oder-bedingung">Kompliziertere Bedingungen - Oder Bedingung</a></li>
-          <li><a href="#kompliziertere-bedingungen---verschachtelte-bedingung-mit-and-und-or">Kompliziertere Bedingungen - Verschachtelte Bedingung mit AND und OR</a></li>
-          <li><a href="#kompliziertere-bedingungen---intervalle-between--not-between">Kompliziertere Bedingungen - Intervalle (BETWEEN / NOT BETWEEN)</a></li>
-          <li><a href="#kompliziertere-bedingungen---reguläre-ausdrücke-regexp--not-regexp">Kompliziertere Bedingungen - Reguläre Ausdrücke (REGEXP / NOT REGEXP)</a></li>
-          <li><a href="#kompliziertere-bedingungen---unterabfragen-in-exists-not-exists">Kompliziertere Bedingungen - Unterabfragen (IN, EXISTS, NOT EXISTS)</a></li>
+          <li><a href="#komplexere-bedingungen--andere-operatoren-als-">Komplexere Bedingungen – andere Operatoren als =</a></li>
+          <li><a href="#komplexere-bedingungen--oder-bedingungen">Komplexere Bedingungen – ODER-Bedingungen</a></li>
+          <li><a href="#komplexere-bedingungen--verschachtelte-bedingungen-mit-and-und-or">Komplexere Bedingungen – verschachtelte Bedingungen mit AND und OR</a></li>
+          <li><a href="#komplexere-bedingungen--intervalle-between--not-between">Komplexere Bedingungen – Intervalle (BETWEEN / NOT BETWEEN)</a></li>
+          <li><a href="#komplexere-bedingungen--reguläre-ausdrücke-regexp--not-regexp">Komplexere Bedingungen – reguläre Ausdrücke (REGEXP / NOT REGEXP)</a></li>
+          <li><a href="#komplexere-bedingungen--unterabfragen-in-exists-not-exists">Komplexere Bedingungen – Unterabfragen (IN, EXISTS, NOT EXISTS)</a></li>
           <li><a href="#sortierung">Sortierung</a></li>
-          <li><a href="#verwendung-von-limit-ggf-mit-offset-und-page">Verwendung von Limit (ggf. mit offset und page)</a></li>
+          <li><a href="#verwendung-von-limit-offset-und-page">Verwendung von Limit, Offset und Page</a></li>
           <li><a href="#gruppierung-group-by">Gruppierung (GROUP BY)</a></li>
           <li><a href="#having">HAVING</a></li>
           <li><a href="#union">UNION</a></li>
-          <li><a href="#zeilsperren-for-update--lock-in-share-mode">Zeilsperren (FOR UPDATE / LOCK IN SHARE MODE)</a></li>
+          <li><a href="#zeilensperren-for-update--lock-in-share-mode">Zeilensperren (FOR UPDATE / LOCK IN SHARE MODE)</a></li>
           <li><a href="#abgeleitete-tabellen-select-als-from--oder-join-quelle">Abgeleitete Tabellen (SELECT als FROM- oder JOIN-Quelle)</a></li>
           <li><a href="#joins">Joins</a></li>
         </ul>
