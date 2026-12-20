@@ -36,23 +36,7 @@ Siehe auch: [Signierte Updates, Module und Layouts](https://github.com/IlchCMS/I
 ### Prüfen, ob das richtige Zertifikat vorliegt
 
 Jedes der beiden Zertifikate kann durch einen Fingerabdruck eindeutig identifiziert werden. Anhand dieser Fingerabdrücke kann überprüft
-werden, ob man die richtigen Zertifikate hat. Die Fingerabdrücke sind an mehreren Orten einsehbar.
-
-### Fingerabdruck unter Windows
-
-Der Fingerabdruckcheck unter Windows ist nur für das RSA-Zertifikat („Certificate.crt") möglich. Durch einen Doppelklick auf das
-Zertifikat öffnet sich folgendes Fenster:
-
-![zertifikat](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/zertifikat/zertifikat-windows.png)
-
-Hier wird neben dem Namen auch der Gültigkeitszeitraum des Zertifikats angezeigt. Klickt man nun auf den Reiter „Details", ist unter
-„Fingerabdruck" der Fingerabdruck des Zertifikats ersichtlich.
-
-![fingerprint](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/zertifikat/zertifikat-windows-fingerprint.png)
-
-Das ML-DSA-87-Zertifikat („Certificate.pqc.crt") nutzt einen Signaturalgorithmus, der von Windows in dieser Form nicht unterstützt wird.
-Einen Fingerabdruck für dieses Zertifikat können Sie im Windows-Dialog daher nicht ablesen; verwenden Sie stattdessen die Angabe im
-Admincenter von Ilch (siehe unten).
+werden, ob man die richtigen Zertifikate hat.
 
 ### Fingerabdruck im Admincenter von Ilch
 
