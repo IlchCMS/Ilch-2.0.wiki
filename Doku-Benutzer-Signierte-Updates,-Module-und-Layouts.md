@@ -35,7 +35,7 @@ Vereinfacht läuft die Signierung für jede Signatur so ab:
 
 Anschließend werden das Update und die beiden Signaturdateien auf dem Update-Server abgelegt. Die Update-Funktion von Ilch lädt diese Dateien herunter.
 
-![signieren](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/signieren.gif)
+<img width="1200" height="700" alt="01-update-signieren" src="https://github.com/user-attachments/assets/402b9bac-0747-4515-81a9-295e0a86f8ca" />
 
 ### Verifizieren des Updates
 
@@ -43,11 +43,11 @@ Wenn die Update-Funktion ein neues Update erkannt und zusammen mit den Signature
 
 Auf Systemen mit ML-DSA-87-Unterstützung (PHP 8.4 oder neuer und OpenSSL 3.5 oder neuer) müssen beide Signaturen gültig sein. Das Update wird also erst installiert, wenn sowohl die RSA- als auch die ML-DSA-87-Signatur erfolgreich verifiziert wurden. Auf Systemen ohne ML-DSA-87-Unterstützung wird nur die RSA-Signatur mit dem RSA-Zertifikat verifiziert.
 
-![verifizieren](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/verifizieren.gif)
+<img width="1400" height="800" alt="02-update-verifizieren" src="https://github.com/user-attachments/assets/7b44ccc1-67bf-4dc5-8522-06393568cccc" />
 
 ### Ablauf
 
-![übersicht](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/uebersicht.gif)
+<img width="1600" height="900" alt="03-gesamtprozess-signierter-updates" src="https://github.com/user-attachments/assets/92ba0d35-25f8-4f5e-96d4-d3860c97b0a6" />
 
 ### Aktualisieren der Zertifikate
 
