@@ -1,57 +1,47 @@
 ## Signierte Updates, Module und Layouts
-<details closed>
-<hr>
+
+<details>
 <summary><u>Inhaltsverzeichnis</u></summary>
-<ul>
-  <li><a href="#signierte-updates-module-und-layouts">Signierte Updates, Module und Layouts</a>
-    <ul>
-      <li><a href="#signieren-des-updates">Signieren des Updates</a></li>
-      <li><a href="#verifizieren-des-updates">Verifizieren des Updates</a></li>
-      <li><a href="#ablauf">Ablauf</a></li>
-      <li><a href="#aktualisieren-des-zertifikats">Aktualisieren des Zertifikats</a></li>
-      <li><a href="#handhabung-von-bereits-abgelaufenen-zertifikaten">Handhabung von bereits abgelaufenen Zertifikaten</a></li>
-    </ul>
-  </li>
-</ul>
-<hr>
+
+- [Signierte Updates, Module und Layouts](#signierte-updates-module-und-layouts)
+  - [Signieren des Updates](#signieren-des-updates)
+  - [Verifizieren des Updates](#verifizieren-des-updates)
+  - [Ablauf](#ablauf)
+  - [Aktualisieren der Zertifikate](#aktualisieren-der-zertifikate)
+  - [Umgang mit bereits abgelaufenen Zertifikaten](#umgang-mit-bereits-abgelaufenen-zertifikaten)
+
 </details>
 
-Die folgenden Erläuterungen sind analog auch auf Module und Layouts anwendbar.
+Die folgenden Erläuterungen gelten sinngemäß auch für Module und Layouts.
 
-Die Update-Funktion in Ilch 2 macht es einfacher, Ilch auf den aktuellen Stand zu halten.
-Hierfür erkennt die Update-Funktion, ob ein Update verfügbar ist, lädt dieses vom Ilch-Server herunter,
-welches dann mit wenigen Mausklicks installiert wird.
+Die Update-Funktion von Ilch 2 erleichtert es, Ilch auf dem aktuellen Stand zu halten. Sie erkennt, ob ein Update verfügbar ist, lädt es vom Ilch-Server herunter und ermöglicht die Installation mit wenigen Mausklicks.
 
-Dabei möchte man sicher gehen, dass das Update auch wirklich von den Ilch-Entwicklern kommt und nicht
-inzwischen manipuliert wurde. Die Kryptographie bietet hier Lösungen.
+Dabei muss sichergestellt werden, dass das Update tatsächlich von den Ilch-Entwicklern stammt und nicht nachträglich manipuliert wurde. Kryptografische Signaturen helfen dabei, die Herkunft und Unverändertheit des Updates zu überprüfen.
 
-Zu Beginn wird ein Schlüsselpaar generiert. Dieses Schlüsselpaar besteht aus dem öffentlichen und dem privaten
-Schlüssel. Hier handelt es sich also um ein asymmetrisches Kryptosystem [1].
-Der öffentliche Schlüssel wird in Form eines selbtsignierten Zertifikats [2] mit weiteren Informationen wie z. B.
-der Gültigkeitsdauer herausgegeben. Dieses Zertifikat liegt Ilch bei und ist z. B. 2 Jahre gültig.
-Der private Schlüssel dagegen wird streng vertraulich behandelt. Ihn haben nur die Entwickler von Ilch, die später
-auch selbst Updates herausgeben dürfen. Der private Schlüssel wird zusätzlich mit einer Passphrase geschützt.
+Dafür werden zwei Schlüsselpaare verwendet: eines für das klassische asymmetrische Kryptosystem RSA mit einer Schlüssellänge von 4096 Bit [1] und eines für den postquantenresistenten Signaturalgorithmus ML-DSA-87 [3]. Jedes Schlüsselpaar besteht aus einem öffentlichen und einem privaten Schlüssel.
+
+Der öffentliche Schlüssel wird jeweils zusammen mit weiteren Informationen, zum Beispiel der Gültigkeitsdauer, in einem Zertifikat bereitgestellt. Beide Zertifikate liegen Ilch bei: **Certificate.crt** für RSA und **Certificate.pqc.crt** für ML-DSA-87. Sie befinden sich im Ordner `certificate` und sind beispielsweise zwei Jahre gültig.
+
+Die privaten Schlüssel werden streng vertraulich behandelt. Nur die Ilch-Entwickler, die Updates herausgeben dürfen, haben Zugriff darauf. Zusätzlich sind die privaten Schlüssel durch eine Passphrase geschützt.
 
 ### Signieren des Updates
 
-Nachdem die Entwickler ein Update fertiggestellt haben, signieren sie es.
+Nachdem die Entwickler ein Update fertiggestellt haben, signieren sie es mit beiden privaten Schlüsseln. So entstehen zwei Signaturen: eine RSA-Signatur und eine ML-DSA-87-Signatur. Die ML-DSA-87-Signatur ist an der Dateiendung `.mldsa87.sig` erkennbar.
 
-1. Einen Hash/Fingerabdruck des Updates erstellen, welcher die Update-Datei eindeutig identifiziert.
-2. Der Hash/Fingerabdruck wird mit dem privaten Schlüssel der Entwickler verschlüsselt.
+Vereinfacht läuft die Signierung für jede Signatur so ab:
 
-Die Entwickler haben nun das Update und einen verschlüsselten Fingerabdruck (ab jetzt Signatur genannt). Diese
-beiden Dateien werden auf dem Update-Server abgelegt, und die Update-Funktion von Ilch wird diese herunterladen.
+1. Für die Update-Datei wird ein kryptografischer Hashwert berechnet.
+2. Mit dem jeweiligen privaten Schlüssel wird eine digitale Signatur für die Datei erstellt.
+
+Anschließend werden das Update und die beiden Signaturdateien auf dem Update-Server abgelegt. Die Update-Funktion von Ilch lädt diese Dateien herunter.
 
 ![signieren](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/signieren.gif)
 
 ### Verifizieren des Updates
 
-Die Update-Funktion von Ilch hat erkannt, dass es ein neues Update gibt und hat dieses zusammen mit der Signatur
-heruntergeladen. Bevor das Update nun installiert wird, wird überprüft, ob das Update in Ordnung ist.
+Wenn die Update-Funktion ein neues Update erkannt und zusammen mit den Signaturen heruntergeladen hat, wird vor der Installation geprüft, ob die Signaturen gültig sind. Dazu wird jede Signatur mit dem zugehörigen Zertifikat beziehungsweise dem darin enthaltenen öffentlichen Schlüssel verifiziert. Dabei wird geprüft, ob die Signatur zum Update passt und mit dem zugehörigen privaten Schlüssel erstellt wurde.
 
-1. Einen Hash/Fingerabdruck des Updates erstellen, welcher die Update-Datei eindeutig identifiziert.
-2. Die Signatur mit Hilfe des Zertifikats bzw. des öffentlichen Schlüssels entschlüsseln. Man hat nun wieder den unverschlüsselten Hash/Fingerabdruck.
-3. Die Fingerabdrücke werden verglichen. Es ist alles in Ordnung, wenn die beiden Fingerabdrücke gleich sind.
+Auf Systemen mit ML-DSA-87-Unterstützung (PHP 8.4 oder neuer und OpenSSL 3.5 oder neuer) müssen beide Signaturen gültig sein. Das Update wird also erst installiert, wenn sowohl die RSA- als auch die ML-DSA-87-Signatur erfolgreich verifiziert wurden. Auf Systemen ohne ML-DSA-87-Unterstützung wird nur die RSA-Signatur mit dem RSA-Zertifikat verifiziert.
 
 ![verifizieren](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/verifizieren.gif)
 
@@ -59,23 +49,20 @@ heruntergeladen. Bevor das Update nun installiert wird, wird überprüft, ob das
 
 ![übersicht](https://www.ilch.de/include/downs/downloads/IMG_WIKI_GITHUB/signieren/uebersicht.gif)
 
-### Aktualisieren des Zertifikats
+### Aktualisieren der Zertifikate
 
-Das Aktualisieren des Zertifikats ist dann nötig, wenn das Zertifikat bald abläuft, ein Entwickler mit dem privaten
-Schlüssel das Team verlässt, die Gefahr besteht, dass der private Schlüssel in falsche Hände gelangt ist oder
-bekannt wird, dass z. B. die Schlüssellänge nicht mehr ausreichend ist.
+Die Zertifikate müssen aktualisiert werden, wenn eines bald abläuft, ein Entwickler mit Zugriff auf die privaten Schlüssel das Team verlässt, die Gefahr besteht, dass ein privater Schlüssel in falsche Hände geraten ist oder sich herausstellt, dass beispielsweise die Schlüssellänge nicht mehr ausreicht.
 
-Es wird ein neues Zertifikat erstellt und anschließend ein Update herausgegeben, welches das neue Zertifikat enthält
-und noch mit dem alten privaten Schlüssel signiert ist. Dieses Update wird noch mit dem alten Zertifikat verifiziert.
-Das alte Zertifikat wird durch das neue Zertifikat ersetzt. Nachfolgende Updates werden dann mit dem privaten Schlüssel
-des neuen Schlüsselpaares signiert und mit dem neuen Zertifikat verifiziert.
+Dazu werden neue Schlüsselpaare und die zugehörigen Zertifikate erstellt. Anschließend wird ein Update mit den neuen Zertifikaten herausgegeben, das noch mit den bisherigen privaten Schlüsseln signiert ist. Dieses Update wird mit den bisherigen Zertifikaten verifiziert. Danach werden die alten Zertifikate durch die neuen ersetzt.
 
-### Handhabung von bereits abgelaufenen Zertifikaten
+Nachfolgende Updates werden dann mit den privaten Schlüsseln der neuen Schlüsselpaare signiert und mithilfe der neuen Zertifikate verifiziert.
 
-Dieser Fall sollte vermieden werden. Der Webmaster sollte dann von der offiziellen Ilch-Seite das aktuelle Zertifikat
-herunterladen und sicherstellen, dass das heruntergeladene Zertifikat dem richtigen Zertifikat entspricht. Dies kann
-er sich von anderen Webmastern oder Ilch-Entwicklern bestätigen lassen. Er muss dann das alte Zertifikat mit dem neuen
-ersetzen.
+### Umgang mit bereits abgelaufenen Zertifikaten
 
-* https://de.wikipedia.org/wiki/Asymmetrisches_Kryptosystem
-* https://de.wikipedia.org/wiki/Digitales_Zertifikat
+Ein Ablauf der Zertifikate sollte vermieden werden. Sind sie bereits abgelaufen, sollte der Webmaster die aktuellen Zertifikate von der offiziellen Ilch-Website herunterladen: sowohl das RSA-Zertifikat **Certificate.crt** als auch das ML-DSA-87-Zertifikat **Certificate.pqc.crt**.
+
+Vor der Verwendung muss sichergestellt werden, dass es sich um die richtigen Zertifikate handelt. Dazu kann der Webmaster deren Echtheit beispielsweise von anderen Webmastern oder Ilch-Entwicklern bestätigen lassen. Anschließend müssen die alten Zertifikate durch die neuen ersetzt werden.
+
+- [Asymmetrisches Kryptosystem](https://de.wikipedia.org/wiki/Asymmetrisches_Kryptosystem)
+- [Digitales Zertifikat](https://de.wikipedia.org/wiki/Digitales_Zertifikat)
+- [Post-Quanten-Kryptografie](https://de.wikipedia.org/wiki/Post-quanten-Kryptografie)
