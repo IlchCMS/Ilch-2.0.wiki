@@ -43,11 +43,11 @@ Wenn die Update-Funktion ein neues Update erkannt und zusammen mit den Signature
 
 Auf Systemen mit ML-DSA-87-Unterstützung (PHP 8.4 oder neuer und OpenSSL 3.5 oder neuer) müssen beide Signaturen gültig sein. Das Update wird also erst installiert, wenn sowohl die RSA- als auch die ML-DSA-87-Signatur erfolgreich verifiziert wurden. Auf Systemen ohne ML-DSA-87-Unterstützung wird nur die RSA-Signatur mit dem RSA-Zertifikat verifiziert.
 
-<img width="1400" height="800" alt="02-update-verifizieren" src="https://github.com/user-attachments/assets/7b44ccc1-67bf-4dc5-8522-06393568cccc" />
+<img width="1400" height="800" alt="02-update-verifizieren" src="https://github.com/user-attachments/assets/3b8da8c7-1eb4-4f50-9f0b-3e4e784501b1" />
 
 ### Ablauf
 
-<img width="1600" height="900" alt="03-gesamtprozess-signierter-updates" src="https://github.com/user-attachments/assets/92ba0d35-25f8-4f5e-96d4-d3860c97b0a6" />
+<img width="1600" height="900" alt="03-gesamtprozess-signierter-updates" src="https://github.com/user-attachments/assets/42ae3344-c20e-40ca-abed-786d4b56d43e" />
 
 ### Aktualisieren der Zertifikate
 
