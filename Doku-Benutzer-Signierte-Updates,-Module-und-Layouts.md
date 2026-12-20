@@ -35,7 +35,7 @@ Vereinfacht läuft die Signierung für jede Signatur so ab:
 
 Anschließend werden das Update und die beiden Signaturdateien auf dem Update-Server abgelegt. Die Update-Funktion von Ilch lädt diese Dateien herunter.
 
-<img width="1200" height="700" alt="01-update-signieren" src="https://github.com/user-attachments/assets/0fc012b4-b810-4ec3-8eed-72dd7738ffb1" />
+<img width="1200" height="700" alt="01-update-signieren" src="https://github.com/user-attachments/assets/d016636a-6610-4bd2-b8aa-65261b5d4894" />
 
 ### Verifizieren des Updates
 
